@@ -48,6 +48,7 @@ defmodule Deadlol.Fixtures do
       case conn.request_path do
         "/api/versions.json" -> Req.Test.json(conn, json!("lol_versions.json"))
         "/cdn/16.23.1/data/pt_BR/item.json" -> Req.Test.json(conn, json!(items_fixture))
+        "/cdn/16.23.1/data/pt_BR/summoner.json" -> Req.Test.json(conn, json!("lol_summoner.json"))
         _ -> conn |> Plug.Conn.send_resp(404, "Not Found")
       end
     end)

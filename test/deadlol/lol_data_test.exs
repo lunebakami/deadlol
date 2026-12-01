@@ -10,15 +10,33 @@ defmodule Deadlol.LolDataTest do
     assert {:ok, "16.23.1"} = LolData.latest_version()
   end
 
-  test "fetch_items/1 filters to SR purchasable completed items and boots" do
+  test "fetch_items/1 filters to SR purchasable completed items, boots and basic components" do
     stub_lol_data()
     assert {:ok, items} = LolData.fetch_items("16.23.1")
 
     ids = items |> Enum.map(& &1.id) |> Enum.sort()
-    # 6653 Liandry, 3165 Morello (completed), 1001/3020/3047 boots.
-    # Excluded: 2003 potion (Consumable), 3340 ward (Trinket), 1052 tome / 3916 orb
-    # (components), 223020 (Arena copy, not on map 11).
-    assert ids == [1001, 3020, 3047, 3165, 6653]
+    # 6653 Liandry, 3165 Morello (completed), 1001/3020/3047 boots, 1052 tome (basic).
+    # Excluded: 2003 potion (Consumable), 3340 ward (Trinket), 3916 orb (built from
+    # other components), 223020 (Arena copy, not on map 11).
+    assert ids == [1001, 1052, 3020, 3047, 3165, 6653]
+    assert Enum.all?(items, &(&1.kind == "item"))
+  end
+
+  test "fetch_summoner_spells/1 keeps Summoner's Rift spells only" do
+    stub_lol_data()
+    assert {:ok, spells} = LolData.fetch_summoner_spells("16.23.1")
+
+    # Clareza (ARAM only) and Barreira Jade (other mode) are excluded.
+    assert Enum.map(spells, & &1.id) == [4, 6, 14, 21]
+
+    barrier = Enum.find(spells, &(&1.id == 21))
+    assert barrier.name == "Barreira"
+    assert barrier.kind == "summoner_spell"
+    assert barrier.gold_total == nil
+    assert barrier.image_url =~ "/cdn/16.23.1/img/spell/SummonerBarrier.png"
+    assert barrier.tooltip["cooldown"] == "180s"
+    assert [%{"kind" => "passive", "text" => text}] = barrier.tooltip["sections"]
+    assert text =~ "Escudo"
   end
 
   test "fetch_items/1 normalizes fields" do

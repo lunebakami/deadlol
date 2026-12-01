@@ -111,6 +111,34 @@ defmodule DeadlolWeb.BuildLiveTest do
     assert has_element?(view, "#section-0 h2", "lane")
   end
 
+  test "renders a summoner spell equivalent with its cooldown instead of gold", %{conn: conn} do
+    insert_catalog!()
+
+    Repo.insert!(%LolItem{
+      id: 21,
+      name: "Barreira",
+      kind: "summoner_spell",
+      image_url: "https://img.test/barrier.png",
+      tooltip: %{"cooldown" => "180s", "sections" => []}
+    })
+
+    Repo.insert!(%Mapping{
+      deadlock_item_id: 2_829_638_276,
+      lol_item_id: 21,
+      tags: ["shield"],
+      confidence: 0.8,
+      reason: "Escudo curto sob demanda"
+    })
+
+    Fixtures.stub_deadlock_api()
+    {:ok, view, _html} = live(conn, ~p"/builds/1054")
+    render_async(view)
+
+    assert has_element?(view, "article .lol-item", "Barreira")
+    assert has_element?(view, "article .summoner-spell", "Feitiço de invocador")
+    assert has_element?(view, "article .summoner-spell", "recarga 180s")
+  end
+
   test "collapses rows without an equivalent per section", %{conn: conn} do
     insert_catalog!()
     Fixtures.stub_deadlock_api()

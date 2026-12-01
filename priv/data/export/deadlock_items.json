@@ -8,8 +8,9 @@
     "is_active": false,
     "description": "Deal additional Weapon Damage when in close range to your target.",
     "stats": [
-      "Weapon Damage: 15%",
-      "Melee Resist: 10%"
+      "Resist. a golpes: +20%",
+      "Dano bélico: +20%",
+      "Distância máxima: 15 m"
     ]
   },
   {
@@ -21,7 +22,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Max Ammo: 30%"
+      "Dano bélico: +8%",
+      "Munição máxima: +30%"
     ]
   },
   {
@@ -33,7 +35,8 @@
     "is_active": false,
     "description": "Your next headshot against an enemy Hero deals bonus weapon damage.",
     "stats": [
-      "Head Shot Bonus Damage: 55"
+      "Vida adicional: +30",
+      "Dano adicional na cabeça: +45"
     ]
   },
   {
@@ -45,8 +48,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Bullet Velocity: 45%",
-      "Weapon Damage: 15%"
+      "Dano bélico: +8%",
+      "Veloc. das balas: +45%"
     ]
   },
   {
@@ -58,9 +61,9 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Weapon Damage vs. NPCs: 35%",
-      "Bullet Resist vs. NPCs: 35%",
-      "Out of Combat Regen: 1"
+      "Regeneração fora de combate: +1",
+      "Dano bélico contra não heróis: +25%",
+      "Resist. balística contra não heróis: +25%"
     ]
   },
   {
@@ -72,7 +75,7 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Fire Rate: 15%"
+      "Taxa de disparo: +9%"
     ]
   },
   {
@@ -84,8 +87,9 @@
     "is_active": false,
     "description": "Your next bullet will heal you based on what target you hit.",
     "stats": [
-      "Healing From Heroes: 100",
-      "Healing From NPCs / Orbs: 40"
+      "Dano bélico: +6%",
+      "Cura por heróis: 50",
+      "Cura por não heróis e orbes: 20"
     ]
   },
   {
@@ -97,10 +101,11 @@
     "is_active": false,
     "description": "While reloading, pressing Reload during the highlighted portion will instantly finish your reload and grant you Fire Rate, Bullet Lifesteal and Move Speed.",
     "stats": [
-      "Fire Rate: 15%",
-      "Move Speed: 3m m",
-      "Bullet Lifesteal: 12%",
-      "Max Ammo: 10%"
+      "Munição máxima: +20%",
+      "Taxa de disparo: +25%",
+      "Roubo balístico: +16%",
+      "Veloc. de mov.: +0.75 m/s",
+      "Duração: 7s"
     ]
   },
   {
@@ -112,9 +117,12 @@
     "is_active": true,
     "description": "Removes the Move Speed penalty while shooting.\nGain bonus Move Speed and Slow Resistance.",
     "stats": [
-      "Slow Resist: 30%",
-      "Bullet Resist: 12%",
-      "Move Speed: 3mm"
+      "Dano bélico: +6%",
+      "Distância ao deslizar: 35%",
+      "Resist. balística: +6%",
+      "Velocidade de movimento: +3 m/s",
+      "Resist. a desacelerações: +40%",
+      "Duração: 5s"
     ]
   },
   {
@@ -126,8 +134,9 @@
     "is_active": false,
     "description": "Increases Weapon Damage as you continuously fire your weapon.",
     "stats": [
-      "Max Ammo: 40%",
-      "Max Weapon Damage: 55%"
+      "Munição máxima: +20%",
+      "Dano bélico máximo: 45%",
+      "Tempo para dano máximo: 2.5s"
     ]
   },
   {
@@ -139,10 +148,11 @@
     "is_active": false,
     "description": "When you Dash-Jump you gain Fire Rate and bonus Ammo until your next reload. Lasts up to 7s.",
     "stats": [
-      "Fire Rate: 20%",
-      "Stamina: 1",
-      "Temporary Ammo: 6",
-      "Stamina Recovery: 14%"
+      "Vigor: +1",
+      "Recuperação de vigor: +12%",
+      "Taxa de disparo: +25%",
+      "Munição temporária: +6",
+      "Duração: 7s"
     ]
   },
   {
@@ -154,8 +164,10 @@
     "is_active": false,
     "description": "Deal additional Weapon Damage when beyond a minimum distance from your target.",
     "stats": [
-      "Weapon Fall-off Range: 8%",
-      "Weapon Damage: 30%"
+      "Dist. até redução de dano: +8%",
+      "Velocidade de corrida: +0.75 m/s",
+      "Dano bélico: +40%",
+      "Distância mínima: 15 m"
     ]
   },
   {
@@ -167,9 +179,10 @@
     "is_active": false,
     "description": "Your next Heavy Melee attack against an enemy deals increased damage.",
     "stats": [
-      "Heavy Melee Distance: 30%",
-      "Bullet Resist: 12%",
-      "Bonus Heavy Damage: 15%"
+      "Dano de golpes: +10%",
+      "Resist. balística: +6%",
+      "Distância do golpe pesado: 50%",
+      "Dano pesado adicional: 25%"
     ]
   },
   {
@@ -181,8 +194,8 @@
     "is_active": false,
     "description": "Your next bullet deals bonus spirit damage.",
     "stats": [
-      "Spirit Damage: 109",
-      "Spirit Power: 14"
+      "Poder espiritual: 7",
+      "Dano espiritual: +40"
     ]
   },
   {
@@ -194,10 +207,10 @@
     "is_active": false,
     "description": "Your attacks have additional Weapon Damage against enemies above 50% health.",
     "stats": [
-      "Weapon Damage: 25%",
-      "Spirit Power: 18",
-      "Bullet Velocity: 45%",
-      "Weapon Damage: 15%"
+      "Veloc. das balas: +60%",
+      "Dano bélico: +8%",
+      "Poder espiritual: +7",
+      "Dano bélico: 25%"
     ]
   },
   {
@@ -209,9 +222,10 @@
     "is_active": false,
     "description": "Dealing significant weapon damage replenishes a charge for each of your charged abilities.",
     "stats": [
-      "Cooldown: -12s",
-      "Max Ammo: 30%",
-      "Weapon Damage: 30%"
+      "Munição máxima: +20%",
+      "Dano bélico: +10%",
+      "Limiar de dano: 200",
+      "Janela de tempo: 3.5s"
     ]
   },
   {
@@ -223,8 +237,10 @@
     "is_active": false,
     "description": "Your bullets build up a Movement Slow on enemies.",
     "stats": [
-      "Move Speed: 16%",
-      "Dash Distance: -8%"
+      "Vel. de mov.: 24%",
+      "Distância do avanço: -20%",
+      "Desaceleração: 3.5s",
+      "Carga por disparo: 0.7%"
     ]
   },
   {
@@ -236,8 +252,9 @@
     "is_active": false,
     "description": "Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them.",
     "stats": [
-      "Spirit Resist: -10%",
-      "Spirit Lifesteal: 10%"
+      "Resist. espiritual: -8%",
+      "Roubo espiritual: +10%",
+      "Duração: 8s"
     ]
   },
   {
@@ -249,9 +266,11 @@
     "is_active": true,
     "description": "Make your weapon fire multishot.\nHitting more than one Hero per attack will grant a stacking weapon damage bonus.\nTargets can only be hit once per multishot.",
     "stats": [
-      "Weapon Multishot: 4",
-      "Weapon Damage per Stack: 8%",
-      "Cooldown: -8s"
+      "Disparos realizados: 5",
+      "Dano bélico por acúmulo: 8%",
+      "Duração do efeito: 5s",
+      "Máximo de acúmulos: 5",
+      "Duração do acúmulo: 12s"
     ]
   },
   {
@@ -263,10 +282,13 @@
     "is_active": false,
     "description": "Dealing weapon damage at close range opens a wound and grants you bonus move speed.\nWounded enemies take spirit damage over time, have reduced bullet resist, and are revealed through walls.",
     "stats": [
-      "Bullet Resist: -10%",
-      "Move Speed: 2m m",
-      "Damage Per Second: 20",
-      "Footstep Sound Distance: -50%"
+      "Distância do som dos seus passos: -50%",
+      "Vida adicional: +50",
+      "Dano por segundo: 17",
+      "Resist. balística: -6%",
+      "Veloc. de mov.: +1.5 m/s",
+      "Duração: 5s",
+      "Distância máxima: 8 m"
     ]
   },
   {
@@ -278,8 +300,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Fire Rate: 15%",
-      "Sprint Speed: 4mm"
+      "Velocidade de corrida: +0.75 m/s",
+      "Taxa de disparo: +20%"
     ]
   },
   {
@@ -291,8 +313,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Weapon Damage: 18%",
-      "Max Ammo: 70%"
+      "Dano bélico: +14%",
+      "Munição máxima: +100%"
     ]
   },
   {
@@ -304,8 +326,9 @@
     "is_active": false,
     "description": "Landing a Headshot reduces their Bullet Resist.",
     "stats": [
-      "Bullet Resist: -7%",
-      "Bonus Health: 125"
+      "Vida adicional: +60",
+      "Resist. balística: -12%",
+      "Duração: 12s"
     ]
   },
   {
@@ -317,10 +340,12 @@
     "is_active": true,
     "description": "Throw a flask that explodes on contact, creating an area that does increasing spirit damage per second and reduces enemy Bullet Resist.\n50% less effective vs non-heroes.",
     "stats": [
-      "Damage Per Second: 30",
-      "Max DPS: 30",
-      "Bullet Resist: -8%",
-      "Spirit Power: 15"
+      "Poder espiritual: 10",
+      "Dano por segundo: 45",
+      "Resist. balística: -7%",
+      "Dano máximo/segundo: 95",
+      "Raio: 10 m",
+      "Duração: 5s"
     ]
   },
   {
@@ -332,9 +357,11 @@
     "is_active": false,
     "description": "Imbue an ability with increased range. Dealing damage with that ability grants you increased weapon damage per unique hero hit. Has reduced effect on non-heroes.",
     "stats": [
-      "Weapon Damage per Stack: 15%",
-      "Ability Range: 15%",
-      "Radius: 15%"
+      "Dano bélico por acúmulo: +20%",
+      "Alcance das habilidades: +22%",
+      "Duração: 20s",
+      "Dano bélico contra não heróis: +5%",
+      "Limite de acúmulo em não heróis: 8"
     ]
   },
   {
@@ -346,9 +373,11 @@
     "is_active": false,
     "description": "Your Weapon Damage increases as you take sustained damage.",
     "stats": [
-      "Weapon Damage per Stack: 3%",
-      "Bullet Resist: 8%",
-      "Max Stacks: 8"
+      "Resist. balística: +8%",
+      "Dano bélico por acúmulo: +7%",
+      "Dano sofrido/acúmulo: 120",
+      "Máximo de acúmulos: 10",
+      "Duração: 10s"
     ]
   },
   {
@@ -360,10 +389,13 @@
     "is_active": true,
     "description": "Toggle: Continually sacrifice Health to improve fire rate, Debuff Resistance and Move Speed.",
     "stats": [
-      "Health Drain: -20/s",
-      "Fire Rate: 30%",
-      "Spirit Resist: 14%",
-      "Out of Combat Regen: 8"
+      "Resist. a malefícios: +8%",
+      "Resist. espiritual: +8%",
+      "Regeneração fora de combate: +4",
+      "Drenagem de vida: 50/s",
+      "Taxa de disparo: +35%",
+      "Resist. a malefícios: +35%",
+      "Veloc. de mov.: +2 m/s"
     ]
   },
   {
@@ -375,11 +407,11 @@
     "is_active": false,
     "description": "Briefly gain Fire Rate and Move Speed when one of your bullets hits a hero.",
     "stats": [
-      "Slide Distance: 50%",
-      "Fire Rate: 15%",
-      "Move Speed: 1.5m m",
-      "Fire Rate: 14%",
-      "Cooldown: -1s"
+      "Distância ao deslizar: 50%",
+      "Taxa de disparo: +10%",
+      "Taxa de disparo: +32%",
+      "Veloc. de mov.: +1.25 m/s",
+      "Duração: 4.5s"
     ]
   },
   {
@@ -391,12 +423,13 @@
     "is_active": true,
     "description": "Target an enemy NPC and consume it for 170% Bonus Souls and grants a powerful long lasting buff.",
     "stats": [
-      "Radius: 40%",
-      "Ability Range: 40%",
-      "Weapon Damage: 47%",
-      "Bonus Health: 300",
-      "Weapon Damage vs. NPCs: 30%",
-      "Bullet Resist vs. NPCs: 30%"
+      "Regeneração fora de combate: +2",
+      "Dano bélico contra não heróis: +30%",
+      "Resist. balística contra não heróis: +30%",
+      "Dano bélico: +10%",
+      "Vida adicional: +50",
+      "Alcance das habilidades: +12%",
+      "Duração: 160s"
     ]
   },
   {
@@ -408,11 +441,12 @@
     "is_active": false,
     "description": "Grants Bullet Resist when your bullets hit a hero. Each shot can only grant one stack.",
     "stats": [
-      "Bullet Resist per Stack: 2%",
-      "Max Bullet Resist: 20%",
-      "Max Ammo: 30%",
-      "Bonus Health: 125",
-      "Weapon Damage: 10%"
+      "Vida adicional: +75",
+      "Dano bélico: +18%",
+      "Munição máxima: +35%",
+      "Resistência balística máxima: 30%",
+      "Resistência balística por acúmulo: 2%",
+      "Duração do acúmulo: 24s"
     ]
   },
   {
@@ -424,10 +458,12 @@
     "is_active": false,
     "description": "Your next attack will fire twice in quick succession with increased damage and velocity. This attack consumes extra ammo.",
     "stats": [
-      "Weapon Damage: 75%",
-      "Secondary Fire Weapon Damage: 25%",
-      "Bullet Velocity: 45%",
-      "Weapon Damage: 15%"
+      "Dano bélico: +8%",
+      "Veloc. das balas: +60%",
+      "Dano bélico: +125%",
+      "Dano bélico com disparo secundário: +38%",
+      "Veloc. das balas: +100%",
+      "Consumo adic. de munição: 2"
     ]
   },
   {
@@ -439,9 +475,12 @@
     "is_active": false,
     "description": "Your next headshot against an enemy Hero deals bonus weapon damage, heal you, and briefly grants bonus move speed.",
     "stats": [
-      "Head Shot Bonus Damage: 75",
-      "Heal Per Headshot: 4%",
-      "Cooldown: -3s"
+      "Dano bélico: +5%",
+      "Vida adicional: +50",
+      "Dano adicional na cabeça: +75",
+      "Cura por tiro na cabeça: 4%",
+      "Veloc. de mov.: +1.75 m/s",
+      "Duração da aceleração: 3s"
     ]
   },
   {
@@ -453,10 +492,13 @@
     "is_active": true,
     "description": "Provides Bullet Resist to nearby friendly units.\nProvides move speed and fire rate to you and nearby allies. Minions get double value.",
     "stats": [
-      "Move Speed: 3mm",
-      "Fire Rate: 34%",
-      "Bullet Resist: 10%",
-      "Active Radius: 15mm"
+      "Velocidade de corrida: +1.5 m/s",
+      "Resist. balística: +17%",
+      "Raio: 35 m",
+      "Velocidade de movimento: +2.25 m/s",
+      "Taxa de disparo: +26%",
+      "Raio ativo: 35 m",
+      "Duração: 7s"
     ]
   },
   {
@@ -468,9 +510,11 @@
     "is_active": false,
     "description": "When you are above 65% health, deal additional Weapon Damage and your bullets reduce enemy Bullet Resist.",
     "stats": [
-      "Bullet Resist: -12%",
-      "Bonus Health: 150",
-      "Weapon Damage: 25%"
+      "Regeneração fora de combate: +4.5",
+      "Vida adicional: +125",
+      "Dano bélico: +35%",
+      "Resist. balística: -10%",
+      "Duração: 8s"
     ]
   },
   {
@@ -482,10 +526,11 @@
     "is_active": false,
     "description": "Reduces nearby enemies' Bullet Resist and Fire Rate. If there is only one enemy hero nearby, this effect is doubled.",
     "stats": [
-      "Fire Rate: 5%",
-      "Bullet Resist: -6%",
-      "Bonus Health: 125",
-      "Sprint Speed: 3mm"
+      "Vida adicional: +100",
+      "Velocidade de corrida: +0.75 m/s",
+      "Resist. balística: -10%",
+      "Taxa de disparo: 15%",
+      "Raio: 15 m"
     ]
   },
   {
@@ -497,10 +542,12 @@
     "is_active": false,
     "description": "When in close range to your target, gain Weapon Damage and your bullets apply a Movement Slow.",
     "stats": [
-      "Weapon Damage: 30%",
-      "Melee Resist: 30%",
-      "Bonus Health: 150",
-      "Move Speed: 4%"
+      "Vida adicional: +75",
+      "Resist. a golpes: +30%",
+      "Dano bélico: +50%",
+      "Vel. de mov.: 20%",
+      "Desaceleração: 2.5s",
+      "Distância máxima: 15 m"
     ]
   },
   {
@@ -512,10 +559,15 @@
     "is_active": true,
     "description": "Become Stealthed. Whenever you take damage while Stealthed you get briefly revealed.\nAttacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Weapon Damage and Spirit Power.",
     "stats": [
-      "Out of Combat Regen: 20",
-      "Ambush Weapon Damage: 35%",
-      "Ambush Spirit Power: 35",
-      "Cooldown: -17s"
+      "Regeneração fora de combate: +5",
+      "Velocidade de corrida: +2 m/s",
+      "Furtividade: 13s",
+      "Raio de detecção: 20 m",
+      "Vel. de corrida invis.: +5 m/s",
+      "Dano bélico: 50%",
+      "Poder espiritual: 25",
+      "Emboscada: 5s",
+      "Tempo até emboscada máx.: 6s"
     ]
   },
   {
@@ -527,10 +579,14 @@
     "is_active": false,
     "description": "Deal additional Weapon Damage when beyond a minimum distance from your target.",
     "stats": [
-      "Weapon Damage: 40%",
-      "Weapon Fall-off Range: 10%",
-      "Bullet Velocity: 45%",
-      "Weapon Damage: 15%"
+      "Veloc. das balas: +60%",
+      "Dano bélico: +10%",
+      "Velocidade de corrida: +1 m/s",
+      "Veloc. de mov.: -0.7 m/s",
+      "Dist. até redução de dano: +18%",
+      "Aprox. da arma: +25%",
+      "Dano bélico: +60%",
+      "Distância mínima: 15 m"
     ]
   },
   {
@@ -542,9 +598,13 @@
     "is_active": false,
     "description": "Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them.\nLanding headshots against the target reduces their Spirit Resist further.",
     "stats": [
-      "Spirit Resist on Headshot: -5%",
-      "Spirit Lifesteal: 10%",
-      "Spirit Resist: -10%"
+      "Vida adicional: +75",
+      "Resist. espiritual: -8%",
+      "Roubo espiritual: +10%",
+      "Resistência espiritual ao atirar na cabeça: -7%",
+      "Duração: 8s",
+      "Máximo de acúmulos: 4",
+      "Frequência máx.: 2s"
     ]
   },
   {
@@ -556,8 +616,11 @@
     "is_active": false,
     "description": "Your bullets have a chance to shock your target. The shock will jump to a nearby enemy.",
     "stats": [
-      "Shock Damage: 25",
-      "Damage on Jump: 25"
+      "Dano elétrico: 33",
+      "Chance de ocorrer: 15%",
+      "Frequência máx.: 0.2s",
+      "Máximo de saltos: 4",
+      "Raio do salto: 8 m"
     ]
   },
   {
@@ -569,9 +632,10 @@
     "is_active": false,
     "description": "Your bullets build up a Bleed on enemies, causing them to lose a percentage of their Max Health over time. Also reduces Incoming Healing on the bleeding target.",
     "stats": [
-      "Incoming Healing: -30%",
-      "Incoming Healing: -30%",
-      "Bleed Damage: 0.7% DPS"
+      "Dano do sangramento: 1.9% de dano por segundo",
+      "Cura recebida: -40%",
+      "Duração: 4s",
+      "Carga por disparo: 1.28%"
     ]
   },
   {
@@ -583,10 +647,14 @@
     "is_active": false,
     "description": "Your bullets build up a Movement Slow on enemies.",
     "stats": [
-      "Debuff Resist: 10%",
-      "Weapon Damage: 35%",
-      "Move Speed: 16%",
-      "Dash Distance: -8%"
+      "Resist. a malefícios: +22%",
+      "Recuperação de vigor: -14%",
+      "Veloc. de mov.: -0.5 m/s",
+      "Dano bélico: +30%",
+      "Vel. de mov.: 24%",
+      "Distância do avanço: -20%",
+      "Desaceleração: 3.5s",
+      "Carga por disparo: 0.7%"
     ]
   },
   {
@@ -598,9 +666,9 @@
     "is_active": false,
     "description": "Your Bullets have a chance to become unavoidable, piercing through enemies and ignoring their Bullet Resistance.",
     "stats": [
-      "Bullet Velocity: 55%",
-      "Proc Chance: 20%",
-      "Weapon Damage: 30%"
+      "Veloc. das balas: +60%",
+      "Dano bélico: +8%",
+      "Chance de ocorrer: 60%"
     ]
   },
   {
@@ -612,11 +680,15 @@
     "is_active": true,
     "description": "Launch a projectile that deals damage, applies a strong slow that recovers over time, prevents Stamina usage and Silences their movement-based items and abilities.",
     "stats": [
-      "Proc Chance: 5%",
-      "Fire Rate: 15%",
-      "Shock Damage: 25",
-      "Cooldown: -32s",
-      "Damage: 25"
+      "Taxa de disparo: +5%",
+      "Dano elétrico: 37",
+      "Chance de ocorrer: 20%",
+      "Frequência máx.: 0.2s",
+      "Máximo de saltos: 6",
+      "Raio do salto: 10 m",
+      "Dano: 100",
+      "Veloc. de mov. máx.: 60%",
+      "Desaceleração: 3s"
     ]
   },
   {
@@ -628,11 +700,11 @@
     "is_active": false,
     "description": "Landing a Headshot will reduce their Bullet, Spirit Resist, and Incoming Healing.",
     "stats": [
-      "Spirit Resist: -12%",
-      "Bullet Resist: -12%",
-      "Incoming Healing: -25%",
-      "Incoming Healing: -25%",
-      "Bonus Health: 150"
+      "Vida adicional: +125",
+      "Resist. balística: -16%",
+      "Resist. espiritual: -16%",
+      "Cura recebida: -40%",
+      "Duração: 12s"
     ]
   },
   {
@@ -644,11 +716,15 @@
     "is_active": false,
     "description": "Your melee damage will restore ammo and apply a stacking bullet resist debuff on enemies. Heavy melee applies 2 stacks.\nIf the target reaches max stacks, they will be stunned.",
     "stats": [
-      "Heavy Melee Distance: 40%",
-      "Bullet Resist: 12%",
-      "Melee Damage: 15%",
-      "Bullet Resist: -4%",
-      "Bonus Heavy Damage: 15%"
+      "Dano de golpes: +22%",
+      "Resist. balística: +12%",
+      "Distância do golpe pesado: 60%",
+      "Dano pesado adicional: 25%",
+      "Munição: 15%",
+      "Resist. balística: -5%",
+      "Máximo de acúmulos: 6",
+      "Duração: 0.75s",
+      "Duração: 8s"
     ]
   },
   {
@@ -660,10 +736,13 @@
     "is_active": false,
     "description": "While you are below 50% health, you gain stat bonuses for a duration and existing debuffs on you are reduced.",
     "stats": [
-      "Bonus Health: 125",
-      "Fire Rate: 20%",
-      "Move Speed: 3m m/s",
-      "Debuff Resist: 15%"
+      "Vida adicional: +160",
+      "Taxa de disparo: +15%",
+      "Roubo balístico: +10%",
+      "Velocidade de movimento: 4 m/s",
+      "Taxa de disparo: 40%",
+      "Resist. a malefícios: +40%",
+      "Duração: 10s"
     ]
   },
   {
@@ -675,8 +754,9 @@
     "is_active": false,
     "description": "Each hero kill grants permanent Fire Rate (up to a max of 8 times). Death results in the loss of 1 stack.",
     "stats": [
-      "Fire Rate per Kill: 8%",
-      "Weapon Damage: 60%"
+      "Dano bélico: +85%",
+      "Vida máxima: -13%",
+      "Taxa de disp. por vítima: 7%"
     ]
   },
   {
@@ -688,9 +768,9 @@
     "is_active": false,
     "description": "Your bullets have a chance to be empowered, causing them to deal bonus weapon damage on hit.\nBonus damage cannot Crit.",
     "stats": [
-      "Bonus Weapon Damage: 30%",
-      "Max Ammo: 40%",
-      "Proc Chance: 5%"
+      "Munição máxima: +30%",
+      "Dano bélico adicional: 100%",
+      "Chance de ocorrer: 25%"
     ]
   },
   {
@@ -702,8 +782,10 @@
     "is_active": false,
     "description": "Your bullets will ricochet on enemies near your target, applying any bullet procs and dealing a percentage of the original damage.",
     "stats": [
-      "Ricochet Damage: 15%",
-      "Fire Rate: 25%"
+      "Taxa de disparo: +18%",
+      "Dano ricocheteado: 65%",
+      "Ricocheteadas: 2",
+      "Alcance do ricochete: 13 m"
     ]
   },
   {
@@ -715,9 +797,11 @@
     "is_active": false,
     "description": "Your bullets build up to a Silence. Victims are immune to the build up for 10s after silence expires.",
     "stats": [
-      "Spirit Damage Reduction: -15%",
-      "Silence Duration: 1.25s",
-      "Spirit Resist: 15%"
+      "Resist. espiritual: +12%",
+      "Redução de dano espiritual: -25%",
+      "Duração: 6s",
+      "Duração da imunidade: 10s",
+      "Carga por disparo: 1.04%"
     ]
   },
   {
@@ -729,9 +813,11 @@
     "is_active": false,
     "description": "While in-combat whenever you cast an ability or item, gain a stacking buff that improves fire rate and reload speed.\nEach stack refreshes the duration.",
     "stats": [
-      "Reload Time: -3%",
-      "Fire Rate: 6%",
-      "Ability Cooldown Reduction: 8%"
+      "Redução da recarga de habilidades: +5%",
+      "Taxa de disparo: +11%",
+      "Recarregamento: -10%",
+      "Máximo de acúmulos: 6",
+      "Duração do efeito: 18s"
     ]
   },
   {
@@ -743,12 +829,15 @@
     "is_active": false,
     "description": "Gain bonus Fire Rate, Spirit Power and Spirit Lifesteal by charging up when shooting heroes.",
     "stats": [
-      "Ability Duration: 15%",
-      "Spirit Power: 30",
-      "Fire Rate: 20%",
-      "Spirit Lifesteal: 15%",
-      "Bonus Health: 80",
-      "Spirit Power: 9"
+      "Duração das habilidades: +13%",
+      "Roubo espiritual: +15%",
+      "Vida adicional: +90",
+      "Poder espiritual: +8",
+      "Taxa de disparo: +25%",
+      "Poder espiritual: +30",
+      "Roubo de vida espiritual: +10%",
+      "Carga por disparo: 1.08%",
+      "Duração: 15s"
     ]
   },
   {
@@ -760,13 +849,13 @@
     "is_active": false,
     "description": "Your next bullet applies a powerful debuff reducing the enemy's damage output, healing and movement speed. It also deals bonus spirit damage based on the target's current Health.\nThe bullet is larger and penetrates through targets.",
     "stats": [
-      "Dash Distance: -9%",
-      "Current Health Damage: 5%",
-      "Move Speed: 8%",
-      "Incoming Healing: -15%",
-      "Incoming Healing: -15%",
-      "Damage Penalty: -15%",
-      "Cooldown: -1s"
+      "Vida atual como dano: 10%",
+      "Penalidade de dano: -40%",
+      "Cura recebida: -40%",
+      "Raio da bala: 1.5 m",
+      "Duração: 4s",
+      "Velocidade de movimento: 32%",
+      "Distância do avanço: -36%"
     ]
   },
   {
@@ -778,9 +867,9 @@
     "is_active": false,
     "description": "You have infinite ammo.",
     "stats": [
-      "Bullet Velocity: 100%",
-      "Fire Rate: 20%",
-      "Proc Chance: 10%"
+      "Veloc. das balas: +200%",
+      "Taxa de disparo: +35%",
+      "Chance de ocorrer: 65%"
     ]
   },
   {
@@ -792,9 +881,11 @@
     "is_active": false,
     "description": "Every time you land a heavy melee, your existing cooldowns get reduced.",
     "stats": [
-      "Heavy Melee Distance: 50%",
-      "Melee Resist: 15%",
-      "Cooldown Reduction on Hit: 6%"
+      "Resist. a golpes: +50%",
+      "Dano de golpes: +30%",
+      "Distância do golpe pesado: 150%",
+      "Redução de recargas ao acertar: 16%",
+      "Redução mín.: 4s"
     ]
   },
   {
@@ -806,7 +897,7 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Bonus Health: 115"
+      "Vida adicional: +210"
     ]
   },
   {
@@ -818,7 +909,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Health Regen: 9"
+      "Regeneração fora de combate: +1.5",
+      "Regeneração de vida: +2.5"
     ]
   },
   {
@@ -830,8 +922,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Stamina: 1",
-      "Stamina Recovery: 14%"
+      "Recuperação de vigor: +12%",
+      "Vigor: +1"
     ]
   },
   {
@@ -843,9 +935,9 @@
     "is_active": true,
     "description": "Gain a Barrier for a short duration.",
     "stats": [
-      "Barrier: 250",
-      "Out of Combat Regen: 10",
-      "Cooldown: -25s"
+      "Regeneração fora de combate: +1",
+      "Barreira: 200",
+      "Duração da barreira: 4s"
     ]
   },
   {
@@ -857,9 +949,10 @@
     "is_active": true,
     "description": "Grant Regen and Sprint Speed to the target. Gets dispelled if you take damage from enemy players or objectives. Can be self-cast.",
     "stats": [
-      "Total HP Regen: 600",
-      "Sprint Speed: 6mm",
-      "Cooldown: -60s"
+      "Regeneração de vida total: 300",
+      "Velocidade de corrida: +2 m/s",
+      "Regeneração: 20s",
+      "Alcance de uso: 30 m"
     ]
   },
   {
@@ -871,8 +964,8 @@
     "is_active": false,
     "description": "Your next Melee attack heals you.\nThis heal is 30% effective vs non-heroes.\nCooldown is 1.5x as long for Light Melee hits.",
     "stats": [
-      "Melee Damage: 12%",
-      "Cooldown: -6s"
+      "Dano de golpes: +12%",
+      "Cura por golpe: 100"
     ]
   },
   {
@@ -884,10 +977,12 @@
     "is_active": false,
     "description": "On a successful Parry against an enemy Hero, Heal yourself for the damage parried and returns that damage to the target, and temporarily gain increased damage.",
     "stats": [
-      "Parry Cooldown: 0.5s",
-      "Melee Resist: 22%",
-      "Bonus Damage: 20%",
-      "Bonus Health: 150"
+      "Intervalo entre aparadas: 1.25s",
+      "Resist. a golpes: +18%",
+      "Vida adicional: +75",
+      "Dano adicional: +30%",
+      "Dano aparado como cura: 100%",
+      "Duração do efeito: 6s"
     ]
   },
   {
@@ -899,8 +994,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Out of Combat Regen: 8",
-      "Sprint Speed: 12mm"
+      "Regeneração fora de combate: +2",
+      "Velocidade de corrida: +2 m/s"
     ]
   },
   {
@@ -912,10 +1007,10 @@
     "is_active": false,
     "description": "While you are above 65% health, gain weapon damage and bonus fire rate.",
     "stats": [
-      "Out of Combat Regen: 3",
-      "Bullet Resist: 12%",
-      "Weapon Damage: 15%",
-      "Fire Rate: 8%"
+      "Regeneração fora de combate: +3",
+      "Resist. balística: +18%",
+      "Dano bélico: +22%",
+      "Taxa de disparo: +7%"
     ]
   },
   {
@@ -927,8 +1022,9 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Bullet Lifesteal: 16%",
-      "Bonus Health: 120"
+      "Vida adicional: +90",
+      "Dano bélico: +10%",
+      "Roubo balístico: +15%"
     ]
   },
   {
@@ -940,7 +1036,8 @@
     "is_active": false,
     "description": "Reduces the duration of all negative effects applied to you.",
     "stats": [
-      "Debuff Resist: 15%"
+      "Vida adicional: +90",
+      "Resist. a malefícios: +25%"
     ]
   },
   {
@@ -952,10 +1049,10 @@
     "is_active": false,
     "description": "While you are above 65% health, gain bonus Spirit and Cooldown Reduction.",
     "stats": [
-      "Spirit Resist: 13%",
-      "Out of Combat Regen: 3",
-      "Spirit Power: 15",
-      "Ability Cooldown Reduction: 7%"
+      "Regeneração fora de combate: +2",
+      "Resist. espiritual: +18%",
+      "Poder espiritual: +15",
+      "Redução da recarga de habilidades: +5%"
     ]
   },
   {
@@ -967,9 +1064,9 @@
     "is_active": false,
     "description": "Reduces the effect of enemy Move Speed penalties.",
     "stats": [
-      "Slow Resist: 30%",
-      "Move Speed: 2m m",
-      "Out of Combat Regen: 8"
+      "Regeneração fora de combate: +2",
+      "Veloc. de mov.: +2 m/s",
+      "Resist. a desacelerações: +25%"
     ]
   },
   {
@@ -981,11 +1078,12 @@
     "is_active": true,
     "description": "Provide the target with a Barrier and temporary Move Speed.\nCan be self-cast.\nCooldown is reduced by half when cast on someone else.",
     "stats": [
-      "Ability Range: 12%",
-      "Radius: 12%",
-      "Barrier: 250",
-      "ChannelMoveSpeed: 2m",
-      "Cooldown: -12s"
+      "Regeneração fora de combate: +1.5",
+      "Alcance das habilidades: +8%",
+      "Barreira: 250",
+      "Veloc. de mov.: +2.75 m/s",
+      "Duração do efeito: 6s",
+      "Alcance de uso: 40 m"
     ]
   },
   {
@@ -997,10 +1095,10 @@
     "is_active": false,
     "description": "Your spirit damage reduces the enemy's Incoming Healing. If an enemy hero dies under this effect, you receive a large heal.",
     "stats": [
-      "Incoming Healing: -20%",
-      "Incoming Healing: -20%",
-      "Spirit Power: 11",
-      "Heal On Hero Kill: 125"
+      "Poder espiritual: +7",
+      "Cura recebida: -35%",
+      "Cura ao matar heróis: 170",
+      "Duração: 8s"
     ]
   },
   {
@@ -1012,8 +1110,8 @@
     "is_active": false,
     "description": "Increases the effectiveness of your healing.",
     "stats": [
-      "HealAmpRegenPercent: 15%",
-      "Outgoing Healing: 15%"
+      "Regeneração fora de combate: +2",
+      "Cura concedida: +20%"
     ]
   },
   {
@@ -1025,8 +1123,9 @@
     "is_active": false,
     "description": "Gain a Barrier when you are Stunned, Chained, Immobilized, Slept or Silenced.",
     "stats": [
-      "Barrier: 375",
-      "Cooldown: -15s"
+      "Regeneração fora de combate: +1",
+      "Barreira: 325",
+      "Duração: 10s"
     ]
   },
   {
@@ -1038,11 +1137,10 @@
     "is_active": true,
     "description": "When an enemy uses an ability within 32mm range from you, store one Restoration Stack.\nConsume all stacks to heal yourself and replenish up to 3 stamina based on how many stacks you have.",
     "stats": [
-      "Spirit Resist: 10%",
-      "Heal Per Stack: 30",
-      "Cooldown: -8s",
-      "Max Stamina Restore: 2",
-      "Min Stamina Restore: 2"
+      "Resist. espiritual: +8%",
+      "Cura por acúmulo: 16",
+      "Máximo de acúmulos: 25",
+      "Máx. de vigor restaurado: 3"
     ]
   },
   {
@@ -1054,10 +1152,10 @@
     "is_active": true,
     "description": "Automatically fire a bullet towards any attacker who damages you with their abilities or weapon.",
     "stats": [
-      "Bullet Resist: 16%",
-      "Spirit Damage Returned: 15%",
-      "Bullet Damage Returned: 25%",
-      "Cooldown: -10s"
+      "Resist. balística: +10%",
+      "Dano balístico devolvido: 65%",
+      "Dano espiritual devolvido: 25%",
+      "Duração: 6.5s"
     ]
   },
   {
@@ -1069,9 +1167,9 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Spirit Lifesteal: 14%",
-      "Bonus Health: 80",
-      "Spirit Power: 9"
+      "Vida adicional: +90",
+      "Poder espiritual: +8",
+      "Roubo espiritual: +15%"
     ]
   },
   {
@@ -1083,10 +1181,12 @@
     "is_active": false,
     "description": "Gain a Barrier whenever you take significant spirit damage from enemy Heroes in a small time frame.",
     "stats": [
-      "Out of Combat Regen: 3",
-      "Barrier: 175",
-      "Spirit Resist: 20%",
-      "Cooldown: -20s"
+      "Regeneração fora de combate: +2.5",
+      "Barreira: 300",
+      "Resist. espiritual: +15%",
+      "Limiar de dano: 225",
+      "Janela de tempo: 3.5s",
+      "Duração da barreira: 8s"
     ]
   },
   {
@@ -1098,11 +1198,13 @@
     "is_active": false,
     "description": "Whenever you score an assist or kill, gain extra sprint, ability range and passive soul generation. This effect stacks and persists through death.",
     "stats": [
-      "StackingTechRadiusMultiplier: 3",
-      "Ability Range: 3%",
-      "Out of Combat Regen: 6",
-      "Sprint Speed: 12mm",
-      "Max Stacks: 83"
+      "Dano bélico contra não heróis: -15%",
+      "Velocidade de corrida: +2 m/s",
+      "Regeneração fora de combate: +2",
+      "Velocidade de corrida: +0.15 m/s",
+      "Alcance das habilidades: +0.75%",
+      "Almas por minuto: 16",
+      "Máximo de acúmulos: 16"
     ]
   },
   {
@@ -1114,10 +1216,12 @@
     "is_active": false,
     "description": "Gain a Barrier whenever you take significant weapon damage from enemy Heroes in a small time frame.",
     "stats": [
-      "Out of Combat Regen: 3",
-      "Barrier: 225",
-      "Bullet Resist: 15%",
-      "Cooldown: -20s"
+      "Regeneração fora de combate: +2.5",
+      "Barreira: 300",
+      "Resist. balística: +18%",
+      "Limiar de dano: 250",
+      "Janela de tempo: 4s",
+      "Duração da barreira: 8s"
     ]
   },
   {
@@ -1129,8 +1233,9 @@
     "is_active": false,
     "description": "When below 50% health, gain additional Bullet Resist.",
     "stats": [
-      "Bullet Resist: 10%",
-      "Bullet Resist: 10%"
+      "Regeneração fora de combate: +5",
+      "Resist. balística: +35%",
+      "Resist. balística: +15%"
     ]
   },
   {
@@ -1142,11 +1247,13 @@
     "is_active": false,
     "description": "Your next parry protects you from the damage and effects of enemy abilities and items. On a successful spell parry heal and gain move speed and Spirit.",
     "stats": [
-      "Spirit Power: 20",
-      "Bonus Health: 150",
-      "Healing: 250",
-      "Move Speed: 2m m",
-      "Cooldown: -8s"
+      "Vida adicional: +50",
+      "Poder espiritual: +5",
+      "Cura: 150",
+      "Poder espiritual: 20",
+      "Veloc. de mov.: +1.75 m/s",
+      "Duração do efeito: 6s",
+      "Aparada de habilidades: 0.8s"
     ]
   },
   {
@@ -1158,9 +1265,10 @@
     "is_active": true,
     "description": "Purge all non-ultimate negative effects currently applied to you. If any effects were removed, heal yourself and gain a move speed bonus.\nCannot be used while Stunned or Slept.",
     "stats": [
-      "Heal Amount: 150",
-      "Spirit Resist: 20%",
-      "Cooldown: -25s"
+      "Resist. espiritual: +10%",
+      "Cura: 250",
+      "Velocidade de movimento: +2 m/s",
+      "Duração do efeito: 3s"
     ]
   },
   {
@@ -1172,10 +1280,10 @@
     "is_active": false,
     "description": "After not taking damage for a period, gain health regen.\nWhen you are above 75% health, you have bonus Move Speed.",
     "stats": [
-      "Restore Delay: -6 s",
-      "Bonus Health: 375",
-      "Move Speed: 1m m",
-      "Max Health Regen: 1 %"
+      "Vida adicional: +375",
+      "Atraso de recuperação: +10s",
+      "Vida máxima regenerada: +2.25%",
+      "Veloc. de mov.: +1.5 m/s"
     ]
   },
   {
@@ -1187,10 +1295,13 @@
     "is_active": true,
     "description": "Grants Fire Rate, Spirit Resistance and Move Speed, and removes the Move Speed penalty while shooting, but Silences you and disables stamina usage and regeneration.",
     "stats": [
-      "Bullet Lifesteal: 28%",
-      "Fire Rate: 25%",
-      "Spirit Resist: 20%",
-      "Bonus Health: 110"
+      "Roubo balístico: +15%",
+      "Vida adicional: +100",
+      "Dano bélico: +10%",
+      "Taxa de disparo: 32%",
+      "Velocidade de movimento: +1.5 m/s",
+      "Resist. espiritual: +40%",
+      "Duração: 6.5s"
     ]
   },
   {
@@ -1202,10 +1313,11 @@
     "is_active": true,
     "description": "Heal yourself and nearby allies.",
     "stats": [
-      "Radius: 12%",
-      "Ability Range: 12%",
-      "Spirit Power: 12",
-      "Total HP Regen: 425"
+      "Alcance das habilidades: +5%",
+      "Poder espiritual: 8",
+      "Regeneração de vida total: 325",
+      "Regeneração: 2s",
+      "Raio: 18 m"
     ]
   },
   {
@@ -1217,9 +1329,12 @@
     "is_active": false,
     "description": "Your Melee Attack applies Movement Slow and heals you for a percentage of the Melee Damage dealt plus a fixed amount.\nThis heal is 40% effective vs non-heroes.\nCooldown is 1.5x as long for Light Melee hits.",
     "stats": [
-      "Melee Damage: 10%",
-      "Bonus Health: 125",
-      "Cooldown: -3s"
+      "Vida adicional: +125",
+      "Dano de golpes: +16%",
+      "Vel. de mov.: 48%",
+      "Cura por golpe: 120",
+      "Dano de golpes convertido em cura: 35%",
+      "Desaceleração: 2.5s"
     ]
   },
   {
@@ -1231,9 +1346,10 @@
     "is_active": true,
     "description": "Launch yourself high into the air and grant yourself a Barrier. While in the air, you can use the active again to drop down faster.\nCannot be used for 5s if attacked by enemy Hero.",
     "stats": [
-      "Cooldown: -35s",
-      "Barrier: 275",
-      "Interrupt Cooldown: -3s"
+      "Barreira: 200",
+      "Recarga quando interrompida: 5s",
+      "Duração da barreira: 8s",
+      "Controle aéreo: +50%"
     ]
   },
   {
@@ -1245,10 +1361,11 @@
     "is_active": true,
     "description": "Become immune to bullets.",
     "stats": [
-      "Active Movespeed Penalty: 6.5mm",
-      "Dash Distance: 60%",
-      "Cooldown: -2s",
-      "Bullet Resist: 5%"
+      "Resist. balística: +12%",
+      "Penalid. vel. mov. ativa: -1.5 m/s",
+      "Escala da gravidade: 20%",
+      "Distância do avanço: -20%",
+      "Duração: 5s"
     ]
   },
   {
@@ -1260,10 +1377,11 @@
     "is_active": true,
     "description": "Heals a target allied hero and yourself for a percentage of Max Health. Once while healing, you can Pull the target towards you. Can be self-cast.",
     "stats": [
-      "Radius: 20%",
-      "Ability Range: 20%",
-      "Heal Amount: 15%",
-      "Cooldown: -45s"
+      "Velocidade de corrida: +0.75 m/s",
+      "Alcance das habilidades: +6%",
+      "Cura: 20%",
+      "Canalização: 2.5s",
+      "Alcance de uso: 35 m"
     ]
   },
   {
@@ -1275,8 +1393,9 @@
     "is_active": false,
     "description": "When below 50% health, gain additional Spirit Resist.",
     "stats": [
-      "Spirit Resist: 10%",
-      "Spirit Resist: 10%"
+      "Regeneração fora de combate: +3",
+      "Resist. espiritual: +30%",
+      "Resist. espiritual: +15%"
     ]
   },
   {
@@ -1288,9 +1407,9 @@
     "is_active": false,
     "description": "Allows an additional use of Air Jump or Air Dash before landing.",
     "stats": [
-      "Stamina: 2",
-      "Air Jump/Dash Distance: 40%",
-      "Stamina Recovery: 15%"
+      "Vigor: +2",
+      "Recuperação de vigor: +18%",
+      "Distância do pulo e avanço aéreo: 23%"
     ]
   },
   {
@@ -1302,14 +1421,11 @@
     "is_active": false,
     "description": "Walking through a cosmic veil grants you Stealth, Heal and increased Move Speed.",
     "stats": [
-      "Spirit Power: 25",
-      "Invis Sprint Speed: 6mm",
-      "Heal: 250",
-      "Cooldown: -9s",
-      "Invisibility Duration: 4s",
-      "Invis Move Speed: 4mm",
-      "Out of Combat Regen: 8",
-      "Sprint Speed: 12mm"
+      "Vida adicional: +125",
+      "Poder espiritual: 6",
+      "Veloc. invisível: 3.5 m/s",
+      "Cura: 85",
+      "Duração da invisibilidade: 8s"
     ]
   },
   {
@@ -1321,9 +1437,9 @@
     "is_active": true,
     "description": "Teleport straight ahead, gaining Bullet Resist.",
     "stats": [
-      "Bullet Resist: 20%",
-      "Teleport Range: 9mm",
-      "Cooldown: -3s"
+      "Distância percorrida: 11 m",
+      "Resist. balística: +30%",
+      "Duração do efeito: 6s"
     ]
   },
   {
@@ -1335,11 +1451,11 @@
     "is_active": false,
     "description": "When you would take lethal damage, instead become temporarily death immune and remove all non-stun debuffs.\nWhile death immune, you deal reduced damage and have reduced healing.",
     "stats": [
-      "Damage Reduction: 90%",
-      "Incoming Healing: 90%",
-      "Incoming Healing: 90%",
-      "Death Immunity Duration: 0.5s",
-      "Cooldown: -20s"
+      "Vida adicional: +200",
+      "Resist. balística: +15%",
+      "Imunidade à morte: 4.5s",
+      "Redução de dano: -60%",
+      "Cura recebida: -60%"
     ]
   },
   {
@@ -1351,12 +1467,15 @@
     "is_active": true,
     "description": "Grow larger in size, gaining bullet resist, spirit resist, and melee damage.\nNearby enemies suffer from slow and have reduced dash speed.",
     "stats": [
-      "Base Health: 15%",
-      "ModelScaleGrowth: 0.2",
-      "Model Scale: 20%",
-      "Bullet Resist: 10%",
-      "Spirit Resist: 10%",
-      "Cooldown: -7s"
+      "Dano bélico: +15%",
+      "Vida base: 25%",
+      "Resist. balística: 35%",
+      "Resist. espiritual: 35%",
+      "Dano de golpes: +30%",
+      "Vel. de mov.: 24%",
+      "Raio: 14 m",
+      "Duração: 7s",
+      "Aumento do modelo: 20%"
     ]
   },
   {
@@ -1368,9 +1487,12 @@
     "is_active": true,
     "description": "Remove all non-stun debuffs from the target and provide them with a Barrier and Move Speed.\nCan be self-cast. Cooldown is reduced by half when cast on someone else.",
     "stats": [
-      "Cooldown: -27s",
-      "Radius: 10%",
-      "Ability Range: 10%"
+      "Alcance das habilidades: +10%",
+      "Regeneração fora de combate: +1.5",
+      "Barreira: 600",
+      "Veloc. de mov.: +2.75 m/s",
+      "Duração do efeito: 6s",
+      "Alcance de uso: 40 m"
     ]
   },
   {
@@ -1382,10 +1504,11 @@
     "is_active": false,
     "description": "Upon casting an ultimate ability gain a Barrier and temporary Spirit Power.",
     "stats": [
-      "Ability Duration: 15%",
-      "Spirit Power: 55",
-      "Barrier: 500",
-      "Cooldown: -14s"
+      "Duração das habilidades: +15%",
+      "Redução de recarga da Suprema: +10%",
+      "Barreira: 1000",
+      "Poder espiritual: +40",
+      "Duração do efeito: 20s"
     ]
   },
   {
@@ -1397,12 +1520,13 @@
     "is_active": false,
     "description": "Applying heal to yourself or an ally grants the target bonus fire rate and bonus move speed.\nDoes not apply on innate Regen or passive Bullet/Spirit Lifesteals.",
     "stats": [
-      "HealAmpRegenPercent: 10%",
-      "Outgoing Healing: 10%",
-      "Spirit Resist: 10%",
-      "Move Speed: 2m m",
-      "Fire Rate: 20%",
-      "Health Regen: 6"
+      "Resist. espiritual: +10%",
+      "Regeneração de vida: +6",
+      "Regeneração fora de combate: +4",
+      "Cura concedida: +25%",
+      "Taxa de disparo: +35%",
+      "Veloc. de mov.: +1.25 m/s",
+      "Duração do efeito: 7s"
     ]
   },
   {
@@ -1414,10 +1538,11 @@
     "is_active": false,
     "description": "The next Stun, Chain, Immobilize, Sleep, Silence or Fear is automatically cleansed. When this happens, you gain a barrier and all your ability cooldowns get reduced by 20%.",
     "stats": [
-      "Bullet Resist: 14%",
-      "Spirit Resist: 14%",
-      "Cooldown: -35s",
-      "Barrier: 450"
+      "Regeneração fora de combate: +2",
+      "Resist. balística: +10%",
+      "Resist. espiritual: +10%",
+      "Barreira: 325",
+      "Duração: 10s"
     ]
   },
   {
@@ -1429,11 +1554,13 @@
     "is_active": true,
     "description": "Gain Spirit Lifesteal and Spirit Power.",
     "stats": [
-      "Cooldown: -10s",
-      "Spirit Resist: 10%",
-      "Spirit Power: 30",
-      "Bonus Health: 50",
-      "Spirit Lifesteal: 16%"
+      "Roubo de vida espiritual: +15%",
+      "Resist. espiritual: +10%",
+      "Vida adicional: +100",
+      "Poder espiritual: +8",
+      "Roubo espiritual: +75%",
+      "Poder espiritual: +30",
+      "Duração: 7s"
     ]
   },
   {
@@ -1445,11 +1572,12 @@
     "is_active": false,
     "description": "Your bullets build up to reduce the target's outgoing damage and apply healing reduction.",
     "stats": [
-      "Damage Penalty: -20%",
-      "Incoming Healing: -20%",
-      "Incoming Healing: -20%",
-      "Bonus Health: 125",
-      "Weapon Damage: 20%"
+      "Dano bélico: +10%",
+      "Vida adicional: +150",
+      "Penalidade de dano: -30%",
+      "Cura recebida: -40%",
+      "Duração: 5s",
+      "Carga por disparo: 0.77%"
     ]
   },
   {
@@ -1461,11 +1589,12 @@
     "is_active": false,
     "description": "Enemies that shoot you have their Fire Rate slowed.",
     "stats": [
-      "Move Speed: 3.5m m",
-      "Melee Resist: 15%",
-      "Fire Rate: 20%",
-      "Slow Resist: 15%",
-      "Health Regen: 8"
+      "Veloc. de mov.: +2.5 m/s",
+      "Resist. a golpes: +25%",
+      "Regeneração de vida: +15",
+      "Resist. a desacelerações: +50%",
+      "Taxa de disparo: 40%",
+      "Duração: 4s"
     ]
   },
   {
@@ -1477,11 +1606,11 @@
     "is_active": false,
     "description": "Reduces the effect of enemy applied healing reduction.",
     "stats": [
-      "Bullet Lifesteal: 15%",
-      "Spirit Lifesteal: 15%",
-      "Bonus Health: 200",
-      "Spirit Power: 15",
-      "Weapon Damage: 15%"
+      "Vida adicional: +180",
+      "Dano bélico: +12%",
+      "Poder espiritual: +12",
+      "Roubo espiritual: +30%",
+      "Roubo balístico: +30%"
     ]
   },
   {
@@ -1493,10 +1622,12 @@
     "is_active": true,
     "description": "Teleport to an enemy target and pull them to the ground. Dealing damage, Move speed reduction and Disarm.",
     "stats": [
-      "Spirit Power: 22",
-      "Weapon Damage: 20%",
-      "Cooldown: -20s",
-      "Impact Damage: 100"
+      "Dano bélico: +15%",
+      "Poder espiritual: +8",
+      "Vel. de mov.: 40%",
+      "Dano no impacto: 75",
+      "Alcance de uso: 25 m",
+      "Duração do malefício: 3s"
     ]
   },
   {
@@ -1508,8 +1639,9 @@
     "is_active": false,
     "description": "Gain a chance to either deflect incoming bullets, preventing all weapon damage or prevent all on-hit effects from bullets.",
     "stats": [
-      "Deflection Percent: 15%",
-      "On-Hit Prevention Percent: 15%"
+      "Vida adicional: +130",
+      "Chance de desvio: 30%",
+      "Chance de ignorar efeitos: 50%"
     ]
   },
   {
@@ -1521,8 +1653,11 @@
     "is_active": false,
     "description": "Your bullets temporarily steal Max HP from enemies. Enemies regain their stolen health when the debuff expires.",
     "stats": [
-      "Max HP Steal: 1.5%",
-      "Bullet Resist: 10%"
+      "Dano bélico: +15%",
+      "Resist. balística: +10%",
+      "Roubo de vida máxima: 2.5%",
+      "Duração do roubo: 17s",
+      "Frequência máx.: 1.2s"
     ]
   },
   {
@@ -1534,9 +1669,11 @@
     "is_active": false,
     "description": "The next instance of high spirit damage you take is significantly reduced.",
     "stats": [
-      "Spirit Resist: 15%",
-      "Debuff Resist: 15%",
-      "Cooldown: -3s"
+      "Vida adicional: +90",
+      "Resist. espiritual: +18%",
+      "Resist. a malefícios: +25%",
+      "Redução de dano espiritual: 65%",
+      "Limiar de dano: 175"
     ]
   },
   {
@@ -1548,10 +1685,9 @@
     "is_active": true,
     "description": "Temporarily suppress negative status effects and become immune to Stun, Silence, Sleep, Root, and Disarm.\nCannot be used while Stunned or Slept.",
     "stats": [
-      "Duration: 1.25s",
-      "Bonus Health: 75",
-      "Cooldown: -35s",
-      "Debuff Resist: 15%"
+      "Resist. a malefícios: +25%",
+      "Vida adicional: +125",
+      "Duração: 5.5s"
     ]
   },
   {
@@ -1563,11 +1699,14 @@
     "is_active": true,
     "description": "Grants Lifesteal, Fire Rate, and Ammo. This added Ammo is not limited by your max magazine size.",
     "stats": [
-      "Fire Rate: 25%",
-      "Cooldown: -10s",
-      "Bullet Resist: 10%",
-      "Bullet Lifesteal: 16%",
-      "Bonus Health: 110"
+      "Roubo balístico: +15%",
+      "Resist. balística: +10%",
+      "Vida adicional: +100",
+      "Dano bélico: +10%",
+      "Roubo de vida balístico: 75%",
+      "Taxa de disparo: 34%",
+      "Munição: 75%",
+      "Duração: 5s"
     ]
   },
   {
@@ -1579,9 +1718,10 @@
     "is_active": false,
     "description": "Taking heavy hits of spirit damage from an enemy reduces a random ability cooldown.",
     "stats": [
-      "Spirit Power: 26",
-      "Cooldown Reduction per Hit: 2s",
-      "Spirit Resist: 5%"
+      "Resist. espiritual: +22%",
+      "Poder espiritual: +14",
+      "Redução de recargas por acerto: 4s",
+      "Limiar de dano: 75"
     ]
   },
   {
@@ -1593,9 +1733,11 @@
     "is_active": true,
     "description": "Applies an extremely powerful cleanse that replenishes your allies globally.",
     "stats": [
-      "Cooldown: -20s",
-      "Buff Duration: 2s",
-      "Min. Heal: 200"
+      "Cura: 60%",
+      "Recuperação de vigor: +100%",
+      "Velocidade de movimento: +5 m/s",
+      "Cura mín.: 400",
+      "Duração do efeito: 6s"
     ]
   },
   {
@@ -1607,9 +1749,10 @@
     "is_active": false,
     "description": "Block the next debuff that would apply movement lock, Stun, Chained, Immobilize, Sleep, or Fear and become Unstoppable. Also gain a Barrier and bonus move speed",
     "stats": [
-      "Move Speed: 4m m",
-      "Cooldown: -4s",
-      "Barrier: 300"
+      "Barreira: 500",
+      "Veloc. de mov.: +3 m/s",
+      "Duração da irrefreabilidade: 4s",
+      "Duração do efeito: 6s"
     ]
   },
   {
@@ -1621,10 +1764,13 @@
     "is_active": false,
     "description": "When sliding, evade bullets, gain fire rate and deal damage to enemies around you.\nCooldown is per target.",
     "stats": [
-      "Stamina: 2",
-      "Evasion While Sliding: 15",
-      "Damage: 50",
-      "Fire Rate While Sliding: 20%"
+      "Vigor: +2",
+      "Distância ao deslizar: 80%",
+      "Dano: 100",
+      "Esquiva enquanto desliza: 60",
+      "Taxa de disparo enquanto desliza: 60%",
+      "Raio: 12 m",
+      "Frequência máx.: 0.3s"
     ]
   },
   {
@@ -1636,7 +1782,8 @@
     "is_active": false,
     "description": "Periodically gain a random permanent stat buff.",
     "stats": [
-      "Buff Frequency: -0.5s"
+      "Frequência do benefício: 2s",
+      "Tempo de renascimento: -70%"
     ]
   },
   {
@@ -1648,10 +1795,11 @@
     "is_active": true,
     "description": "Removes any positive buffs and prevents stamina usage and healing effects on enemies.",
     "stats": [
-      "End Radius: 6mm",
-      "Bonus Health: 300",
-      "Debuff Resist: 20%",
-      "Damage: 200"
+      "Resist. a malefícios: +40%",
+      "Vida adicional: +300",
+      "Duração: 7s",
+      "Dano: 250",
+      "Raio final: 20 m"
     ]
   },
   {
@@ -1663,9 +1811,12 @@
     "is_active": false,
     "description": "When Airborne, You deal more damage and take reduced damage. Allows unlimited Air Dash and Jumping.",
     "stats": [
-      "In Air Damage: 10%",
-      "In Air Damage Received: -10%",
-      "Stamina Recovery: 30%"
+      "Recuperação de vigor: +120%",
+      "Escala da gravidade: -70%",
+      "Controle aéreo: +100%",
+      "Aceleração aérea: +50%",
+      "Dano causado no ar: +40%",
+      "Dano sofrido no ar: -40%"
     ]
   },
   {
@@ -1677,11 +1828,13 @@
     "is_active": false,
     "description": "Go Invisible on Stamina use with no detection range. Doing a melee attack while invisible will cause you to steal bullet and spirit resistance from them and deal damage over time.",
     "stats": [
-      "Stamina: 1",
-      "Bonus Health: 250",
-      "Resist Stolen: 20%",
-      "Damage Per Second: 125",
-      "Invisibility Duration: 3s"
+      "Vigor: +3",
+      "Vida adicional: +350",
+      "Dano por segundo: 125",
+      "Duração da invisibilidade: 3s",
+      "Duração do roubo: 6s",
+      "Resist. roubada: 40%",
+      "Tempo de desvanecimento: 0.2s"
     ]
   },
   {
@@ -1693,8 +1846,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Bonus Ability Charges: 1",
-      "Bonus Spirit Power for Charged Abilities: 7"
+      "Poder espiritual para habilidades com cargas: 7",
+      "Carga(s) para as habilidades: +1"
     ]
   },
   {
@@ -1706,7 +1859,7 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Spirit Power: 10"
+      "Poder espiritual: +10"
     ]
   },
   {
@@ -1718,10 +1871,10 @@
     "is_active": true,
     "description": "Gain souls over time, as long as you are alive.\nHatch the egg, gaining souls and permanent buffs.\nThe value of the egg grows the longer you hold onto it.\nGain a permanent buff per 80 Souls accrued when hatched.",
     "stats": [
-      "Sprint Speed: 5m",
-      "Out of Combat Regen: 10",
-      "BonusBuffsPerGold: -50",
-      "Damage Penalty: 20%"
+      "Velocidade de corrida: +1 m/s",
+      "Regeneração fora de combate: +1",
+      "Penalidade de dano: -12%",
+      "almas por minuto: 80"
     ]
   },
   {
@@ -1733,7 +1886,8 @@
     "is_active": false,
     "description": "Charges up over time with bonus spirit damage, causing abilities dealing more than 80 damage to deal additional damage.",
     "stats": [
-      "Bonus Damage: 60"
+      "Dano adicional: 40",
+      "Tempo até potência máxima: 14s"
     ]
   },
   {
@@ -1745,8 +1899,7 @@
     "is_active": false,
     "description": "Imbue an ability to increase its range and effect radius.",
     "stats": [
-      "Radius: 15%",
-      "Ability Range: 15%"
+      "Alcance das habilidades: +20%"
     ]
   },
   {
@@ -1758,8 +1911,9 @@
     "is_active": false,
     "description": "Dealing spirit damage to enemy Heroes grants you Bonus regeneration. Stacks when dealing damage to different heroes.",
     "stats": [
-      "Regeneration: 8 HP/s",
-      "Bonus Health: 150"
+      "Vida adicional: +50",
+      "Regeneração: 4 /s",
+      "Duração da regeneração: 7s"
     ]
   },
   {
@@ -1771,10 +1925,12 @@
     "is_active": true,
     "description": "Target an enemy to reduce their Fire Rate and Bullet Resistance.",
     "stats": [
-      "Bonus Health: 130",
-      "Bullet Resist: -4%",
-      "Fire Rate: 20%",
-      "Cooldown: -8s"
+      "Vida adicional: +60",
+      "Velocidade de corrida: +0.5 m/s",
+      "Taxa de disparo: 32%",
+      "Resist. balística: -8%",
+      "Alcance de uso: 32 m",
+      "Duração: 5s"
     ]
   },
   {
@@ -1786,8 +1942,9 @@
     "is_active": false,
     "description": "When you perform a Light or Heavy Melee attack against a hero, deal extra spirit damage with the attack and reduce the target's Spirit Resist.\nCooldown is 2x longer for Light Melee hits.",
     "stats": [
-      "Spirit Damage: 80",
-      "Spirit Resist: -5%"
+      "Dano espiritual: 40",
+      "Resist. espiritual: -6%",
+      "Duração: 6s"
     ]
   },
   {
@@ -1799,12 +1956,12 @@
     "is_active": false,
     "description": "After you Dash-Jump, the next ability you use within 7s will have bonus Range, Duration, and Spirit Power.",
     "stats": [
-      "Stamina: 1",
-      "Spirit Power: 25",
-      "Radius: 15%",
-      "Ability Range: 15%",
-      "Ability Duration: 15%",
-      "Stamina Recovery: 14%"
+      "Vigor: +1",
+      "Recuperação de vigor: +12%",
+      "Alcance das habilidades: +12%",
+      "Duração das habilidades: +15%",
+      "Poder espiritual: 20",
+      "Janela de uso: 7s"
     ]
   },
   {
@@ -1816,9 +1973,10 @@
     "is_active": false,
     "description": "Reduces Bullet Resist on enemies when you deal spirit damage.",
     "stats": [
-      "Bullet Resist: 7%",
-      "Bullet Resist: -11%",
-      "Weapon Damage: 15%"
+      "Resist. balística: +9%",
+      "Dano bélico: +9%",
+      "Resist. balística: -10%",
+      "Duração: 8s"
     ]
   },
   {
@@ -1830,9 +1988,11 @@
     "is_active": true,
     "description": "Release an expanding ice blast that deals spirit damage and Slows targets it hits.",
     "stats": [
-      "Spirit Resist: 8%",
-      "Cooldown: -13s",
-      "Damage: 60"
+      "Resist. espiritual: +6%",
+      "Dano: 95",
+      "Velocidade de movimento: 48%",
+      "Duração: 4s",
+      "Raio final: 10 m"
     ]
   },
   {
@@ -1844,7 +2004,7 @@
     "is_active": false,
     "description": "Imbue an ability to reduce its Cooldown.",
     "stats": [
-      "Ability Cooldown Reduction: 10%"
+      "Redução da recarga: +18%"
     ]
   },
   {
@@ -1856,7 +2016,7 @@
     "is_active": false,
     "description": "Imbue an ability to increase its Duration.",
     "stats": [
-      "Ability Duration: 12%"
+      "Duração das habilidades: +22%"
     ]
   },
   {
@@ -1868,8 +2028,8 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Spirit Power: 22",
-      "Out of Combat Regen: 3"
+      "Regeneração fora de combate: +1.5",
+      "Poder espiritual: +18"
     ]
   },
   {
@@ -1881,10 +2041,11 @@
     "is_active": false,
     "description": "When the target takes spirit damage, they have their Move Speed reduced.",
     "stats": [
-      "Move Speed: 12%",
-      "Dash Distance: -10%",
-      "Bonus Health: 100",
-      "Sprint Speed: 1m"
+      "Vida adicional: +50",
+      "Velocidade de corrida: +0.75 m/s",
+      "Velocidade de movimento: 24%",
+      "Distância do avanço: -12%",
+      "Duração: 2s"
     ]
   },
   {
@@ -1896,8 +2057,9 @@
     "is_active": false,
     "description": "When an enemy takes spirit damage, they have their spirit resist reduced.",
     "stats": [
-      "Spirit Resist: 8%",
-      "Spirit Resist: -10%"
+      "Resist. espiritual: +8%",
+      "Resist. espiritual: -8%",
+      "Duração: 7s"
     ]
   },
   {
@@ -1909,10 +2071,10 @@
     "is_active": false,
     "description": "Your imbued ability charges up over time with bonus spirit damage, bonus fire rate, and reloads bullets on use.",
     "stats": [
-      "Fire Rate: 20%",
-      "Damage: 56",
-      "Charge-Up Time: -4s",
-      "Cooldown: -4s"
+      "Dano: 44",
+      "Taxa de disparo: +10%",
+      "Balas recarregadas: 100%",
+      "Tempo até potência máxima: 18s"
     ]
   },
   {
@@ -1924,9 +2086,11 @@
     "is_active": true,
     "description": "Slows movement of enemy target. Also Silences their movement-based items and abilities.\nIncreases the target's gravity.\nDoes not affect target's stamina usage.",
     "stats": [
-      "Move Speed: 8%",
-      "Cooldown: -18s",
-      "Dash Distance: -6%"
+      "Velocidade de corrida: +0.5 m/s",
+      "Vel. de mov.: 16%",
+      "Distância do avanço: -26%",
+      "Alcance de uso: 25 m",
+      "Duração: 3.5s"
     ]
   },
   {
@@ -1938,10 +2102,11 @@
     "is_active": true,
     "description": "Target an enemy to reduce their Spirit Resist and Spirit Power.",
     "stats": [
-      "Bonus Health: 150",
-      "Spirit Resist: -12%",
-      "Cooldown: -12s",
-      "Spirit Power: -26"
+      "Vida adicional: +50",
+      "Resist. espiritual: -9%",
+      "Poder espiritual: -30",
+      "Duração: 12s",
+      "Alcance de uso: 35 m"
     ]
   },
   {
@@ -1953,9 +2118,10 @@
     "is_active": false,
     "description": "When you deal spirit damage to enemies, you also reduce their Fire Rate.",
     "stats": [
-      "Spirit Power: 12",
-      "Bullet Resist: 16%",
-      "Fire Rate: 20%"
+      "Poder espiritual: +6",
+      "Resist. balística: +8%",
+      "Taxa de disparo: 28%",
+      "Duração: 4.5s"
     ]
   },
   {
@@ -1967,12 +2133,12 @@
     "is_active": true,
     "description": "Inflict damage over time to a target, dealing damage based on their current health.\nDecay's damage is non-lethal and does not apply item procs.",
     "stats": [
-      "Spirit Power: 12",
-      "Bonus Health: 90",
-      "Incoming Healing: -20%",
-      "Incoming Healing: -20%",
-      "Bleed Damage: .375% DPS",
-      "Cooldown: -10s"
+      "Poder espiritual: +8",
+      "Vida adicional: +65",
+      "Dano do sangramento: 1.95% de dano por segundo",
+      "Cura recebida: -55%",
+      "Alcance de uso: 20 m",
+      "Duração: 12s"
     ]
   },
   {
@@ -1984,9 +2150,11 @@
     "is_active": true,
     "description": "Disarms enemy target and reduces their Bullet Resist.",
     "stats": [
-      "Bonus Health: 175",
-      "Bullet Resist: -7%",
-      "Cooldown: -8s"
+      "Vida adicional: +75",
+      "Velocidade de corrida: +0.75 m/s",
+      "Resist. balística: -13%",
+      "Alcance de uso: 32 m",
+      "Duração: 4.25s"
     ]
   },
   {
@@ -1998,9 +2166,8 @@
     "is_active": false,
     "description": "Increases the range and effect radius of your abilities and items.",
     "stats": [
-      "Spirit Resist: 10%",
-      "Radius: 20%",
-      "Ability Range: 20%"
+      "Resist. espiritual: +10%",
+      "Alcance das habilidades: +30%"
     ]
   },
   {
@@ -2012,10 +2179,9 @@
     "is_active": true,
     "description": "Apply a Stun after 2s. Stun duration is increased against airborne targets.\nIncreases the target's gravity for the duration of the stun.",
     "stats": [
-      "Radius: 6%",
-      "Ability Range: 6%",
-      "Stun Duration: 0.75s",
-      "Bonus Health: 75"
+      "Vida adicional: +75",
+      "Alcance das habilidades: +5%",
+      "Alcance de uso: 45 m"
     ]
   },
   {
@@ -2027,10 +2193,12 @@
     "is_active": false,
     "description": "While in-combat, Heal and gain bonus Movement Speed for a short duration when you cast an ability.",
     "stats": [
-      "Regeneration: 9 HP/s",
-      "Healing on Ability Cast: 60",
-      "Bonus Health: 110",
-      "Move Speed: 1m m"
+      "Vida adicional: +90",
+      "Regeneração: 4 /s",
+      "Duração da regeneração: 7s",
+      "Cura ao usar hab.: 40",
+      "Veloc. de mov.: +1.75 m/s",
+      "Duração: 3s"
     ]
   },
   {
@@ -2042,10 +2210,10 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Bonus Ability Charges: 2",
-      "Cooldown Reduction For Charged Abilities: 15%",
-      "Bonus Spirit Power for Charged Abilities: 20",
-      "Faster Time Between Charges: 5%"
+      "Redução de recarga para habilidades com cargas: 14%",
+      "Poder espiritual para habilidades com cargas: 14",
+      "Carga(s) para as habilidades: +2",
+      "Redução do tempo entre cargas: +30%"
     ]
   },
   {
@@ -2057,9 +2225,9 @@
     "is_active": true,
     "description": "Launch an expanding projectile which Silences enemies for a short duration and deals impact damage.\nSilence does not interrupt channeling abilities.",
     "stats": [
-      "Cooldown: -10s",
-      "Damage: 125",
-      "Bonus Health: 75"
+      "Vida adicional: +90",
+      "Dano: 75",
+      "Alcance de uso: 40 m"
     ]
   },
   {
@@ -2071,11 +2239,12 @@
     "is_active": false,
     "description": "When you perform a Light or Heavy Melee attack against a hero, the attack deals extra spirit damage and steals Spirit Resist and Spirit Power.\nEffects are reduced by 30% for Light Melee hits.",
     "stats": [
-      "Spirit Damage: 50",
-      "Spirit Resist Steal: 5%",
-      "Spirit Resist: -5%",
-      "Spirit Power Steal: 35",
-      "Spirit Power: -35"
+      "Dano de golpes: +7%",
+      "Vida adicional: +75",
+      "Dano espiritual: 50",
+      "Roubo de resist. espiritual: 12%",
+      "Roubo de poder espiritual: 25",
+      "Duração: 10s"
     ]
   },
   {
@@ -2087,8 +2256,8 @@
     "is_active": false,
     "description": "Reduces the Cooldown of your abilities.",
     "stats": [
-      "Ability Cooldown Reduction: 10%",
-      "Out of Combat Regen: 6"
+      "Regeneração fora de combate: +4",
+      "Redução da recarga de habilidades: +20%"
     ]
   },
   {
@@ -2100,8 +2269,8 @@
     "is_active": false,
     "description": "Increases the duration of your abilities and items.",
     "stats": [
-      "Ability Duration: 12%",
-      "Bullet Resist: 8%"
+      "Resist. balística: +8%",
+      "Duração das habilidades: +28%"
     ]
   },
   {
@@ -2113,9 +2282,10 @@
     "is_active": false,
     "description": "Imbue an ability with permanent Spirit Power. When that ability is used, gain bonus Move Speed and maintain full speed while attacking.",
     "stats": [
-      "Imbued Ability Spirit Power: 32",
-      "Fire Rate Bonus: 18%",
-      "Move Speed: 2m m"
+      "Poder espiritual da habilidade infundida: +28",
+      "Taxa de disparo adicional: 20%",
+      "Veloc. de mov.: +1.75 m/s",
+      "Duração da aceleração: 8s"
     ]
   },
   {
@@ -2127,9 +2297,10 @@
     "is_active": false,
     "description": "Charges up over time with bonus spirit damage, causing abilities dealing more than 165 damage to deal additional damage. Ignores Spirit Resistance.",
     "stats": [
-      "Current Health Bonus Damage: 5%",
-      "Bonus Health: 100",
-      "Damage: 60"
+      "Vida adicional: +50",
+      "Dano: 40",
+      "Vida atual como dano adic.: 7.5%",
+      "Tempo até potência máxima: 14s"
     ]
   },
   {
@@ -2141,8 +2312,10 @@
     "is_active": false,
     "description": "Periodically deals spirit damage to the closest two enemies nearby.",
     "stats": [
-      "Bonus Health: 75",
-      "Pulse Damage: 30"
+      "Vida adicional: +100",
+      "Resist. a golpes: +22%",
+      "Dano por pulso: 25",
+      "Raio dos pulsos: 9 m"
     ]
   },
   {
@@ -2154,10 +2327,10 @@
     "is_active": true,
     "description": "Release an expanding ice blast that deals spirit damage, Freezing and then Slowing targets it hits.\nSlowed targets have their stamina regen frozen",
     "stats": [
-      "Damage: 150",
-      "Cooldown: -12s",
-      "Spirit Resist: 15%",
-      "Freeze Duration: 0.25s"
+      "Resist. espiritual: +10%",
+      "Dano: 175",
+      "Duração do congelamento: 1s",
+      "Raio final: 16 m"
     ]
   },
   {
@@ -2169,10 +2342,10 @@
     "is_active": false,
     "description": "",
     "stats": [
-      "Spirit Power: 25",
-      "Spirit Power: 10%",
-      "Out of Combat Regen: 4",
-      "Bonus Health: 100"
+      "Poder espiritual: +30",
+      "Vida adicional: +75",
+      "Regeneração fora de combate: +4",
+      "Poder espiritual: +15%"
     ]
   },
   {
@@ -2184,8 +2357,9 @@
     "is_active": true,
     "description": "Curses an enemy - interrupting, Silencing, Disarming, and preventing item usage. Removes all non-ultimate buffs.\nYour own Damage Output is reduced for the duration.",
     "stats": [
-      "Cooldown: -40s",
-      "Duration: 0.25s"
+      "Duração: 3.25s",
+      "Alcance de uso: 20 m",
+      "Penalidade de dano: -25%"
     ]
   },
   {
@@ -2197,9 +2371,9 @@
     "is_active": true,
     "description": "Reset the cooldown of the imbued non-ultimate ability.\nThis item's cooldown is increased by the cooldown of the imbued ability.",
     "stats": [
-      "Bullet Resist: 5%",
-      "Spirit Resist: 5%",
-      "Cooldown: -10s"
+      "Resist. espiritual: +5%",
+      "Resist. balística: +5%",
+      "Recarga da habilidade infundida: 100%"
     ]
   },
   {
@@ -2211,10 +2385,12 @@
     "is_active": false,
     "description": "Dealing spirit damage applies a stacking Spirit Amp that increases your spirit damage to the target.",
     "stats": [
-      "Spirit Amp per Stack: 1.5%",
-      "Spirit Resist: 8%",
-      "Spirit Resist On Spirit Damage: -10%",
-      "Max Stacks: 6"
+      "Resistência espiritual por dano espiritual: -8%",
+      "Resist. espiritual: +17%",
+      "Amp. espiritual por acúmulo: +4.5%",
+      "Máximo de acúmulos: 12",
+      "Duração: 12s",
+      "Frequência máxima por alvo: 0.7s"
     ]
   },
   {
@@ -2226,12 +2402,11 @@
     "is_active": true,
     "description": "Instantly enter a void state and become Invulnerable for a short duration.\nAfterwards, gain a variety of temporary buffs:",
     "stats": [
-      "Duration: 2s",
-      "Spirit Power: 30",
-      "Move Speed: 2m m",
-      "Spirit Resist: 10%",
-      "Cooldown: -10s",
-      "Float Speed: 3.5m m"
+      "Duração: 4s",
+      "Poder espiritual: +20",
+      "Resist. espiritual: +30%",
+      "Veloc. de mov.: +3 m/s",
+      "Duração do efeito: 5s"
     ]
   },
   {
@@ -2243,12 +2418,12 @@
     "is_active": true,
     "description": "Target an enemy to Silence them. A portion of all damage dealt during the silence gets applied to the target when the silence wears off.",
     "stats": [
-      "Damage On Expire: 20%",
-      "Fire Rate: 20%",
-      "Spirit Power: -26",
-      "Spirit Resist: -12%",
-      "Duration: 0.25s",
-      "Cooldown: -12s"
+      "Taxa de disparo: +10%",
+      "Dano ao terminar: 35%",
+      "Resist. espiritual: -9%",
+      "Redução espiritual: 12s",
+      "Alcance de uso: 25 m",
+      "Poder espiritual: -30"
     ]
   },
   {
@@ -2260,10 +2435,11 @@
     "is_active": false,
     "description": "Damage from your ultimate applies a stun and deals bonus spirit damage after a short delay.",
     "stats": [
-      "Bonus Health: 100",
-      "Damage: 100",
-      "Sprint Speed: 5mm",
-      "Stun Duration: 0.75s"
+      "Vel. de mov. por dano espiritual: 24%",
+      "Vida adicional: +50",
+      "Velocidade de corrida: +0.75 m/s",
+      "Dano: 150",
+      "Atraso do efeito: 3s"
     ]
   },
   {
@@ -2275,11 +2451,14 @@
     "is_active": true,
     "description": "Summon a Magic Carpet that will fly you away. While flying you are immune to slows and doing any action will dismiss the carpet.\nCannot use abilities while the carpet is being summoned.",
     "stats": [
-      "Spirit Power: 46",
-      "Duration: 8s",
-      "Ability Duration: 15%",
-      "Bonus Fly Speed: 6mm",
-      "Summon Duration: -0.3s"
+      "Duração das habilidades: +15%",
+      "Vida adicional: +125",
+      "Poder espiritual: +14",
+      "Escala da gravidade: -15%",
+      "Controle aéreo: +25%",
+      "Duração: 12s",
+      "Velocidade aérea adicional: 7 m/s",
+      "Duração da invocação: 1.3s"
     ]
   },
   {
@@ -2291,11 +2470,13 @@
     "is_active": false,
     "description": "Your imbued ability charges up over time with bonus spirit damage, bonus fire rate, and reloads bullets on use. Until your next reload, your bullets deal bonus spirit damage based on your Spirit Power.",
     "stats": [
-      "Fire Rate: 20%",
-      "Max Ammo: 60%",
-      "Damage: 120",
-      "Base Bullet Damage: 20%",
-      "Spirit Power: 15"
+      "Munição máxima: +20%",
+      "Poder espiritual: +7",
+      "Dano balístico base: 20%",
+      "Dano: 60",
+      "Taxa de disparo: +22%",
+      "Balas recarregadas: 100%",
+      "Tempo até potência máxima: 14s"
     ]
   },
   {
@@ -2307,8 +2488,12 @@
     "is_active": false,
     "description": "Imbue an ability with Lifesteal and to apply slow on a hit target and deal an additional percentage of the damage dealt to enemies around the target after a short delay.",
     "stats": [
-      "Spirit Lifesteal: 25%",
-      "Damage: 20%"
+      "Roubo espiritual: +8%",
+      "Dano: 50%",
+      "Roubo de vida: +22 %",
+      "Velocidade de movimento: 32%",
+      "Raio: 16 m",
+      "Atraso: 3s"
     ]
   },
   {
@@ -2332,11 +2517,13 @@
     "is_active": true,
     "description": "Apply Spirit Resist, Debuff Resist and an aura on a friendly target that deals damage to enemies proportional to their max health. Existing debuffs on the target are reduced.\nCan be self cast.",
     "stats": [
-      "Max Health per second: 2%",
-      "Barrier: 300",
-      "Debuff Resist: 20%",
-      "Bonus Health: 125",
-      "Duration: 3s"
+      "Vida adicional: +100",
+      "Vida máxima por segundo: 2.3%",
+      "Resist. espiritual: +40%",
+      "Resist. a malefícios: +20%",
+      "Duração: 10s",
+      "Alcance de uso: 35 m",
+      "Raio: 10 m"
     ]
   },
   {
@@ -2348,11 +2535,13 @@
     "is_active": false,
     "description": "Dealing significant spirit damage to an enemy within 5s causes an explosion dealing damage and a burn to that enemy. While burning, enemies take damage over time and receive reduced healing.\nThe cooldown is per enemy, so each target can only be burned once per cooldown. Deals half-damage on non-heroes.",
     "stats": [
-      "Explosion Damage: 160",
-      "Radius: 12%",
-      "Ability Range: 12%",
-      "Damage Per Second: 20",
-      "Immunity Duration: -6s"
+      "Alcance das habilidades: +6%",
+      "Limiar de dano: 500",
+      "Dano da explosão: 50",
+      "Dano por segundo: 24",
+      "Duração da imunidade: 20s",
+      "Duração: 7s",
+      "Cura recebida: -70%"
     ]
   },
   {
@@ -2364,9 +2553,9 @@
     "is_active": false,
     "description": "Reduces the Cooldown of your abilities and items.",
     "stats": [
-      "Item Cooldown Reduction: 10%",
-      "Out of Combat Regen: 10",
-      "Ability Cooldown Reduction: 15%"
+      "Regeneração fora de combate: +4",
+      "Redução da recarga de habilidades: +25%",
+      "Redução da recarga de itens: +25%"
     ]
   },
   {
@@ -2378,11 +2567,13 @@
     "is_active": true,
     "description": "Throw a vacuum grenade, pulling all enemies into a small area and applying Slowing Hex.\nAlt Cast to Target Unit Directly.",
     "stats": [
-      "Sprint Speed: 9mm",
-      "Cooldown: -22s",
-      "Radius: 10%",
-      "Ability Range: 10%",
-      "Move Speed: 12%"
+      "Alcance das habilidades: +8%",
+      "Velocidade de corrida: +0.75 m/s",
+      "Raio de captura: 12 m",
+      "Vel. de mov.: 28%",
+      "Duração: 4s",
+      "Duração das amarras: 0.5s",
+      "Distância do avanço: -36%"
     ]
   },
   {
@@ -2394,11 +2585,10 @@
     "is_active": false,
     "description": "Imbued ability has its Cooldown reduced and gains Spirit Power. When the ability deals damage, freeze the target and apply bonus damage.\nCooldown is per target.",
     "stats": [
-      "Cooldown: -2s",
-      "Imbued Ability Cooldown Reduction: 15%",
-      "Imbued Ability Spirit Power: 40",
-      "Damage: 100",
-      "Freeze Duration: 0.3s"
+      "Redução de recargas da habilidade infundida: +50%",
+      "Poder espiritual da habilidade infundida: +70",
+      "Dano: 200",
+      "Duração do congelamento: 1s"
     ]
   },
   {
@@ -2410,9 +2600,13 @@
     "is_active": false,
     "description": "Provides yourself and allies with a powerful spirit focused aura. Has reduced values on allies.",
     "stats": [
-      "Radius: 10%",
-      "Ability Range: 10%",
-      "Ability Cooldown Reduction: 10%"
+      "Alcance das habilidades: +40%",
+      "Redução da recarga de habilidades: +40%",
+      "Porcentagem em aliados: +50%",
+      "Raio: 25 m",
+      "Cura: 700",
+      "Raio de cura: 35 m",
+      "Limiar de dano: 300"
     ]
   },
   {
@@ -2424,8 +2618,9 @@
     "is_active": true,
     "description": "After a short delay, enemies in the target area will be stunned and have their stamina depleted. After the stun they will be temporarily dazed.",
     "stats": [
-      "Cooldown: -15s",
-      "Radius: 3mm"
+      "Duração do desnorteio: 2s",
+      "Atraso do atordoamento: 1.7s",
+      "Raio: 12 m"
     ]
   },
   {
@@ -2437,10 +2632,11 @@
     "is_active": false,
     "description": "Imbue any active non-ultimate ability with Bonus Ability Charges. Already charged abilities receive more bonus charges.",
     "stats": [
-      "Charged Ability: 2",
-      "Bonus Spirit Power for Charged Abilities: 30",
-      "Faster Time Between Charges: 5%",
-      "Cooldown Reduction For Charged Abilities: 10%"
+      "Poder espiritual para habilidades com cargas: 50",
+      "Redução do tempo entre cargas: +70%",
+      "Redução de recarga para habilidades com cargas: 30%",
+      "Cargas p/ hab. com cargas: +4",
+      "Cargas p/ hab. sem cargas: +2"
     ]
   },
   {
@@ -2452,8 +2648,8 @@
     "is_active": true,
     "description": "You enter a void state and become untargetable and invincible for a short duration, during which lasers blast out and rotate around you.",
     "stats": [
-      "Duration: 2s",
-      "Cooldown: -10s"
+      "Dano por segundo: 270",
+      "Duração: 6s"
     ]
   },
   {
@@ -2465,11 +2661,11 @@
     "is_active": true,
     "description": "Reduces Model Size and grants Move Speed to the target. Allows usage of tunnels in this mode. Can be self-cast.",
     "stats": [
-      "ModelScaleGrowth: -0.15",
-      "Model Scale: -15%",
-      "Move Speed: 2m m",
-      "Fire Rate: 20%",
-      "Cooldown: -15s"
+      "Aumento do modelo: -50%",
+      "Veloc. de mov.: +5 m/s",
+      "Taxa de disparo: +20%",
+      "Duração do encolhimento: 60s",
+      "Alcance de uso: 40 m"
     ]
   },
   {
@@ -2481,10 +2677,14 @@
     "is_active": true,
     "description": "Consume a concoction that grants you Unstoppable and increased speed, health, spirit and weapon damage. After a short duration you die and explode, stunning nearby enemies and dealing damage based on your maximum health. Dying this way reduces your respawn time by 50%.",
     "stats": [
-      "Stun Duration: 0.5s",
-      "Weapon Damage: 50%",
-      "Spirit Power: 50",
-      "Bonus Health: 1300"
+      "Vida máxima causada como dano: 30%",
+      "Duração: 3s",
+      "Veloc. de mov.: +10 m/s",
+      "Vida adicional: +3000",
+      "Duração: 4s",
+      "Dano bélico: +150%",
+      "Raio: 22 m",
+      "Poder espiritual: +150"
     ]
   }
 ]

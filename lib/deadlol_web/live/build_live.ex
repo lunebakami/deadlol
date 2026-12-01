@@ -297,7 +297,19 @@ defmodule DeadlolWeb.BuildLive do
           />
           <div class="min-w-0">
             <p class="font-semibold">{@row.lol_item.name}</p>
-            <p :if={@row.lol_item.gold_total} class="text-xs text-base-content/70">
+            <p
+              :if={@row.lol_item.kind == "summoner_spell"}
+              class="summoner-spell text-xs text-base-content/70"
+            >
+              <span class="badge badge-xs badge-accent">Feitiço de invocador</span>
+              <span :if={@row.lol_item.tooltip && @row.lol_item.tooltip["cooldown"]}>
+                · recarga {@row.lol_item.tooltip["cooldown"]}
+              </span>
+            </p>
+            <p
+              :if={@row.lol_item.kind != "summoner_spell" and @row.lol_item.gold_total}
+              class="text-xs text-base-content/70"
+            >
               {format_number(@row.lol_item.gold_total)} de ouro
             </p>
           </div>

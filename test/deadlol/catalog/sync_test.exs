@@ -55,9 +55,13 @@ defmodule Deadlol.Catalog.SyncTest do
   end
 
   describe "sync_lol/1" do
-    test "inserts filtered LoL items and is idempotent" do
+    test "inserts filtered LoL items and summoner spells, and is idempotent" do
       assert {:ok, %{version: "16.23.1", items: stats}} = Sync.sync_lol()
-      assert %{created: 5, updated: 0, removed: 0} = stats
+      # 6 items + 4 Summoner's Rift spells.
+      assert %{created: 10, updated: 0, removed: 0} = stats
+
+      assert %{kind: "summoner_spell", name: "Flash"} = Catalog.get_lol_item(4)
+      assert %{kind: "item"} = Catalog.get_lol_item(6653)
 
       liandry = Catalog.get_lol_item(6653)
       assert liandry.tags == ["Health", "SpellDamage"]
@@ -68,8 +72,8 @@ defmodule Deadlol.Catalog.SyncTest do
       assert Enum.map(passives, & &1["title"]) == ["Tormento", "Sofrimento"]
 
       assert {:ok, %{items: stats2}} = Sync.sync_lol("16.23.1")
-      assert %{created: 0, updated: 0, unchanged: 5, removed: 0} = stats2
-      assert Repo.aggregate(LolItem, :count) == 5
+      assert %{created: 0, updated: 0, unchanged: 10, removed: 0} = stats2
+      assert Repo.aggregate(LolItem, :count) == 10
     end
 
     test "propagates API errors" do

@@ -1,6 +1,6 @@
 defmodule Deadlol.LolData do
   @moduledoc """
-  Client for Riot's Data Dragon (pt_BR item catalog).
+  Client for Riot's Data Dragon (pt_BR items and summoner spells).
 
   Configuration (`config :deadlol, Deadlol.LolData, ...`):
 
@@ -65,8 +65,64 @@ defmodule Deadlol.LolData do
       item["inStore"] != false and
       is_nil(item["requiredChampion"]) and
       not Enum.any?(tags, &(&1 in @excluded_tags)) and
-      (completed?(item) or "Boots" in tags)
+      (completed?(item) or "Boots" in tags or basic?(item))
   end
+
+  # Basic components (Ruby Crystal, Dagger, Amplifying Tome...): the LoL counterpart of
+  # Deadlock's tier-1 stat items.
+  defp basic?(item) do
+    (item["into"] || []) != [] and (item["from"] || []) == [] and (item["depth"] || 1) <= 1
+  end
+
+  @doc """
+  Fetches pt_BR summoner spells available on Summoner's Rift (`"CLASSIC"` mode), normalized
+  like items with `kind: "summoner_spell"`, the spell key as id and the cooldown in the tooltip.
+  """
+  @spec fetch_summoner_spells(String.t()) :: {:ok, [map()]} | {:error, term()}
+  def fetch_summoner_spells(version) when is_binary(version) do
+    case get_json("/cdn/#{version}/data/pt_BR/summoner.json") do
+      {:ok, %{"data" => data}} when is_map(data) ->
+        spells =
+          data
+          |> Map.values()
+          |> Enum.filter(&("CLASSIC" in (&1["modes"] || [])))
+          |> Enum.flat_map(fn spell ->
+            case Integer.parse(to_string(spell["key"])) do
+              {id, ""} -> [normalize_spell(id, spell, version)]
+              _ -> []
+            end
+          end)
+          |> Enum.sort_by(& &1.id)
+
+        {:ok, spells}
+
+      {:ok, _} ->
+        {:error, :unexpected_response}
+
+      error ->
+        error
+    end
+  end
+
+  defp normalize_spell(id, spell, version) do
+    tooltip = Tooltip.from_lol(spell["description"])
+
+    %{
+      id: id,
+      name: spell["name"],
+      kind: "summoner_spell",
+      tags: [],
+      gold_total: nil,
+      description: Text.strip_html(spell["description"]),
+      plaintext: nil,
+      image_url: "#{base_url()}/cdn/#{version}/img/spell/#{get_in(spell, ["image", "full"])}",
+      tooltip: Map.put(tooltip, "cooldown", spell_cooldown(spell["cooldownBurn"])),
+      ddragon_version: version
+    }
+  end
+
+  defp spell_cooldown(burn) when is_binary(burn) and burn not in ["", "0"], do: burn <> "s"
+  defp spell_cooldown(_), do: nil
 
   defp completed?(item) do
     into = item["into"] || []
@@ -77,6 +133,7 @@ defmodule Deadlol.LolData do
     %{
       id: id,
       name: item["name"],
+      kind: "item",
       tags: item["tags"] || [],
       gold_total: get_in(item, ["gold", "total"]),
       description: Text.strip_html(item["description"]),

@@ -12,7 +12,7 @@ defmodule Deadlol.Catalog.ExportTest do
     {:ok, _} = Sync.sync_deadlock()
     {:ok, _} = Sync.sync_lol()
 
-    assert {:ok, %{deadlock_items: 5, lol_items: 5}} = Export.run(dir)
+    assert {:ok, %{deadlock_items: 5, lol_items: 10}} = Export.run(dir)
 
     deadlock = dir |> Path.join("deadlock_items.json") |> File.read!() |> Jason.decode!()
     slots = Enum.map(deadlock, & &1["slot"])
@@ -33,10 +33,34 @@ defmodule Deadlol.Catalog.ExportTest do
     refute tank["description"] =~ "<"
 
     lol = dir |> Path.join("lol_items.json") |> File.read!() |> Jason.decode!()
-    golds = Enum.map(lol, & &1["gold_total"])
+    golds = Enum.map(lol, &(&1["gold_total"] || 0))
     assert golds == Enum.sort(golds)
+
+    assert %{"kind" => "summoner_spell", "name" => "Barreira", "cooldown" => "180s"} =
+             Enum.find(lol, &(&1["id"] == 21))
 
     assert %{"name" => "Tormento de Liandry", "tags" => ["Health", "SpellDamage"]} =
              Enum.find(lol, &(&1["id"] == 6653))
+  end
+
+  test "deadlock stats come from the tooltip (same values as the UI) when present" do
+    Deadlol.Repo.insert!(%Deadlol.Catalog.DeadlockItem{
+      id: 1,
+      name: "Tankbuster",
+      slot: "spirit",
+      tier: 3,
+      raw: %{
+        "upgrades" => [%{"property_upgrades" => [%{"name" => "BonusHealth", "bonus" => "100"}]}]
+      },
+      tooltip: %{
+        "cooldown" => nil,
+        "sections" => [
+          %{"kind" => "innate", "stats" => [%{"label" => "Vida adicional", "value" => "+50"}]}
+        ]
+      }
+    })
+
+    assert [%{"stats" => ["Vida adicional: +50"]}] =
+             Export.deadlock_items() |> Jason.encode!() |> Jason.decode!()
   end
 end

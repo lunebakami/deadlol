@@ -24,7 +24,7 @@ Testes: `mix test`. Eles não acessam a rede: usam `Req.Test` com fixtures em `t
 |---|---|
 | `api.deadlock-api.com/v1/builds` | builds (rota principal `?build_id=`; fallback `/v1/builds/{hero_id}/{build_id}`) |
 | `api.deadlock-api.com/v1/assets/items` e `/heroes` | catálogo do Deadlock (só upgrades de loja: `type == "upgrade"` e `shopable`) |
-| Data Dragon (`ddragon.leagueoflegends.com`) | itens do LoL do Summoner's Rift, compráveis, sem consumíveis e trinkets |
+| Data Dragon (`ddragon.leagueoflegends.com`) | itens do LoL do Summoner's Rift (completos, botas, iniciais e componentes básicos; sem consumíveis e trinkets) e feitiços de invocador do modo clássico |
 
 > O host `assets.deadlock-api.com` citado em docs antigas não resolve mais; os assets
 > agora ficam em `api.deadlock-api.com/v1/assets/*`.
@@ -49,7 +49,7 @@ sync  →  export  →  mappings  →  seed
    (catálogo resumido, descrições sem HTML).
 3. **mappings**: os mapeamentos são escritos **fora do runtime** (curadoria feita com o
    Claude Code). A fonte fica em `priv/data/mapping_tools/mappings_src.py`, no formato
-   nome do item → `(lol_id | None, tags, confiança, motivo)`. Para gerar o JSON e o relatório:
+   nome do item → `(lol_id | None, tags, efeito, atributos, motivo)`. Para gerar o JSON e o relatório:
    ```bash
    python3 priv/data/mapping_tools/build.py <deadlock_client_version> <ddragon_version>
    ```
@@ -62,11 +62,18 @@ sync  →  export  →  mappings  →  seed
 
 ### Critérios dos mapeamentos
 
-- Compara a **função** antes dos atributos crus.
-- Respeita o slot: spirit ↔ AP, weapon ↔ AD/velocidade de ataque, vitality ↔ tanque/sustain.
-- Ativos sem análogo no LoL ficam com `lol_item_id: null`.
-- Vários itens do Deadlock podem apontar para o mesmo item do LoL.
-- A confiança é conservadora.
+- **O efeito pesa o dobro dos atributos.** Cada par tem duas notas de 0 a 1: `efeito` (o
+  quanto o que o item *faz* se parece) e `atributos` (o quanto os números se parecem). A
+  confiança é `(2 × efeito + atributos) / 3`. Exemplo: Glass Cannon → Ladrão de Almas de Mejai
+  tem efeito 0.9 (acumula com abates e perde ao morrer) e atributos 0.2, o que dá 0.67.
+- Para itens só de atributos (sem efeito), o "efeito" mede o **papel** do item: Extra Health →
+  Cristal de Rubi, Extra Spirit → Tomo Amplificador.
+- O alvo pode ser um item completo, uma bota, um **item inicial ou componente básico**
+  (Escudo de Doran, Adaga...) ou um **feitiço de invocador** (Grit → Barreira, Warp Stone →
+  Flash, Dispel Magic → Purificar). Feitiços ficam em `lol_items` com `kind: "summoner_spell"`.
+- Itens sem nada parecido no LoL ficam com `lol_item_id: null`.
+- Vários itens do Deadlock podem apontar para o mesmo alvo do LoL.
+- O relatório (`priv/data/mappings_report.md`) mostra as duas notas de cada par.
 
 **Regra de exibição:** o item do LoL só aparece se `lol_item_id` não for nulo **e**
 `confidence >= 0.6` (configurável em `config :deadlol, min_confidence: 0.6`). Nos outros casos

@@ -34,13 +34,21 @@ defmodule Deadlol.Catalog.Sync do
     end
   end
 
-  @doc "Syncs LoL items for `version` (defaults to the latest Data Dragon version)."
+  @doc """
+  Syncs LoL items and summoner spells for `version` (defaults to the latest Data Dragon
+  version). Both live in `lol_items`, distinguished by `kind`.
+  """
   @spec sync_lol(String.t() | nil) ::
           {:ok, %{version: String.t(), items: stats()}} | {:error, term()}
   def sync_lol(version \\ nil) do
     with {:ok, version} <- resolve_version(version),
-         {:ok, items} <- LolData.fetch_items(version) do
-      {:ok, %{version: version, items: upsert(LolItem, items, Catalog.mapped_lol_item_ids())}}
+         {:ok, items} <- LolData.fetch_items(version),
+         {:ok, spells} <- LolData.fetch_summoner_spells(version) do
+      {:ok,
+       %{
+         version: version,
+         items: upsert(LolItem, items ++ spells, Catalog.mapped_lol_item_ids())
+       }}
     end
   end
 

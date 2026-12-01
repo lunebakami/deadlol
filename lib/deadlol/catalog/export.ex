@@ -34,7 +34,7 @@ defmodule Deadlol.Catalog.Export do
         cost: item.cost,
         is_active: item.is_active,
         description: item.description,
-        stats: stat_upgrades(item.raw || %{})
+        stats: item_stats(item)
       )
     end)
   end
@@ -47,12 +47,28 @@ defmodule Deadlol.Catalog.Export do
       Jason.OrderedObject.new(
         id: item.id,
         name: item.name,
+        kind: item.kind,
         tags: item.tags,
         gold_total: item.gold_total,
         description: item.description,
-        plaintext: item.plaintext
+        plaintext: item.plaintext,
+        cooldown: item.tooltip && item.tooltip["cooldown"]
       )
     end)
+  end
+
+  # Same values the UI tooltip shows (`properties`); `upgrades` only as a fallback for items
+  # without tooltip data, since its numbers are deltas and disagree with the game tooltip.
+  defp item_stats(item) do
+    tooltip_stats =
+      for %{"stats" => stats} <- List.wrap(item.tooltip && item.tooltip["sections"]),
+          %{"label" => label, "value" => value} <- stats,
+          do: "#{label}: #{value}"
+
+    case tooltip_stats do
+      [] -> stat_upgrades(item.raw || %{})
+      stats -> stats
+    end
   end
 
   @doc false

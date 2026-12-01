@@ -4,13 +4,16 @@
     "deadlock_name": "Close Quarters",
     "slot": "weapon",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1055,
+    "lol_name": "Lâmina de Doran",
+    "lol_kind": "item",
     "tags": [
       "ad"
     ],
-    "confidence": 0.3,
-    "reason": "Dano extra a curta distância; o LoL não tem item com bônus por distância.",
+    "effect_score": 0.55,
+    "attribute_score": 0.5,
+    "confidence": 0.53,
+    "reason": "Item inicial de quem luta de perto, como a Lâmina de Doran para lutadores corpo a corpo; o bônus por distância não existe no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -19,13 +22,16 @@
     "deadlock_name": "Extended Magazine",
     "slot": "weapon",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1036,
+    "lol_name": "Espada Longa",
+    "lol_kind": "item",
     "tags": [
-      "utility"
+      "ad"
     ],
-    "confidence": 0.2,
-    "reason": "Aumenta munição; mecânica inexistente no LoL.",
+    "effect_score": 0.5,
+    "attribute_score": 0.6,
+    "confidence": 0.53,
+    "reason": "Componente básico de dano de arma, no papel da Espada Longa; munição não existe no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -36,11 +42,14 @@
     "tier": 1,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ad"
     ],
-    "confidence": 0.25,
-    "reason": "Bônus em tiro na cabeça; não há headshots no LoL.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Bônus em tiro na cabeça; o LoL não tem headshots.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -49,13 +58,17 @@
     "deadlock_name": "High-Velocity Rounds",
     "slot": "weapon",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1086,
+    "lol_name": "Arco de Doran",
+    "lol_kind": "item",
     "tags": [
-      "ad"
+      "ad",
+      "attack_speed"
     ],
-    "confidence": 0.25,
-    "reason": "Velocidade de projétil; sem análogo no LoL.",
+    "effect_score": 0.65,
+    "attribute_score": 0.5,
+    "confidence": 0.6,
+    "reason": "Item inicial para trocar tiros na rota, o mesmo propósito do Arco de Doran.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -64,13 +77,16 @@
     "deadlock_name": "Monster Rounds",
     "slot": "weapon",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1101,
+    "lol_name": "Filhote de Garrabrasa",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.3,
-    "reason": "Bônus contra NPCs; lembra itens de selva, mas sem item completo equivalente.",
+    "effect_score": 0.7,
+    "attribute_score": 0.4,
+    "confidence": 0.6,
+    "reason": "Feito para farmar monstros e tropas com segurança, como os itens de mascote da selva.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -79,13 +95,16 @@
     "deadlock_name": "Rapid Rounds",
     "slot": "weapon",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1042,
+    "lol_name": "Adaga",
+    "lol_kind": "item",
     "tags": [
       "attack_speed"
     ],
-    "confidence": 0.35,
-    "reason": "Componente básico de cadência (equivale a uma Adaga), sem item completo.",
+    "effect_score": 0.75,
+    "attribute_score": 0.9,
+    "confidence": 0.8,
+    "reason": "Componente básico de cadência: é a Adaga do Deadlock.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -94,13 +113,16 @@
     "deadlock_name": "Restorative Shot",
     "slot": "weapon",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1083,
+    "lol_name": "Abatedora",
+    "lol_kind": "item",
     "tags": [
       "lifesteal"
     ],
-    "confidence": 0.35,
-    "reason": "Cura no próximo tiro; nenhum item completo do LoL faz isso.",
+    "effect_score": 0.6,
+    "attribute_score": 0.5,
+    "confidence": 0.57,
+    "reason": "Se cura ao acertar alvos na fase de rotas, como o Ceifar da Abatedora.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -111,13 +133,16 @@
     "tier": 2,
     "lol_item_id": 3172,
     "lol_name": "Grevas Bélicas",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "lifesteal",
       "mobility"
     ],
-    "confidence": 0.6,
-    "reason": "Cadência, roubo de vida e velocidade de movimento, o mesmo pacote das Grevas Bélicas.",
+    "effect_score": 0.3,
+    "attribute_score": 0.9,
+    "confidence": 0.5,
+    "reason": "A recarga perfeita é exclusiva do Deadlock; o bônus que ela dá (cadência, roubo de vida e velocidade) é o pacote das Grevas Bélicas.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -126,13 +151,16 @@
     "deadlock_name": "Fleetfoot",
     "slot": "weapon",
     "tier": 2,
-    "lol_item_id": 3142,
-    "lol_name": "Lâmina Fantasma de Youmuu",
+    "lol_item_id": 6,
+    "lol_name": "Fantasma",
+    "lol_kind": "summoner_spell",
     "tags": [
       "mobility"
     ],
-    "confidence": 0.55,
-    "reason": "Ativo de velocidade de movimento, como o de Youmuu, mas sem letalidade.",
+    "effect_score": 0.7,
+    "attribute_score": 0.6,
+    "confidence": 0.67,
+    "reason": "Velocidade de movimento sem a penalidade de atirar e resistência a lentidão, como o feitiço Fantasma.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -143,12 +171,15 @@
     "tier": 2,
     "lol_item_id": 3124,
     "lol_name": "Lâmina da Fúria de Guinsoo",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "ad"
     ],
-    "confidence": 0.6,
-    "reason": "Dano que cresce enquanto você ataca sem parar, como os acúmulos da Guinsoo.",
+    "effect_score": 0.7,
+    "attribute_score": 0.5,
+    "confidence": 0.63,
+    "reason": "O dano cresce enquanto você ataca sem parar, como os acúmulos de Golpe Fervente da Guinsoo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -159,11 +190,14 @@
     "tier": 2,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility",
       "attack_speed"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Depende do dash-jump; sem análogo no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -173,13 +207,16 @@
     "deadlock_name": "Long Range",
     "slot": "weapon",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 2523,
+    "lol_name": "Hexótica C44",
+    "lol_kind": "item",
     "tags": [
       "ad"
     ],
-    "confidence": 0.25,
-    "reason": "Dano extra a longa distância; sem análogo no LoL.",
+    "effect_score": 1.0,
+    "attribute_score": 0.7,
+    "confidence": 0.9,
+    "reason": "Quanto mais longe o alvo, mais dano: é a Magnificação da Hexótica C44.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -190,11 +227,14 @@
     "tier": 2,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ad"
     ],
-    "confidence": 0.25,
-    "reason": "Melhora o ataque corpo a corpo pesado; mecânica inexistente no LoL.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Fortalece o ataque corpo a corpo pesado; mecânica inexistente no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -205,11 +245,14 @@
     "tier": 2,
     "lol_item_id": 3100,
     "lol_name": "Perdição de Lich",
+    "lol_kind": "item",
     "tags": [
       "ap"
     ],
-    "confidence": 0.65,
-    "reason": "O próximo ataque causa dano mágico extra: é o Lâmina Encantada da Perdição de Lich.",
+    "effect_score": 0.7,
+    "attribute_score": 0.7,
+    "confidence": 0.7,
+    "reason": "O próximo tiro causa dano mágico extra, como o Lâmina Encantada da Perdição de Lich.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -220,11 +263,14 @@
     "tier": 2,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ad"
     ],
-    "confidence": 0.3,
-    "reason": "Dano extra contra alvos acima de 50% de vida; nenhum item completo atual faz isso.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Dano extra contra alvos acima de 50% de vida; nenhum item do LoL tem esse gatilho.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -233,14 +279,17 @@
     "deadlock_name": "Recharging Rush",
     "slot": "weapon",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 6675,
+    "lol_name": "Adaga Oscilante Navori",
+    "lol_kind": "item",
     "tags": [
-      "ad",
-      "cdr"
+      "cdr",
+      "ad"
     ],
-    "confidence": 0.3,
-    "reason": "Recarrega cargas de habilidade com dano de arma; sem equivalente.",
+    "effect_score": 0.7,
+    "attribute_score": 0.4,
+    "confidence": 0.6,
+    "reason": "Atirar recarrega suas habilidades, a mesma ideia da Adaga Oscilante Navori (ataques reduzem recargas).",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -251,12 +300,14 @@
     "tier": 2,
     "lol_item_id": 3153,
     "lol_name": "Espada do Rei Destruído",
+    "lol_kind": "item",
     "tags": [
-      "cc",
-      "ad"
+      "cc"
     ],
-    "confidence": 0.45,
-    "reason": "Tiros que causam lentidão; a Espada do Rei Destruído também tira velocidade, mas o foco dela é outro.",
+    "effect_score": 0.75,
+    "attribute_score": 0.3,
+    "confidence": 0.6,
+    "reason": "Tiros acumulam lentidão no alvo, como o Sombras da Tirania da Espada do Rei Destruído.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -265,14 +316,17 @@
     "deadlock_name": "Spirit Shredder",
     "slot": "weapon",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 8010,
+    "lol_name": "Maldição Sanguinária",
+    "lol_kind": "item",
     "tags": [
-      "spellvamp",
-      "ap"
+      "ap",
+      "spellvamp"
     ],
-    "confidence": 0.35,
-    "reason": "Reduz resistência espiritual e dá roubo espiritual ao time; sem item equivalente.",
+    "effect_score": 0.5,
+    "attribute_score": 0.3,
+    "confidence": 0.43,
+    "reason": "Reduz a resistência mágica do alvo, como a Maldição Sanguinária, mas aplicado por tiros e com roubo de vida para o time.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -283,12 +337,15 @@
     "tier": 2,
     "lol_item_id": 3085,
     "lol_name": "Furacão de Runaan",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "ad"
     ],
-    "confidence": 0.7,
-    "reason": "Disparo múltiplo que atinge vários alvos, como os projéteis extras do Furacão de Runaan.",
+    "effect_score": 0.7,
+    "attribute_score": 0.5,
+    "confidence": 0.63,
+    "reason": "Dispara em vários alvos de uma vez, como o Furacão de Runaan.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -297,14 +354,18 @@
     "deadlock_name": "Stalker",
     "slot": "weapon",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3071,
+    "lol_name": "Cutelo Negro",
+    "lol_kind": "item",
     "tags": [
       "ad",
-      "stealth"
+      "antitank",
+      "mobility"
     ],
-    "confidence": 0.3,
-    "reason": "Ferida que revela através de paredes; sem análogo.",
+    "effect_score": 0.6,
+    "attribute_score": 0.4,
+    "confidence": 0.53,
+    "reason": "Causar dano reduz a armadura do alvo e dá velocidade, como o Cutelo Negro; a revelação através de paredes não tem paralelo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -313,14 +374,17 @@
     "deadlock_name": "Swift Striker",
     "slot": "weapon",
     "tier": 2,
-    "lol_item_id": 3046,
-    "lol_name": "Dançarina Fantasma",
+    "lol_item_id": 3006,
+    "lol_name": "Grevas do Berserker",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "mobility"
     ],
-    "confidence": 0.55,
-    "reason": "Cadência com velocidade extra, como a Dançarina Fantasma, só que sem crítico.",
+    "effect_score": 0.6,
+    "attribute_score": 0.9,
+    "confidence": 0.7,
+    "reason": "Só cadência e velocidade, sem efeito: é o papel das Grevas do Berserker.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -329,13 +393,16 @@
     "deadlock_name": "Titanic Magazine",
     "slot": "weapon",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1037,
+    "lol_name": "Picareta",
+    "lol_kind": "item",
     "tags": [
       "ad"
     ],
-    "confidence": 0.3,
-    "reason": "Dano de arma e munição; sem item completo equivalente.",
+    "effect_score": 0.4,
+    "attribute_score": 0.6,
+    "confidence": 0.47,
+    "reason": "Dano de arma puro, como a Picareta; munição não existe no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -346,12 +413,15 @@
     "tier": 2,
     "lol_item_id": 3071,
     "lol_name": "Cutelo Negro",
+    "lol_kind": "item",
     "tags": [
       "ad",
       "antitank"
     ],
-    "confidence": 0.45,
-    "reason": "Reduz a resistência a balas do alvo, como o Cutelo Negro reduz armadura, mas só no headshot.",
+    "effect_score": 0.6,
+    "attribute_score": 0.4,
+    "confidence": 0.53,
+    "reason": "Reduz a resistência a balas do alvo, como o Talhar do Cutelo Negro, mas só no tiro na cabeça.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -360,14 +430,17 @@
     "deadlock_name": "Alchemical Fire",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 14,
+    "lol_name": "Incendiar",
+    "lol_kind": "summoner_spell",
     "tags": [
       "burn",
       "ad"
     ],
-    "confidence": 0.35,
-    "reason": "Frasco de dano em área que reduz resistência; sem item ativo equivalente.",
+    "effect_score": 0.5,
+    "attribute_score": 0.4,
+    "confidence": 0.47,
+    "reason": "Ativo que queima o alvo ao longo do tempo, como o Incendiar, mas em área e reduzindo a resistência a balas.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -378,11 +451,14 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ad"
     ],
-    "confidence": 0.25,
-    "reason": "Aumenta o alcance de uma habilidade imbuída; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Imbui alcance numa habilidade; sem análogo no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -393,12 +469,15 @@
     "tier": 3,
     "lol_item_id": 2501,
     "lol_name": "Armadura Sangrenta do Suserano",
+    "lol_kind": "item",
     "tags": [
       "ad",
       "hp"
     ],
-    "confidence": 0.5,
-    "reason": "Ganha dano conforme sofre dano; lembra a Armadura Sangrenta do Suserano.",
+    "effect_score": 0.7,
+    "attribute_score": 0.5,
+    "confidence": 0.63,
+    "reason": "Mais dano quanto mais dano você sofre, como a Retaliação da Armadura Sangrenta do Suserano.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -409,11 +488,14 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "attack_speed"
     ],
-    "confidence": 0.3,
-    "reason": "Troca vida por cadência; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Troca vida por cadência; sem análogo no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -422,14 +504,17 @@
     "deadlock_name": "Burst Fire",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": 3046,
-    "lol_name": "Dançarina Fantasma",
+    "lol_item_id": 3032,
+    "lol_name": "Flechatroz de Yun Tal",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "mobility"
     ],
-    "confidence": 0.6,
-    "reason": "Rajadas de cadência e velocidade de movimento ao acertar, como a Dançarina Fantasma.",
+    "effect_score": 0.75,
+    "attribute_score": 0.6,
+    "confidence": 0.7,
+    "reason": "Acertar um herói dá uma rajada de cadência, como a Agitação da Flechatroz de Yun Tal.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -438,13 +523,16 @@
     "deadlock_name": "Cultist Sacrifice",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 11,
+    "lol_name": "Golpear",
+    "lol_kind": "summoner_spell",
     "tags": [
       "utility"
     ],
-    "confidence": 0.2,
-    "reason": "Consome um NPC por almas; sem análogo.",
+    "effect_score": 0.6,
+    "attribute_score": 0.3,
+    "confidence": 0.5,
+    "reason": "Consome um NPC para ganhar recursos, a mesma função de garantir monstros do Golpear.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -453,13 +541,17 @@
     "deadlock_name": "Escalating Resilience",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": 6665,
-    "lol_name": "Jak'Sho, o Inconstante",
+    "lol_item_id": 3302,
+    "lol_name": "Terminus",
+    "lol_kind": "item",
     "tags": [
-      "armor"
+      "armor",
+      "attack_speed"
     ],
-    "confidence": 0.5,
-    "reason": "Resistência que acumula em combate, como Jak'Sho, mas só contra balas.",
+    "effect_score": 0.8,
+    "attribute_score": 0.5,
+    "confidence": 0.7,
+    "reason": "Seus ataques te dão resistências, como os Ataques de Luz do Terminus.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -468,13 +560,16 @@
     "deadlock_name": "Express Shot",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": 3078,
-    "lol_name": "Força da Trindade",
+    "lol_item_id": 3095,
+    "lol_name": "Chuva de Canivete",
+    "lol_kind": "item",
     "tags": [
       "ad"
     ],
-    "confidence": 0.6,
-    "reason": "Próximo ataque mais forte, como o Lâmina Encantada da Força da Trindade.",
+    "effect_score": 0.7,
+    "attribute_score": 0.6,
+    "confidence": 0.67,
+    "reason": "De tempos em tempos o próximo ataque sai fortalecido, como o Ataque Energizado da Chuva de Canivete.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -483,14 +578,17 @@
     "deadlock_name": "Headhunter",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 6610,
+    "lol_name": "Céu Dividido",
+    "lol_kind": "item",
     "tags": [
       "ad",
       "lifesteal"
     ],
-    "confidence": 0.3,
-    "reason": "Headshot que cura; sem análogo.",
+    "effect_score": 0.7,
+    "attribute_score": 0.4,
+    "confidence": 0.6,
+    "reason": "Ataque fortalecido que também cura, como o Golpe de Lumescudo do Céu Dividido.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -501,13 +599,16 @@
     "tier": 3,
     "lol_item_id": 2065,
     "lol_name": "Hino Bélico de Shurelya",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "mobility",
       "utility"
     ],
-    "confidence": 0.55,
-    "reason": "Ativo que dá velocidade e cadência aos aliados próximos, parecido com o Hino Bélico de Shurelya.",
+    "effect_score": 0.6,
+    "attribute_score": 0.3,
+    "confidence": 0.5,
+    "reason": "Ativo que acelera os aliados próximos, como o Discurso Inspirador do Hino Bélico de Shurelya.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -516,14 +617,17 @@
     "deadlock_name": "Hollow Point",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": 3071,
-    "lol_name": "Cutelo Negro",
+    "lol_item_id": 3168,
+    "lol_name": "Caminho Imortal",
+    "lol_kind": "item",
     "tags": [
       "ad",
       "antitank"
     ],
+    "effect_score": 0.6,
+    "attribute_score": 0.3,
     "confidence": 0.5,
-    "reason": "Dano de arma e redução de resistência do alvo, como o Cutelo Negro.",
+    "reason": "Mais dano enquanto você está com a vida alta, como o Hoje e Sempre do Caminho Imortal.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -534,12 +638,15 @@
     "tier": 3,
     "lol_item_id": 3110,
     "lol_name": "Coração Congelado",
+    "lol_kind": "item",
     "tags": [
-      "utility",
-      "armor"
+      "armor",
+      "utility"
     ],
-    "confidence": 0.6,
-    "reason": "Aura que reduz a cadência e a resistência dos inimigos, como o Coração Congelado.",
+    "effect_score": 0.8,
+    "attribute_score": 0.4,
+    "confidence": 0.67,
+    "reason": "Aura que reduz a cadência dos inimigos próximos, como a Carícia do Inverno do Coração Congelado.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -550,11 +657,14 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ad",
       "cc"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Dano e lentidão a curta distância; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -564,13 +674,17 @@
     "deadlock_name": "Shadow Weave",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3179,
+    "lol_name": "Glaive Sombria",
+    "lol_kind": "item",
     "tags": [
-      "stealth"
+      "stealth",
+      "ad"
     ],
-    "confidence": 0.35,
-    "reason": "Ativo de furtividade; o LoL não tem item de invisibilidade.",
+    "effect_score": 0.6,
+    "attribute_score": 0.4,
+    "confidence": 0.53,
+    "reason": "Ficar oculto fortalece o próximo ataque, como o Predador Noturno da Glaive Sombria.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -579,13 +693,16 @@
     "deadlock_name": "Sharpshooter",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 2523,
+    "lol_name": "Hexótica C44",
+    "lol_kind": "item",
     "tags": [
       "ad"
     ],
-    "confidence": 0.25,
-    "reason": "Dano extra a longa distância; sem análogo.",
+    "effect_score": 1.0,
+    "attribute_score": 0.7,
+    "confidence": 0.9,
+    "reason": "Quanto mais longe o alvo, mais dano: é a Magnificação da Hexótica C44.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -594,14 +711,17 @@
     "deadlock_name": "Spirit Rend",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": 8020,
-    "lol_name": "Máscara Abissal",
+    "lol_item_id": 8010,
+    "lol_name": "Maldição Sanguinária",
+    "lol_kind": "item",
     "tags": [
       "ap",
       "spellvamp"
     ],
-    "confidence": 0.4,
-    "reason": "Reduz a resistência mágica do alvo, mais ou menos como a Máscara Abissal.",
+    "effect_score": 0.5,
+    "attribute_score": 0.3,
+    "confidence": 0.43,
+    "reason": "Reduz a resistência mágica do alvo, como a Maldição Sanguinária, mas aplicado por tiros.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -612,12 +732,15 @@
     "tier": 3,
     "lol_item_id": 3087,
     "lol_name": "Faca de Statikk",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "utility"
     ],
-    "confidence": 0.8,
-    "reason": "Raio em cadeia nos ataques, como a Faca de Statikk.",
+    "effect_score": 0.95,
+    "attribute_score": 0.6,
+    "confidence": 0.83,
+    "reason": "Os tiros soltam um raio que pula para inimigos próximos: é a Eletrocentelha da Faca de Statikk.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -626,15 +749,18 @@
     "deadlock_name": "Toxic Bullets",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": 3033,
-    "lol_name": "Lembrete Mortal",
+    "lol_item_id": 14,
+    "lol_name": "Incendiar",
+    "lol_kind": "summoner_spell",
     "tags": [
       "antiheal",
       "antitank",
-      "ad"
+      "burn"
     ],
-    "confidence": 0.65,
-    "reason": "Sangramento por % de vida e redução de cura nos ataques: o anticura físico, como o Lembrete Mortal.",
+    "effect_score": 0.75,
+    "attribute_score": 0.5,
+    "confidence": 0.67,
+    "reason": "Dano contínuo por % de vida e redução de cura no alvo: é um Incendiar aplicado pelos seus tiros.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -643,14 +769,17 @@
     "deadlock_name": "Weighted Shots",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": 6662,
-    "lol_name": "Manopla dos Glacinatas",
+    "lol_item_id": 3153,
+    "lol_name": "Espada do Rei Destruído",
+    "lol_kind": "item",
     "tags": [
       "cc",
       "ad"
     ],
-    "confidence": 0.45,
-    "reason": "Ataques com dano e lentidão; lembra a Manopla dos Glacinatas.",
+    "effect_score": 0.75,
+    "attribute_score": 0.5,
+    "confidence": 0.67,
+    "reason": "Tiros que acumulam lentidão no alvo, como a Espada do Rei Destruído.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -661,12 +790,15 @@
     "tier": 4,
     "lol_item_id": 3036,
     "lol_name": "Lembranças do Lorde Dominik",
+    "lol_kind": "item",
     "tags": [
       "antitank",
       "ad"
     ],
-    "confidence": 0.7,
-    "reason": "Ignora a resistência a balas, como a penetração de armadura do Lorde Dominik.",
+    "effect_score": 0.6,
+    "attribute_score": 0.6,
+    "confidence": 0.6,
+    "reason": "Tiros que ignoram a resistência a balas: o papel da penetração de armadura do Lorde Dominik.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -677,10 +809,13 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Projétil que causa lentidão e silencia a mobilidade; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -692,11 +827,14 @@
     "tier": 4,
     "lol_item_id": 3033,
     "lol_name": "Lembrete Mortal",
+    "lol_kind": "item",
     "tags": [
       "antiheal",
       "antitank",
       "ad"
     ],
+    "effect_score": 0.6,
+    "attribute_score": 0.6,
     "confidence": 0.6,
     "reason": "Reduz as resistências e a cura recebida do alvo, como o Lembrete Mortal.",
     "deadlock_patch": "6891",
@@ -709,11 +847,14 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ad",
       "cc"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Mecânica de soco corpo a corpo; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -723,15 +864,18 @@
     "deadlock_name": "Frenzy",
     "slot": "weapon",
     "tier": 4,
-    "lol_item_id": 3053,
-    "lol_name": "Sinal de Sterak",
+    "lol_item_id": 2525,
+    "lol_name": "Couraça Protoplasmática",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "mobility",
       "anti_cc"
     ],
-    "confidence": 0.5,
-    "reason": "Abaixo de 50% de vida ganha atributos e reduz efeitos negativos; o gatilho de vida baixa lembra o Sinal de Sterak.",
+    "effect_score": 0.7,
+    "attribute_score": 0.3,
+    "confidence": 0.57,
+    "reason": "Fica mais forte e resiste a efeitos ao cair para pouca vida, como o Salva-Vidas da Couraça Protoplasmática.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -742,11 +886,14 @@
     "tier": 4,
     "lol_item_id": 3041,
     "lol_name": "Ladrão de Almas de Mejai",
+    "lol_kind": "item",
     "tags": [
-      "ad"
+      "attack_speed"
     ],
-    "confidence": 0.45,
-    "reason": "Acumula por abate e perde ao morrer, como Mejai, mas o Glass Cannon é de dano físico.",
+    "effect_score": 0.9,
+    "attribute_score": 0.2,
+    "confidence": 0.67,
+    "reason": "Abates dão acúmulos permanentes e você perde parte ao morrer, exatamente como o Ladrão de Almas de Mejai.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -757,12 +904,15 @@
     "tier": 4,
     "lol_item_id": 3031,
     "lol_name": "Gume do Infinito",
+    "lol_kind": "item",
     "tags": [
       "crit",
       "ad"
     ],
-    "confidence": 0.7,
-    "reason": "Chance de tiros com dano extra, o papel do crítico do Gume do Infinito.",
+    "effect_score": 0.7,
+    "attribute_score": 0.6,
+    "confidence": 0.67,
+    "reason": "Chance de tiros com dano extra: é o papel do crítico no Gume do Infinito.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -773,11 +923,14 @@
     "tier": 4,
     "lol_item_id": 3085,
     "lol_name": "Furacão de Runaan",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "ad"
     ],
-    "confidence": 0.75,
+    "effect_score": 0.9,
+    "attribute_score": 0.5,
+    "confidence": 0.77,
     "reason": "Os tiros acertam inimigos próximos e aplicam efeitos ao contato, como o Furacão de Runaan.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -789,11 +942,14 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.3,
-    "reason": "Silêncio aplicado por tiros; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Tiros que acumulam silêncio; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -802,14 +958,17 @@
     "deadlock_name": "Spellslinger",
     "slot": "weapon",
     "tier": 4,
-    "lol_item_id": 3115,
-    "lol_name": "Dente de Na'Shor",
+    "lol_item_id": 3073,
+    "lol_name": "Hexoplaca Experimental",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
-      "ap"
+      "cdr"
     ],
-    "confidence": 0.45,
-    "reason": "Habilidades aumentam a cadência; parecido com o híbrido do Dente de Na'Shor.",
+    "effect_score": 0.6,
+    "attribute_score": 0.4,
+    "confidence": 0.53,
+    "reason": "Usar habilidades dá cadência, como o Turbo da Hexoplaca Experimental (que só ativa com a ultimate).",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -818,15 +977,18 @@
     "deadlock_name": "Spiritual Overflow",
     "slot": "weapon",
     "tier": 4,
-    "lol_item_id": 3115,
-    "lol_name": "Dente de Na'Shor",
+    "lol_item_id": 3124,
+    "lol_name": "Lâmina da Fúria de Guinsoo",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "ap",
       "spellvamp"
     ],
+    "effect_score": 0.6,
+    "attribute_score": 0.6,
     "confidence": 0.6,
-    "reason": "Cadência, poder espiritual e roubo espiritual ao atirar: o híbrido AP de ataque, como o Dente de Na'Shor.",
+    "reason": "Atirar em heróis acumula cadência e poder, como o Golpe Fervente da Guinsoo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -835,15 +997,18 @@
     "deadlock_name": "Haunting Shot",
     "slot": "weapon",
     "tier": 5,
-    "lol_item_id": 3153,
-    "lol_name": "Espada do Rei Destruído",
+    "lol_item_id": 3,
+    "lol_name": "Exaustão",
+    "lol_kind": "summoner_spell",
     "tags": [
-      "antitank",
+      "cc",
       "antiheal",
-      "cc"
+      "antitank"
     ],
-    "confidence": 0.5,
-    "reason": "Dano por % da vida atual mais redução de cura; lembra a Espada do Rei Destruído.",
+    "effect_score": 0.65,
+    "attribute_score": 0.3,
+    "confidence": 0.53,
+    "reason": "O tiro reduz o dano, a cura e a velocidade do alvo, quase o efeito da Exaustão.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -854,10 +1019,13 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "attack_speed"
     ],
-    "confidence": 0.2,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Munição infinita; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -867,13 +1035,16 @@
     "deadlock_name": "Runed Gauntlets",
     "slot": "weapon",
     "tier": 5,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 6675,
+    "lol_name": "Adaga Oscilante Navori",
+    "lol_kind": "item",
     "tags": [
       "cdr"
     ],
-    "confidence": 0.25,
-    "reason": "Golpe corpo a corpo reduz tempos de recarga; sem análogo.",
+    "effect_score": 0.7,
+    "attribute_score": 0.2,
+    "confidence": 0.53,
+    "reason": "Golpes reduzem suas recargas, como a Transcendência da Adaga Oscilante Navori (lá com ataques).",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -882,13 +1053,16 @@
     "deadlock_name": "Extra Health",
     "slot": "vitality",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1028,
+    "lol_name": "Cristal de Rubi",
+    "lol_kind": "item",
     "tags": [
       "hp"
     ],
-    "confidence": 0.4,
-    "reason": "Componente de vida (Cristal de Rubi), sem item completo equivalente.",
+    "effect_score": 0.9,
+    "attribute_score": 1.0,
+    "confidence": 0.93,
+    "reason": "Componente básico de vida: é o Cristal de Rubi.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -897,13 +1071,16 @@
     "deadlock_name": "Extra Regen",
     "slot": "vitality",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1054,
+    "lol_name": "Escudo de Doran",
+    "lol_kind": "item",
     "tags": [
       "hp"
     ],
-    "confidence": 0.35,
-    "reason": "Componente de regeneração; sem item completo.",
+    "effect_score": 0.8,
+    "attribute_score": 0.6,
+    "confidence": 0.73,
+    "reason": "Regeneração para aguentar a rota, o mesmo propósito do Escudo de Doran.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -914,11 +1091,14 @@
     "tier": 1,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility"
     ],
-    "confidence": 0.2,
-    "reason": "Stamina não existe no LoL.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Stamina (dashes) não existe no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -927,13 +1107,16 @@
     "deadlock_name": "Grit",
     "slot": "vitality",
     "tier": 1,
-    "lol_item_id": 3053,
-    "lol_name": "Sinal de Sterak",
+    "lol_item_id": 21,
+    "lol_name": "Barreira",
+    "lol_kind": "summoner_spell",
     "tags": [
       "shield"
     ],
-    "confidence": 0.45,
-    "reason": "Barreira temporária; lembra o escudo do Sinal de Sterak.",
+    "effect_score": 0.95,
+    "attribute_score": 0.7,
+    "confidence": 0.87,
+    "reason": "Barreira ativa de curta duração: é o feitiço Barreira.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -942,13 +1125,17 @@
     "deadlock_name": "Healing Rite",
     "slot": "vitality",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 7,
+    "lol_name": "Curar",
+    "lol_kind": "summoner_spell",
     "tags": [
-      "utility"
+      "utility",
+      "mobility"
     ],
-    "confidence": 0.35,
-    "reason": "Cura ao longo do tempo com corrida; sem análogo.",
+    "effect_score": 0.9,
+    "attribute_score": 0.7,
+    "confidence": 0.83,
+    "reason": "Cura e velocidade para você ou um aliado: é o feitiço Curar.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -959,11 +1146,14 @@
     "tier": 1,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "lifesteal"
     ],
-    "confidence": 0.25,
-    "reason": "Cura em golpe corpo a corpo; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Golpe corpo a corpo que cura; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -974,10 +1164,13 @@
     "tier": 1,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "utility"
     ],
-    "confidence": 0.2,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Depende do parry; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -987,13 +1180,16 @@
     "deadlock_name": "Sprint Boots",
     "slot": "vitality",
     "tier": 1,
-    "lol_item_id": 3170,
-    "lol_name": "Marcha Célere",
+    "lol_item_id": 1001,
+    "lol_name": "Botas",
+    "lol_kind": "item",
     "tags": [
       "mobility"
     ],
-    "confidence": 0.65,
-    "reason": "Velocidade de movimento fora de combate, como a Marcha Célere.",
+    "effect_score": 0.8,
+    "attribute_score": 0.8,
+    "confidence": 0.8,
+    "reason": "As botas básicas do Deadlock: velocidade para se deslocar pelo mapa.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1002,14 +1198,17 @@
     "deadlock_name": "Battle Vest",
     "slot": "vitality",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3168,
+    "lol_name": "Caminho Imortal",
+    "lol_kind": "item",
     "tags": [
       "ad",
       "armor"
     ],
-    "confidence": 0.35,
-    "reason": "Dano e resistência acima de 65% de vida; sem item equivalente.",
+    "effect_score": 0.7,
+    "attribute_score": 0.4,
+    "confidence": 0.6,
+    "reason": "Mais dano enquanto você está com a vida alta, como o Hoje e Sempre do Caminho Imortal.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1020,11 +1219,14 @@
     "tier": 2,
     "lol_item_id": 3072,
     "lol_name": "Sedenta por Sangue",
+    "lol_kind": "item",
     "tags": [
       "lifesteal"
     ],
-    "confidence": 0.75,
-    "reason": "Roubo de vida nos ataques, o papel da Sedenta por Sangue.",
+    "effect_score": 0.6,
+    "attribute_score": 0.8,
+    "confidence": 0.67,
+    "reason": "Roubo de vida puro nos ataques, o papel da Sedenta por Sangue.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1035,11 +1237,14 @@
     "tier": 2,
     "lol_item_id": 3111,
     "lol_name": "Passos de Mercúrio",
+    "lol_kind": "item",
     "tags": [
       "anti_cc"
     ],
+    "effect_score": 0.9,
+    "attribute_score": 0.6,
     "confidence": 0.8,
-    "reason": "Reduz a duração de efeitos negativos, como a tenacidade dos Passos de Mercúrio.",
+    "reason": "Reduz a duração de efeitos negativos: é a tenacidade dos Passos de Mercúrio.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1048,14 +1253,17 @@
     "deadlock_name": "Enchanter's Emblem",
     "slot": "vitality",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3168,
+    "lol_name": "Caminho Imortal",
+    "lol_kind": "item",
     "tags": [
       "ap",
       "cdr"
     ],
-    "confidence": 0.35,
-    "reason": "Poder espiritual e CDR acima de 65% de vida; sem item equivalente.",
+    "effect_score": 0.6,
+    "attribute_score": 0.2,
+    "confidence": 0.47,
+    "reason": "Bônus enquanto você está com a vida alta, como o Hoje e Sempre do Caminho Imortal, mas de poder e recarga.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1066,11 +1274,14 @@
     "tier": 2,
     "lol_item_id": 3009,
     "lol_name": "Botas da Rapidez",
+    "lol_kind": "item",
     "tags": [
       "mobility"
     ],
-    "confidence": 0.75,
-    "reason": "Resistência a lentidão e velocidade de movimento: são as Botas da Rapidez.",
+    "effect_score": 0.95,
+    "attribute_score": 0.8,
+    "confidence": 0.9,
+    "reason": "Reduz lentidões e dá velocidade: são as Botas da Rapidez.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1081,12 +1292,15 @@
     "tier": 2,
     "lol_item_id": 3190,
     "lol_name": "Medalhão dos Solari de Ferro",
+    "lol_kind": "item",
     "tags": [
       "shield",
       "utility"
     ],
-    "confidence": 0.65,
-    "reason": "Barreira em aliado, como o ativo do Medalhão dos Solari de Ferro.",
+    "effect_score": 0.7,
+    "attribute_score": 0.5,
+    "confidence": 0.63,
+    "reason": "Dá uma barreira a um aliado, como a Devoção do Medalhão dos Solari de Ferro.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1097,12 +1311,15 @@
     "tier": 2,
     "lol_item_id": 3165,
     "lol_name": "Morellonomicon",
+    "lol_kind": "item",
     "tags": [
       "antiheal",
       "ap"
     ],
-    "confidence": 0.8,
-    "reason": "Dano espiritual reduz a cura recebida pelo alvo, como o Morellonomicon.",
+    "effect_score": 0.85,
+    "attribute_score": 0.5,
+    "confidence": 0.73,
+    "reason": "Seu dano mágico reduz a cura do alvo, como as Feridas Dolorosas do Morellonomicon.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1113,11 +1330,14 @@
     "tier": 2,
     "lol_item_id": 3065,
     "lol_name": "Semblante Espiritual",
+    "lol_kind": "item",
     "tags": [
       "hp"
     ],
-    "confidence": 0.75,
-    "reason": "Aumenta toda a cura recebida, como o Semblante Espiritual.",
+    "effect_score": 1.0,
+    "attribute_score": 0.5,
+    "confidence": 0.83,
+    "reason": "Aumenta toda cura que você recebe: é a Vitalidade Imensurável do Semblante Espiritual.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1128,12 +1348,15 @@
     "tier": 2,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "shield",
       "anti_cc"
     ],
-    "confidence": 0.4,
-    "reason": "Barreira ao sofrer controle; nenhum item atual faz isso.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Barreira ao sofrer controle; nenhum item do LoL reage a controles.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1144,11 +1367,14 @@
     "tier": 2,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "utility"
     ],
-    "confidence": 0.35,
-    "reason": "Cura acumulada com ativo; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Acumula cargas com habilidades inimigas próximas; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1159,11 +1385,14 @@
     "tier": 2,
     "lol_item_id": 3075,
     "lol_name": "Armadura de Espinhos",
+    "lol_kind": "item",
     "tags": [
       "armor"
     ],
+    "effect_score": 0.8,
+    "attribute_score": 0.5,
     "confidence": 0.7,
-    "reason": "Devolve parte do dano recebido aos atacantes, como a Armadura de Espinhos.",
+    "reason": "Devolve dano a quem te ataca, como os Espinhos da Armadura de Espinhos.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1172,14 +1401,17 @@
     "deadlock_name": "Spirit Lifesteal",
     "slot": "vitality",
     "tier": 2,
-    "lol_item_id": 4633,
-    "lol_name": "Criafendas",
+    "lol_item_id": 3146,
+    "lol_name": "Pistola Laminar Hextec",
+    "lol_kind": "item",
     "tags": [
       "spellvamp",
       "ap"
     ],
-    "confidence": 0.6,
-    "reason": "Roubo de vida com habilidades e poder espiritual, como o vampirismo do Criafendas.",
+    "effect_score": 0.6,
+    "attribute_score": 0.7,
+    "confidence": 0.63,
+    "reason": "Vampirismo com habilidades e poder: o papel da Pistola Laminar Hextec.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1188,14 +1420,17 @@
     "deadlock_name": "Spirit Shielding",
     "slot": "vitality",
     "tier": 2,
-    "lol_item_id": 2504,
-    "lol_name": "Rookern Lamúrico",
+    "lol_item_id": 3173,
+    "lol_name": "Esmagadores Acorrentados",
+    "lol_kind": "item",
     "tags": [
       "shield",
       "magic_resist"
     ],
-    "confidence": 0.7,
-    "reason": "Barreira contra dano espiritual, como o escudo mágico do Rookern Lamúrico.",
+    "effect_score": 0.95,
+    "attribute_score": 0.5,
+    "confidence": 0.8,
+    "reason": "Ganha escudo depois de sofrer dano mágico de heróis: é a Persistência Noxiana dos Esmagadores Acorrentados.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1204,13 +1439,16 @@
     "deadlock_name": "Trophy Collector",
     "slot": "vitality",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1082,
+    "lol_name": "Lacre Sombrio",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.35,
-    "reason": "Acumula por abates/assistências e não perde ao morrer; sem análogo.",
+    "effect_score": 0.5,
+    "attribute_score": 0.2,
+    "confidence": 0.4,
+    "reason": "Acumula por abates e assistências, como o Lacre Sombrio, mas sem perder acúmulos ao morrer.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1219,14 +1457,17 @@
     "deadlock_name": "Weapon Shielding",
     "slot": "vitality",
     "tier": 2,
-    "lol_item_id": 3053,
-    "lol_name": "Sinal de Sterak",
+    "lol_item_id": 3174,
+    "lol_name": "Mobilização Blindada",
+    "lol_kind": "item",
     "tags": [
       "shield",
       "armor"
     ],
-    "confidence": 0.45,
-    "reason": "Barreira ao receber muito dano de arma; lembra o Sinal de Sterak.",
+    "effect_score": 0.95,
+    "attribute_score": 0.5,
+    "confidence": 0.8,
+    "reason": "Ganha escudo depois de sofrer dano físico de heróis: é o Vigor Noxiano da Mobilização Blindada.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1237,11 +1478,14 @@
     "tier": 3,
     "lol_item_id": 3047,
     "lol_name": "Botas Galvanizadas de Aço",
+    "lol_kind": "item",
     "tags": [
       "armor"
     ],
-    "confidence": 0.55,
-    "reason": "Resistência contra dano de arma, como as Botas Galvanizadas de Aço.",
+    "effect_score": 0.4,
+    "attribute_score": 0.7,
+    "confidence": 0.5,
+    "reason": "Mais defesa contra tiros, como as Botas Galvanizadas de Aço; o gatilho de vida baixa não tem paralelo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1252,12 +1496,15 @@
     "tier": 3,
     "lol_item_id": 3102,
     "lol_name": "Véu da Banshee",
+    "lol_kind": "item",
     "tags": [
       "magic_resist",
       "anti_cc"
     ],
+    "effect_score": 0.7,
+    "attribute_score": 0.4,
     "confidence": 0.6,
-    "reason": "Bloqueia a próxima habilidade inimiga, como o escudo do Véu da Banshee.",
+    "reason": "Bloqueia uma habilidade inimiga, como o escudo do Véu da Banshee, mas exige acertar o parry.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1266,14 +1513,16 @@
     "deadlock_name": "Dispel Magic",
     "slot": "vitality",
     "tier": 3,
-    "lol_item_id": 3139,
-    "lol_name": "Cimitarra Mercurial",
+    "lol_item_id": 1,
+    "lol_name": "Purificar",
+    "lol_kind": "summoner_spell",
     "tags": [
-      "anti_cc",
-      "magic_resist"
+      "anti_cc"
     ],
-    "confidence": 0.65,
-    "reason": "Ativo que remove efeitos negativos, como o da Cimitarra Mercurial.",
+    "effect_score": 0.9,
+    "attribute_score": 0.6,
+    "confidence": 0.8,
+    "reason": "Remove os efeitos negativos de você na hora: é o feitiço Purificar.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1284,11 +1533,14 @@
     "tier": 3,
     "lol_item_id": 3083,
     "lol_name": "Armadura de Warmog",
+    "lol_kind": "item",
     "tags": [
       "hp"
     ],
-    "confidence": 0.8,
-    "reason": "Muita vida e regeneração depois de ficar sem sofrer dano, como a Armadura de Warmog.",
+    "effect_score": 0.9,
+    "attribute_score": 0.8,
+    "confidence": 0.87,
+    "reason": "Muita vida e regeneração depois de ficar sem sofrer dano: é o Coração de Warmog.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1299,12 +1551,15 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
-      "lifesteal",
-      "attack_speed"
+      "attack_speed",
+      "magic_resist"
     ],
-    "confidence": 0.4,
-    "reason": "Ativo de cadência e roubo de vida; sem análogo direto.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Dá cadência e resistências, mas te silencia; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1315,11 +1570,14 @@
     "tier": 3,
     "lol_item_id": 3107,
     "lol_name": "Redenção",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.7,
-    "reason": "Cura em área para você e aliados, como a Redenção.",
+    "effect_score": 0.8,
+    "attribute_score": 0.4,
+    "confidence": 0.67,
+    "reason": "Cura em área para você e seus aliados, como a Intervenção da Redenção.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1330,11 +1588,14 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "lifesteal",
       "cc"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Golpe corpo a corpo que cura e causa lentidão; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1346,11 +1607,14 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility",
       "shield"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Salto vertical com barreira; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1362,11 +1626,14 @@
     "tier": 3,
     "lol_item_id": 3157,
     "lol_name": "Ampulheta de Zhonya",
+    "lol_kind": "item",
     "tags": [
       "armor"
     ],
-    "confidence": 0.5,
-    "reason": "Imunidade ativa a balas; lembra a Ampulheta de Zhonya, mas é parcial.",
+    "effect_score": 0.6,
+    "attribute_score": 0.4,
+    "confidence": 0.53,
+    "reason": "Imunidade ativa por alguns segundos, como a Ampulheta de Zhonya, só que apenas contra balas.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1375,13 +1642,16 @@
     "deadlock_name": "Rescue Beam",
     "slot": "vitality",
     "tier": 3,
-    "lol_item_id": 3107,
-    "lol_name": "Redenção",
+    "lol_item_id": 3222,
+    "lol_name": "Bênção de Mikael",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.5,
-    "reason": "Cura um aliado por % de vida e o puxa; a cura de suporte lembra a Redenção.",
+    "effect_score": 0.6,
+    "attribute_score": 0.4,
+    "confidence": 0.53,
+    "reason": "Salva um aliado com cura, como a Bênção de Mikael; o puxão não tem paralelo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1390,13 +1660,16 @@
     "deadlock_name": "Spirit Resilience",
     "slot": "vitality",
     "tier": 3,
-    "lol_item_id": 4401,
-    "lol_name": "Força da Natureza",
+    "lol_item_id": 3156,
+    "lol_name": "Mandíbula de Malmortius",
+    "lol_kind": "item",
     "tags": [
       "magic_resist"
     ],
-    "confidence": 0.55,
-    "reason": "Mais resistência espiritual sob pressão, como a Força da Natureza.",
+    "effect_score": 0.65,
+    "attribute_score": 0.4,
+    "confidence": 0.57,
+    "reason": "Mais proteção mágica quando a vida fica baixa, como o Salva-Vidas da Mandíbula de Malmortius.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1407,11 +1680,14 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility"
     ],
-    "confidence": 0.2,
-    "reason": "Stamina não existe no LoL.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Pulos e dashes extras; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1422,11 +1698,14 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "stealth",
       "mobility"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Depende dos véus do mapa; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1436,13 +1715,16 @@
     "deadlock_name": "Warp Stone",
     "slot": "vitality",
     "tier": 3,
-    "lol_item_id": 3152,
-    "lol_name": "Explocinturão Hextec",
+    "lol_item_id": 4,
+    "lol_name": "Flash",
+    "lol_kind": "summoner_spell",
     "tags": [
       "mobility"
     ],
-    "confidence": 0.55,
-    "reason": "Teleporte curto para frente, como o avanço do Explocinturão Hextec.",
+    "effect_score": 0.9,
+    "attribute_score": 0.6,
+    "confidence": 0.8,
+    "reason": "Teleporte curto para frente: é o Flash.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1453,11 +1735,14 @@
     "tier": 4,
     "lol_item_id": 3026,
     "lol_name": "Anjo Guardião",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.75,
-    "reason": "Evita a morte por um instante, no papel do Anjo Guardião.",
+    "effect_score": 0.85,
+    "attribute_score": 0.3,
+    "confidence": 0.67,
+    "reason": "Evita a morte por um instante: o papel do Renascimento do Anjo Guardião.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1468,13 +1753,16 @@
     "tier": 4,
     "lol_item_id": 3143,
     "lol_name": "Presságio de Randuin",
+    "lol_kind": "item",
     "tags": [
       "armor",
       "magic_resist",
       "cc"
     ],
-    "confidence": 0.5,
-    "reason": "Ativo de tanque que causa lentidão em área, como o Presságio de Randuin.",
+    "effect_score": 0.6,
+    "attribute_score": 0.6,
+    "confidence": 0.6,
+    "reason": "Ativo de tanque que causa lentidão aos inimigos próximos, como a Humildade do Presságio de Randuin.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1485,13 +1773,16 @@
     "tier": 4,
     "lol_item_id": 3222,
     "lol_name": "Bênção de Mikael",
+    "lol_kind": "item",
     "tags": [
       "anti_cc",
       "shield",
       "utility"
     ],
-    "confidence": 0.65,
-    "reason": "Remove efeitos negativos de um aliado e o protege, como a Bênção de Mikael.",
+    "effect_score": 0.85,
+    "attribute_score": 0.4,
+    "confidence": 0.7,
+    "reason": "Remove efeitos negativos de um aliado e o protege: é o Purificar da Bênção de Mikael.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1500,14 +1791,17 @@
     "deadlock_name": "Diviner's Kevlar",
     "slot": "vitality",
     "tier": 4,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3073,
+    "lol_name": "Hexoplaca Experimental",
+    "lol_kind": "item",
     "tags": [
       "ap",
       "shield"
     ],
-    "confidence": 0.35,
-    "reason": "Barreira e poder ao usar o ultimate; sem análogo.",
+    "effect_score": 0.5,
+    "attribute_score": 0.2,
+    "confidence": 0.4,
+    "reason": "Bônus temporário ao usar a ultimate, como o Turbo da Hexoplaca Experimental.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1518,12 +1812,15 @@
     "tier": 4,
     "lol_item_id": 3504,
     "lol_name": "Turíbulo Ardente",
+    "lol_kind": "item",
     "tags": [
       "attack_speed",
       "utility"
     ],
-    "confidence": 0.7,
-    "reason": "Curar um aliado dá cadência e velocidade, como o Turíbulo Ardente.",
+    "effect_score": 0.95,
+    "attribute_score": 0.5,
+    "confidence": 0.8,
+    "reason": "Curar um aliado dá cadência e velocidade aos dois: é o Santificar do Turíbulo Ardente.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1534,13 +1831,16 @@
     "tier": 4,
     "lol_item_id": 3102,
     "lol_name": "Véu da Banshee",
+    "lol_kind": "item",
     "tags": [
       "anti_cc",
       "shield",
       "cdr"
     ],
-    "confidence": 0.65,
-    "reason": "Remove sozinho o próximo controle e dá uma barreira, como o escudo passivo do Véu da Banshee.",
+    "effect_score": 0.7,
+    "attribute_score": 0.4,
+    "confidence": 0.6,
+    "reason": "Anula sozinho o próximo efeito inimigo, como o escudo passivo do Véu da Banshee.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1551,12 +1851,15 @@
     "tier": 4,
     "lol_item_id": 4633,
     "lol_name": "Criafendas",
+    "lol_kind": "item",
     "tags": [
       "spellvamp",
       "ap"
     ],
-    "confidence": 0.45,
-    "reason": "Ativo de roubo espiritual e poder; lembra o Criafendas.",
+    "effect_score": 0.5,
+    "attribute_score": 0.7,
+    "confidence": 0.57,
+    "reason": "Explosão de vampirismo e poder, lembra o Criafendas no máximo de acúmulos.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1565,14 +1868,17 @@
     "deadlock_name": "Inhibitor",
     "slot": "vitality",
     "tier": 4,
-    "lol_item_id": 6609,
-    "lol_name": "Serrespada Quimiopunk",
+    "lol_item_id": 3,
+    "lol_name": "Exaustão",
+    "lol_kind": "summoner_spell",
     "tags": [
       "antiheal",
-      "ad"
+      "cc"
     ],
-    "confidence": 0.6,
-    "reason": "Os tiros reduzem a cura recebida e o dano causado pelo alvo; é o anticura físico da Serrespada Quimiopunk.",
+    "effect_score": 0.75,
+    "attribute_score": 0.4,
+    "confidence": 0.63,
+    "reason": "Seus tiros reduzem o dano que o alvo causa e a cura que ele recebe, como a Exaustão.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1583,12 +1889,15 @@
     "tier": 4,
     "lol_item_id": 3110,
     "lol_name": "Coração Congelado",
+    "lol_kind": "item",
     "tags": [
       "armor",
       "utility"
     ],
-    "confidence": 0.75,
-    "reason": "Quem atira em você perde cadência, como os atacantes do Coração Congelado.",
+    "effect_score": 0.85,
+    "attribute_score": 0.4,
+    "confidence": 0.7,
+    "reason": "Quem atira em você perde cadência, como a Carícia do Inverno do Coração Congelado.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1599,12 +1908,15 @@
     "tier": 4,
     "lol_item_id": 3146,
     "lol_name": "Pistola Laminar Hextec",
+    "lol_kind": "item",
     "tags": [
       "lifesteal",
       "spellvamp"
     ],
-    "confidence": 0.65,
-    "reason": "Roubo de vida com arma e com habilidades, como a Pistola Laminar Hextec.",
+    "effect_score": 0.4,
+    "attribute_score": 0.8,
+    "confidence": 0.53,
+    "reason": "Roubo de vida em tiros e habilidades, como a Pistola Laminar Hextec; o efeito contra anticura não tem paralelo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1615,11 +1927,14 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility",
       "cc"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Teleporte até o alvo com desarme; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1631,11 +1946,14 @@
     "tier": 4,
     "lol_item_id": 3047,
     "lol_name": "Botas Galvanizadas de Aço",
+    "lol_kind": "item",
     "tags": [
       "armor"
     ],
-    "confidence": 0.55,
-    "reason": "Chance de anular tiros; lembra as Botas Galvanizadas de Aço.",
+    "effect_score": 0.6,
+    "attribute_score": 0.6,
+    "confidence": 0.6,
+    "reason": "Reduz o dano dos ataques que você recebe, como a Barricada das Botas Galvanizadas de Aço.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1646,12 +1964,15 @@
     "tier": 4,
     "lol_item_id": 3153,
     "lol_name": "Espada do Rei Destruído",
+    "lol_kind": "item",
     "tags": [
       "lifesteal",
       "antitank"
     ],
-    "confidence": 0.5,
-    "reason": "Rouba vida máxima do alvo; lembra o dreno da Espada do Rei Destruído.",
+    "effect_score": 0.4,
+    "attribute_score": 0.4,
+    "confidence": 0.4,
+    "reason": "Rouba vida máxima do alvo; lembra vagamente a Espada do Rei Destruído.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1660,14 +1981,17 @@
     "deadlock_name": "Spellbreaker",
     "slot": "vitality",
     "tier": 4,
-    "lol_item_id": 2504,
-    "lol_name": "Rookern Lamúrico",
+    "lol_item_id": 3156,
+    "lol_name": "Mandíbula de Malmortius",
+    "lol_kind": "item",
     "tags": [
       "magic_resist",
       "shield"
     ],
-    "confidence": 0.6,
-    "reason": "Reduz a próxima rajada de dano espiritual, como o escudo do Rookern Lamúrico.",
+    "effect_score": 0.8,
+    "attribute_score": 0.5,
+    "confidence": 0.7,
+    "reason": "Reduz muito a próxima rajada de dano mágico, como o Salva-Vidas da Mandíbula de Malmortius.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1678,11 +2002,14 @@
     "tier": 4,
     "lol_item_id": 3139,
     "lol_name": "Cimitarra Mercurial",
+    "lol_kind": "item",
     "tags": [
       "anti_cc"
     ],
+    "effect_score": 0.7,
+    "attribute_score": 0.4,
     "confidence": 0.6,
-    "reason": "Imunidade ativa a controles; o ativo da Cimitarra Mercurial é o mais próximo.",
+    "reason": "Ativo que te livra de controles, como o Mercúrio da Cimitarra Mercurial.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1693,12 +2020,15 @@
     "tier": 4,
     "lol_item_id": 3072,
     "lol_name": "Sedenta por Sangue",
+    "lol_kind": "item",
     "tags": [
       "lifesteal",
       "attack_speed"
     ],
-    "confidence": 0.45,
-    "reason": "Ativo de roubo de vida; lembra a Sedenta por Sangue.",
+    "effect_score": 0.3,
+    "attribute_score": 0.7,
+    "confidence": 0.43,
+    "reason": "Ativo de roubo de vida e cadência; os atributos lembram a Sedenta por Sangue.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1709,12 +2039,15 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ap",
       "cdr"
     ],
-    "confidence": 0.35,
-    "reason": "Reduz tempos de recarga ao sofrer dano espiritual; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Reduz recargas ao sofrer dano mágico; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1725,12 +2058,15 @@
     "tier": 5,
     "lol_item_id": 3222,
     "lol_name": "Bênção de Mikael",
+    "lol_kind": "item",
     "tags": [
       "anti_cc",
       "utility"
     ],
+    "effect_score": 0.6,
+    "attribute_score": 0.3,
     "confidence": 0.5,
-    "reason": "Limpa efeitos negativos de aliados em todo o mapa; lembra a Bênção de Mikael.",
+    "reason": "Limpa efeitos negativos dos aliados, como a Bênção de Mikael, mas em todo o mapa.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1741,11 +2077,14 @@
     "tier": 5,
     "lol_item_id": 3102,
     "lol_name": "Véu da Banshee",
+    "lol_kind": "item",
     "tags": [
       "anti_cc",
       "shield"
     ],
-    "confidence": 0.6,
+    "effect_score": 0.75,
+    "attribute_score": 0.4,
+    "confidence": 0.63,
     "reason": "Bloqueia o próximo controle, como o escudo do Véu da Banshee.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1757,10 +2096,13 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility"
     ],
-    "confidence": 0.2,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Depende do deslize; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1770,13 +2112,16 @@
     "deadlock_name": "Eternal Gift",
     "slot": "vitality",
     "tier": 5,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 6657,
+    "lol_name": "Bastão das Eras",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.2,
-    "reason": "Ganha atributos aleatórios permanentes; sem análogo.",
+    "effect_score": 0.5,
+    "attribute_score": 0.2,
+    "confidence": 0.4,
+    "reason": "Fica mais forte com o tempo, como o Atemporal do Bastão das Eras, mas com atributos aleatórios.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1787,12 +2132,15 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "antiheal",
       "cc"
     ],
-    "confidence": 0.35,
-    "reason": "Remove buffs e bloqueia curas em área; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Remove buffs inimigos e bloqueia curas em área; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1803,10 +2151,13 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility"
     ],
-    "confidence": 0.2,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Mecânica aérea; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1818,10 +2169,13 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "stealth"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Invisibilidade ao usar stamina; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1833,10 +2187,13 @@
     "tier": 1,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cdr"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Carga extra de habilidade; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1846,13 +2203,16 @@
     "deadlock_name": "Extra Spirit",
     "slot": "spirit",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1052,
+    "lol_name": "Tomo Amplificador",
+    "lol_kind": "item",
     "tags": [
       "ap"
     ],
-    "confidence": 0.4,
-    "reason": "Componente de poder (Tomo Amplificador), sem item completo equivalente.",
+    "effect_score": 0.9,
+    "attribute_score": 1.0,
+    "confidence": 0.93,
+    "reason": "Componente básico de poder: é o Tomo Amplificador.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1863,11 +2223,14 @@
     "tier": 1,
     "lol_item_id": 3865,
     "lol_name": "Atlas Mundial",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.45,
-    "reason": "Gera almas com o tempo, como o ouro passivo do item de suporte.",
+    "effect_score": 0.75,
+    "attribute_score": 0.3,
+    "confidence": 0.6,
+    "reason": "Gera recursos com o tempo e evolui, como a missão de ouro do Atlas Mundial.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1878,11 +2241,14 @@
     "tier": 1,
     "lol_item_id": 6655,
     "lol_name": "Eco de Luden",
+    "lol_kind": "item",
     "tags": [
       "ap"
     ],
-    "confidence": 0.55,
-    "reason": "Dano espiritual extra em habilidades fortes; lembra o Eco de Luden.",
+    "effect_score": 0.6,
+    "attribute_score": 0.4,
+    "confidence": 0.53,
+    "reason": "Habilidades fortes causam dano mágico extra, como o Eco do Eco de Luden.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1893,10 +2259,13 @@
     "tier": 1,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "utility"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Alcance de habilidade imbuída; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1906,13 +2275,17 @@
     "deadlock_name": "Mystic Regeneration",
     "slot": "spirit",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1056,
+    "lol_name": "Anel de Doran",
+    "lol_kind": "item",
     "tags": [
-      "hp"
+      "hp",
+      "ap"
     ],
-    "confidence": 0.3,
-    "reason": "Regeneração ao causar dano espiritual; sem análogo.",
+    "effect_score": 0.5,
+    "attribute_score": 0.5,
+    "confidence": 0.5,
+    "reason": "Causar dano a heróis aumenta sua regeneração, como o Drenar do Anel de Doran (lá, de mana).",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1921,13 +2294,17 @@
     "deadlock_name": "Rusted Barrel",
     "slot": "spirit",
     "tier": 1,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3,
+    "lol_name": "Exaustão",
+    "lol_kind": "summoner_spell",
     "tags": [
-      "utility"
+      "utility",
+      "cc"
     ],
-    "confidence": 0.35,
-    "reason": "Ativo que reduz cadência e resistência do alvo; sem análogo.",
+    "effect_score": 0.6,
+    "attribute_score": 0.3,
+    "confidence": 0.5,
+    "reason": "Ativo que enfraquece o dano de um inimigo, como a Exaustão.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1938,10 +2315,13 @@
     "tier": 1,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ap"
     ],
-    "confidence": 0.35,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Dano espiritual no golpe corpo a corpo; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -1951,14 +2331,17 @@
     "deadlock_name": "Arcane Surge",
     "slot": "spirit",
     "tier": 2,
-    "lol_item_id": 3152,
-    "lol_name": "Explocinturão Hextec",
+    "lol_item_id": null,
+    "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ap",
       "mobility"
     ],
-    "confidence": 0.4,
-    "reason": "Fortalece a habilidade depois de um dash; lembra o Explocinturão Hextec.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Fortalece a habilidade depois de um dash-jump; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1969,11 +2352,14 @@
     "tier": 2,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "antitank"
     ],
-    "confidence": 0.35,
-    "reason": "Dano espiritual reduz a resistência a balas; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Dano mágico que reduz a resistência física; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1984,12 +2370,15 @@
     "tier": 2,
     "lol_item_id": 3116,
     "lol_name": "Cetro de Cristal de Rylai",
+    "lol_kind": "item",
     "tags": [
       "cc",
       "ap"
     ],
-    "confidence": 0.45,
-    "reason": "Explosão gelada com lentidão; a lentidão lembra o Cetro de Cristal de Rylai.",
+    "effect_score": 0.5,
+    "attribute_score": 0.4,
+    "confidence": 0.47,
+    "reason": "Explosão de gelo com lentidão; a lentidão por dano lembra o Cetro de Cristal de Rylai.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2000,11 +2389,14 @@
     "tier": 2,
     "lol_item_id": 3158,
     "lol_name": "Botas Ionianas da Lucidez",
+    "lol_kind": "item",
     "tags": [
       "cdr"
     ],
-    "confidence": 0.55,
-    "reason": "Redução de recarga, como as Botas Ionianas da Lucidez.",
+    "effect_score": 0.55,
+    "attribute_score": 0.7,
+    "confidence": 0.6,
+    "reason": "Reduz recargas, o papel das Botas Ionianas da Lucidez.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2015,10 +2407,13 @@
     "tier": 2,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "utility"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Duração de habilidade; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2028,13 +2423,16 @@
     "deadlock_name": "Improved Spirit",
     "slot": "spirit",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 1026,
+    "lol_name": "Varinha Explosiva",
+    "lol_kind": "item",
     "tags": [
       "ap"
     ],
-    "confidence": 0.4,
-    "reason": "Componente de poder (Bastão Explosivo), sem item completo equivalente.",
+    "effect_score": 0.85,
+    "attribute_score": 0.9,
+    "confidence": 0.87,
+    "reason": "Poder puro, um degrau acima do básico: é a Varinha Explosiva.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2045,12 +2443,15 @@
     "tier": 2,
     "lol_item_id": 3116,
     "lol_name": "Cetro de Cristal de Rylai",
+    "lol_kind": "item",
     "tags": [
       "cc",
       "ap"
     ],
-    "confidence": 0.85,
-    "reason": "Dano espiritual causa lentidão, exatamente como o Cetro de Cristal de Rylai.",
+    "effect_score": 1.0,
+    "attribute_score": 0.6,
+    "confidence": 0.87,
+    "reason": "Dano mágico causa lentidão: é a Geada do Cetro de Cristal de Rylai.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2059,14 +2460,17 @@
     "deadlock_name": "Mystic Vulnerability",
     "slot": "spirit",
     "tier": 2,
-    "lol_item_id": 3135,
-    "lol_name": "Cajado do Vazio",
+    "lol_item_id": 8010,
+    "lol_name": "Maldição Sanguinária",
+    "lol_kind": "item",
     "tags": [
       "ap",
       "antitank"
     ],
-    "confidence": 0.6,
-    "reason": "Reduz a resistência espiritual do alvo, como a penetração mágica do Cajado do Vazio.",
+    "effect_score": 1.0,
+    "attribute_score": 0.6,
+    "confidence": 0.87,
+    "reason": "Dano mágico reduz a resistência mágica do alvo: é a Decadência Vil da Maldição Sanguinária.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2077,11 +2481,14 @@
     "tier": 2,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ap",
       "attack_speed"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Habilidade imbuída que recarrega a arma; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2091,13 +2498,16 @@
     "deadlock_name": "Slowing Hex",
     "slot": "spirit",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3,
+    "lol_name": "Exaustão",
+    "lol_kind": "summoner_spell",
     "tags": [
       "cc"
     ],
-    "confidence": 0.35,
-    "reason": "Ativo de lentidão com silêncio de mobilidade; sem análogo.",
+    "effect_score": 0.6,
+    "attribute_score": 0.4,
+    "confidence": 0.53,
+    "reason": "Ativo que causa lentidão num inimigo, como a Exaustão.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2106,13 +2516,16 @@
     "deadlock_name": "Spirit Sap",
     "slot": "spirit",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3,
+    "lol_name": "Exaustão",
+    "lol_kind": "summoner_spell",
     "tags": [
       "utility"
     ],
-    "confidence": 0.35,
-    "reason": "Ativo que reduz resistência e poder espiritual do alvo; sem análogo.",
+    "effect_score": 0.5,
+    "attribute_score": 0.3,
+    "confidence": 0.43,
+    "reason": "Ativo que enfraquece um inimigo, como a Exaustão, mas reduzindo resistência e poder.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2121,13 +2534,16 @@
     "deadlock_name": "Suppressor",
     "slot": "spirit",
     "tier": 2,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3110,
+    "lol_name": "Coração Congelado",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.35,
-    "reason": "Dano espiritual reduz a cadência do alvo; sem item equivalente.",
+    "effect_score": 0.5,
+    "attribute_score": 0.3,
+    "confidence": 0.43,
+    "reason": "Seu dano reduz a cadência do alvo; lembra o Coração Congelado.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2136,15 +2552,18 @@
     "deadlock_name": "Decay",
     "slot": "spirit",
     "tier": 3,
-    "lol_item_id": 6653,
-    "lol_name": "Tormento de Liandry",
+    "lol_item_id": 14,
+    "lol_name": "Incendiar",
+    "lol_kind": "summoner_spell",
     "tags": [
       "antitank",
       "antiheal",
       "burn"
     ],
-    "confidence": 0.6,
-    "reason": "Dano contínuo por % de vida, no papel do Tormento de Liandry.",
+    "effect_score": 0.8,
+    "attribute_score": 0.4,
+    "confidence": 0.67,
+    "reason": "Ativo de dano contínuo num alvo, com redução de cura: é o Incendiar.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2155,10 +2574,13 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Ativo de desarme; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2170,10 +2592,13 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "utility"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Alcance de habilidades; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2185,10 +2610,13 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Ativo de atordoamento; nenhum item do LoL atordoa.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2198,13 +2626,16 @@
     "deadlock_name": "Radiant Regeneration",
     "slot": "spirit",
     "tier": 3,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 6657,
+    "lol_name": "Bastão das Eras",
+    "lol_kind": "item",
     "tags": [
       "hp"
     ],
-    "confidence": 0.35,
-    "reason": "Cura ao lançar habilidades; sem análogo.",
+    "effect_score": 0.6,
+    "attribute_score": 0.3,
+    "confidence": 0.5,
+    "reason": "Usar habilidades te cura, como a Eternidade do Bastão das Eras.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2215,10 +2646,13 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cdr"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Cargas de habilidade; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2230,10 +2664,13 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Projétil que silencia; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2245,10 +2682,13 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ap"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Rouba resistência e poder com corpo a corpo; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2260,11 +2700,14 @@
     "tier": 3,
     "lol_item_id": 3158,
     "lol_name": "Botas Ionianas da Lucidez",
+    "lol_kind": "item",
     "tags": [
       "cdr"
     ],
-    "confidence": 0.65,
-    "reason": "Redução de recarga pura, como as Botas Ionianas da Lucidez.",
+    "effect_score": 0.6,
+    "attribute_score": 0.7,
+    "confidence": 0.63,
+    "reason": "Redução de recarga pura, o papel das Botas Ionianas da Lucidez.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2275,10 +2718,13 @@
     "tier": 3,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "utility"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Duração de habilidades; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2290,12 +2736,15 @@
     "tier": 3,
     "lol_item_id": 4629,
     "lol_name": "Ímpeto Cósmico",
+    "lol_kind": "item",
     "tags": [
       "ap",
       "mobility"
     ],
-    "confidence": 0.55,
-    "reason": "Poder espiritual e velocidade de movimento, como o Ímpeto Cósmico.",
+    "effect_score": 0.6,
+    "attribute_score": 0.6,
+    "confidence": 0.6,
+    "reason": "Habilidades te dão velocidade, como a Dança Enfeitiçada do Ímpeto Cósmico.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2306,13 +2755,16 @@
     "tier": 3,
     "lol_item_id": 6653,
     "lol_name": "Tormento de Liandry",
+    "lol_kind": "item",
     "tags": [
       "antitank",
       "ap",
       "burn"
     ],
-    "confidence": 0.85,
-    "reason": "Dano mágico por % da vida máxima, forte contra tanques, como o Tormento de Liandry.",
+    "effect_score": 0.85,
+    "attribute_score": 0.6,
+    "confidence": 0.77,
+    "reason": "Dano mágico por % da vida do alvo, forte contra tanques: é o Tormento do Tormento de Liandry.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2323,12 +2775,15 @@
     "tier": 3,
     "lol_item_id": 3068,
     "lol_name": "Égide de Fogo Solar",
+    "lol_kind": "item",
     "tags": [
       "burn",
       "hp"
     ],
-    "confidence": 0.75,
-    "reason": "Causa dano periódico aos inimigos próximos, como a aura da Égide de Fogo Solar.",
+    "effect_score": 0.9,
+    "attribute_score": 0.5,
+    "confidence": 0.77,
+    "reason": "Causa dano mágico periódico aos inimigos próximos: é o Imolar da Égide de Fogo Solar.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2339,11 +2794,14 @@
     "tier": 4,
     "lol_item_id": 3116,
     "lol_name": "Cetro de Cristal de Rylai",
+    "lol_kind": "item",
     "tags": [
       "cc",
       "ap"
     ],
-    "confidence": 0.45,
+    "effect_score": 0.4,
+    "attribute_score": 0.4,
+    "confidence": 0.4,
     "reason": "Congela e causa lentidão em área; a lentidão lembra o Rylai.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2355,11 +2813,14 @@
     "tier": 4,
     "lol_item_id": 3089,
     "lol_name": "Capuz da Morte de Rabadon",
+    "lol_kind": "item",
     "tags": [
       "ap"
     ],
-    "confidence": 0.85,
-    "reason": "Multiplica o poder espiritual, como o Capuz da Morte de Rabadon.",
+    "effect_score": 0.9,
+    "attribute_score": 0.8,
+    "confidence": 0.87,
+    "reason": "Multiplica seu poder espiritual: é o Apogeu Mágico do Capuz da Morte de Rabadon.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2370,11 +2831,14 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.3,
-    "reason": "Silencia e desarma um alvo; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Silencia, desarma e bloqueia itens; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2385,11 +2849,14 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cdr"
     ],
-    "confidence": 0.35,
-    "reason": "Reinicia a última habilidade; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Reinicia a recarga de uma habilidade; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2400,12 +2867,15 @@
     "tier": 4,
     "lol_item_id": 8020,
     "lol_name": "Máscara Abissal",
+    "lol_kind": "item",
     "tags": [
       "ap",
       "antitank"
     ],
-    "confidence": 0.6,
-    "reason": "Amplificação crescente do dano espiritual no alvo, como a Máscara Abissal.",
+    "effect_score": 0.65,
+    "attribute_score": 0.4,
+    "confidence": 0.57,
+    "reason": "Faz o alvo sofrer mais dano mágico, como o Destroçar da Máscara Abissal.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2416,12 +2886,15 @@
     "tier": 4,
     "lol_item_id": 3157,
     "lol_name": "Ampulheta de Zhonya",
+    "lol_kind": "item",
     "tags": [
       "utility",
       "anti_cc"
     ],
-    "confidence": 0.85,
-    "reason": "Ativo de invulnerabilidade curta: a estase da Ampulheta de Zhonya.",
+    "effect_score": 0.95,
+    "attribute_score": 0.5,
+    "confidence": 0.8,
+    "reason": "Fica invulnerável por um instante: é a estase da Ampulheta de Zhonya.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2432,11 +2905,14 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.3,
-    "reason": "Silêncio com dano retardado; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Silêncio com dano acumulado; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2445,14 +2921,17 @@
     "deadlock_name": "Lightning Scroll",
     "slot": "spirit",
     "tier": 4,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3118,
+    "lol_name": "Malevolência",
+    "lol_kind": "item",
     "tags": [
       "cc",
       "ap"
     ],
-    "confidence": 0.3,
-    "reason": "O ultimate passa a atordoar; sem análogo.",
+    "effect_score": 0.45,
+    "attribute_score": 0.4,
+    "confidence": 0.43,
+    "reason": "Fortalece o dano da ultimate, como a Névoa Odiosa da Malevolência.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2463,10 +2942,13 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility"
     ],
-    "confidence": 0.2,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Voo; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2476,14 +2958,17 @@
     "deadlock_name": "Mercurial Magnum",
     "slot": "spirit",
     "tier": 4,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3115,
+    "lol_name": "Dente de Na'Shor",
+    "lol_kind": "item",
     "tags": [
       "ap",
       "attack_speed"
     ],
-    "confidence": 0.3,
-    "reason": "Habilidade imbuída que fortalece a arma; sem análogo direto.",
+    "effect_score": 0.4,
+    "attribute_score": 0.6,
+    "confidence": 0.47,
+    "reason": "Tiros com dano mágico extra, como a Mordida Icathiana do Dente de Na'Shor.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2492,14 +2977,17 @@
     "deadlock_name": "Mystic Reverb",
     "slot": "spirit",
     "tier": 4,
-    "lol_item_id": 4633,
-    "lol_name": "Criafendas",
+    "lol_item_id": 6655,
+    "lol_name": "Eco de Luden",
+    "lol_kind": "item",
     "tags": [
-      "spellvamp",
-      "ap"
+      "ap",
+      "spellvamp"
     ],
-    "confidence": 0.45,
-    "reason": "Roubo espiritual e dano mágico; lembra o Criafendas.",
+    "effect_score": 0.5,
+    "attribute_score": 0.3,
+    "confidence": 0.43,
+    "reason": "O dano da habilidade ecoa nos inimigos próximos, como o Eco de Luden.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2510,10 +2998,13 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cdr"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Reinicia todas as habilidades; não existe item assim no LoL.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2525,12 +3016,15 @@
     "tier": 4,
     "lol_item_id": 6664,
     "lol_name": "Resplendor Vazio",
+    "lol_kind": "item",
     "tags": [
       "antitank",
       "hp"
     ],
-    "confidence": 0.5,
-    "reason": "Aura de dano por % da vida máxima em volta do aliado; lembra o Resplendor Vazio.",
+    "effect_score": 0.5,
+    "attribute_score": 0.4,
+    "confidence": 0.47,
+    "reason": "Aura de dano em volta do aliado, como o Imolar do Resplendor Vazio.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2539,15 +3033,18 @@
     "deadlock_name": "Spirit Burn",
     "slot": "spirit",
     "tier": 4,
-    "lol_item_id": 2503,
-    "lol_name": "Tocha de Chamas Negras",
+    "lol_item_id": 4646,
+    "lol_name": "Ápice da Tempestade",
+    "lol_kind": "item",
     "tags": [
       "burn",
       "antiheal",
       "ap"
     ],
-    "confidence": 0.6,
-    "reason": "Explosão e queimadura depois de muito dano espiritual, como a Tocha de Chamas Negras.",
+    "effect_score": 0.7,
+    "attribute_score": 0.5,
+    "confidence": 0.63,
+    "reason": "Muito dano mágico em pouco tempo provoca uma explosão no alvo, como o Invasor da Tempestade do Ápice da Tempestade.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2558,11 +3055,14 @@
     "tier": 4,
     "lol_item_id": 3158,
     "lol_name": "Botas Ionianas da Lucidez",
+    "lol_kind": "item",
     "tags": [
       "cdr"
     ],
-    "confidence": 0.6,
-    "reason": "Grande redução de recarga para habilidades e itens; lembra as Botas Ionianas da Lucidez.",
+    "effect_score": 0.7,
+    "attribute_score": 0.6,
+    "confidence": 0.67,
+    "reason": "Reduz a recarga de habilidades e itens, como as Botas Ionianas reduzem habilidades e feitiços.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2573,11 +3073,14 @@
     "tier": 4,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.3,
-    "reason": "Teia que puxa e causa lentidão; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Puxa inimigos para uma área; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2588,12 +3091,15 @@
     "tier": 5,
     "lol_item_id": 3116,
     "lol_name": "Cetro de Cristal de Rylai",
+    "lol_kind": "item",
     "tags": [
       "cc",
       "ap"
     ],
+    "effect_score": 0.4,
+    "attribute_score": 0.4,
     "confidence": 0.4,
-    "reason": "Congela e causa lentidão com a habilidade; lembra o Rylai.",
+    "reason": "Congela o alvo com a habilidade; lembra a lentidão do Rylai.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2604,11 +3110,14 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "ap",
       "utility"
     ],
-    "confidence": 0.3,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Aura espiritual para aliados; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2620,10 +3129,13 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cc"
     ],
-    "confidence": 0.2,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Atordoamento em área; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2635,10 +3147,13 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "cdr"
     ],
-    "confidence": 0.25,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Cargas extras de habilidade; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2650,11 +3165,14 @@
     "tier": 5,
     "lol_item_id": 3157,
     "lol_name": "Ampulheta de Zhonya",
+    "lol_kind": "item",
     "tags": [
       "utility"
     ],
-    "confidence": 0.45,
-    "reason": "Invulnerabilidade com lasers; a estase lembra a Zhonya.",
+    "effect_score": 0.6,
+    "attribute_score": 0.3,
+    "confidence": 0.5,
+    "reason": "Fica invulnerável enquanto lasers giram, a estase da Zhonya com dano.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -2665,10 +3183,13 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "mobility"
     ],
-    "confidence": 0.2,
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
     "reason": "Diminui o tamanho do alvo; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
@@ -2680,11 +3201,14 @@
     "tier": 5,
     "lol_item_id": null,
     "lol_name": null,
+    "lol_kind": null,
     "tags": [
       "utility"
     ],
-    "confidence": 0.15,
-    "reason": "Buff que mata e explode; sem análogo.",
+    "effect_score": 0,
+    "attribute_score": 0,
+    "confidence": 0.0,
+    "reason": "Buff que te mata e explode; sem análogo.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   }
