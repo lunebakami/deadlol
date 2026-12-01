@@ -76,12 +76,18 @@ RUN mix release
 # mappings. Every deploy therefore ships the latest Deadlock/LoL data and the app needs
 # no persistent disk (free tiers usually have an ephemeral filesystem). The build fails
 # if an API is down or mappings.json references items that no longer exist, so a broken
-# catalog never reaches production. The secret below is a build-time placeholder only.
+# catalog never reaches production. SQLite runs in WAL mode, so the WAL is checkpointed
+# into the .db before it's dropped (only the .db is shipped), then the file is reopened
+# alone to prove it still has the data. The secret below is a build-time placeholder only.
 ARG CATALOG_CACHE_BUST=0
 RUN mkdir -p /app/data \
   && DATABASE_PATH=/app/data/deadlol.db \
      SECRET_KEY_BASE=build-only-placeholder-not-used-at-runtime-0000000000000000000000 \
-     mix do ecto.create + ecto.migrate + deadlol.sync_deadlock + deadlol.sync_lol + deadlol.seed_mappings \
+     mix do ecto.create + ecto.migrate + deadlol.sync_deadlock + deadlol.sync_lol + deadlol.seed_mappings + deadlol.checkpoint \
+  && rm -f /app/data/deadlol.db-shm /app/data/deadlol.db-wal \
+  && DATABASE_PATH=/app/data/deadlol.db \
+     SECRET_KEY_BASE=build-only-placeholder-not-used-at-runtime-0000000000000000000000 \
+     mix run -e 'n = Deadlol.Repo.aggregate(Deadlol.Catalog.Mapping, :count); IO.puts("catalog check: #{n} mappings"); if n == 0, do: raise("empty catalog in image")' \
   && rm -f /app/data/deadlol.db-shm /app/data/deadlol.db-wal
 
 # start a new build stage so that the final image will only contain
