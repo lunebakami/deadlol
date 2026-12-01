@@ -1,0 +1,22 @@
+[
+  {"id": "antitank", "label": "Anti-tanque", "color": "#dc2626"},
+  {"id": "antiheal", "label": "Anti-cura", "color": "#9f1239"},
+  {"id": "lifesteal", "label": "Roubo de vida", "color": "#b91c1c"},
+  {"id": "spellvamp", "label": "Vampirismo mágico", "color": "#7e22ce"},
+  {"id": "ap", "label": "Poder de habilidade", "color": "#8b5cf6"},
+  {"id": "ad", "label": "Dano de ataque", "color": "#f97316"},
+  {"id": "attack_speed", "label": "Velocidade de ataque", "color": "#f59e0b"},
+  {"id": "crit", "label": "Crítico", "color": "#eab308"},
+  {"id": "armor", "label": "Armadura", "color": "#a16207"},
+  {"id": "magic_resist", "label": "Resistência mágica", "color": "#0ea5e9"},
+  {"id": "hp", "label": "Vida", "color": "#22c55e"},
+  {"id": "mobility", "label": "Mobilidade", "color": "#14b8a6"},
+  {"id": "cc", "label": "Controle de grupo", "color": "#6366f1"},
+  {"id": "shield", "label": "Escudo", "color": "#38bdf8"},
+  {"id": "cdr", "label": "Redução de recarga", "color": "#06b6d4"},
+  {"id": "burn", "label": "Queimadura", "color": "#ea580c"},
+  {"id": "execute", "label": "Execução", "color": "#be123c"},
+  {"id": "anti_cc", "label": "Anti-controle", "color": "#e879f9"},
+  {"id": "stealth", "label": "Furtividade", "color": "#64748b"},
+  {"id": "utility", "label": "Utilidade", "color": "#78716c"}
+]

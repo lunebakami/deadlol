@@ -1,0 +1,452 @@
+{
+  "type": "item",
+  "format": null,
+  "version": "16.23.1",
+  "data": {
+    "1001": {
+      "name": "Botas",
+      "description": "<mainText><stats><attention>25</attention> de Velocidade de Movimento</stats><br><br></mainText>",
+      "colloq": ";boot",
+      "plaintext": "Aumenta levemente a Velocidade de Movimento",
+      "into": [
+        "3005",
+        "3047",
+        "3008",
+        "3006",
+        "3009",
+        "3010",
+        "3020",
+        "3111",
+        "3117",
+        "3158"
+      ],
+      "image": {
+        "full": "1001.png",
+        "sprite": "item0.png",
+        "group": "item",
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 300,
+        "purchasable": true,
+        "total": 300,
+        "sell": 210
+      },
+      "tags": [
+        "Boots"
+      ],
+      "maps": {
+        "11": true,
+        "12": true,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {
+        "FlatMovementSpeedMod": 25
+      }
+    },
+    "1052": {
+      "name": "Tomo Amplificador",
+      "description": "<mainText><stats><attention>20</attention> de Poder de Habilidade</stats><br><br></mainText>",
+      "colloq": ";amptome;tome",
+      "plaintext": "Aumenta levemente o Poder de Habilidade",
+      "into": [
+        "3113",
+        "2421",
+        "2420",
+        "3145",
+        "124011",
+        "4637",
+        "3916",
+        "6656",
+        "3147",
+        "3146",
+        "3802",
+        "4005",
+        "2508",
+        "326616",
+        "3108",
+        "3116",
+        "3124",
+        "4630",
+        "323504",
+        "4628",
+        "4632",
+        "4635",
+        "4642",
+        "4644"
+      ],
+      "image": {
+        "full": "1052.png",
+        "sprite": "item0.png",
+        "group": "item",
+        "x": 432,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 400,
+        "purchasable": true,
+        "total": 400,
+        "sell": 280
+      },
+      "tags": [
+        "SpellDamage"
+      ],
+      "maps": {
+        "11": true,
+        "12": true,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {
+        "FlatMagicDamageMod": 20
+      }
+    },
+    "2003": {
+      "name": "Poção de Vida",
+      "description": "<mainText><stats></stats><br><br><active>Consumir</active><br>Restaura <healing>120 de Vida</healing> ao longo de 15s.</mainText>",
+      "colloq": ";pot;potion;health potion",
+      "plaintext": "Consuma para restaurar Vida ao longo do tempo",
+      "stacks": 5,
+      "consumed": true,
+      "image": {
+        "full": "2003.png",
+        "sprite": "item0.png",
+        "group": "item",
+        "x": 288,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 50,
+        "purchasable": true,
+        "total": 50,
+        "sell": 20
+      },
+      "tags": [
+        "HealthRegen",
+        "Consumable",
+        "Lane",
+        "Jungle"
+      ],
+      "maps": {
+        "11": true,
+        "12": true,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {}
+    },
+    "223020": {
+      "name": "Sapatos do Feiticeiro",
+      "description": "<mainText><stats><attention>20</attention> de Penetração Mágica<br><attention>55</attention> de Velocidade de Movimento</stats><br><br></mainText>",
+      "colloq": "",
+      "plaintext": "",
+      "image": {
+        "full": "223020.png",
+        "sprite": "item1.png",
+        "group": "item",
+        "x": 336,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 500,
+        "purchasable": true,
+        "total": 500,
+        "sell": 350
+      },
+      "tags": [
+        "Boots",
+        "MagicPenetration"
+      ],
+      "maps": {
+        "11": false,
+        "12": false,
+        "22": false,
+        "30": true,
+        "453": false
+      },
+      "stats": {
+        "FlatMovementSpeedMod": 55
+      },
+      "effect": {
+        "Effect1Amount": "18"
+      }
+    },
+    "3020": {
+      "name": "Sapatos do Feiticeiro",
+      "description": "<mainText><stats><attention>12</attention> de Penetração Mágica<br><attention>45</attention> de Velocidade de Movimento</stats><br><br></mainText>",
+      "colloq": ";sorcerer;shoes",
+      "plaintext": "Aprimora a Velocidade de Movimento e o Dano Mágico",
+      "from": [
+        "1001"
+      ],
+      "into": [
+        "3175"
+      ],
+      "image": {
+        "full": "3020.png",
+        "sprite": "item3.png",
+        "group": "item",
+        "x": 336,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 800,
+        "purchasable": true,
+        "total": 1100,
+        "sell": 770
+      },
+      "tags": [
+        "Boots",
+        "MagicPenetration"
+      ],
+      "maps": {
+        "11": true,
+        "12": true,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {
+        "FlatMovementSpeedMod": 45
+      },
+      "depth": 2
+    },
+    "3047": {
+      "name": "Botas Galvanizadas de Aço",
+      "description": "<mainText><stats><attention>25</attention> de Armadura<br><attention>45</attention> de Velocidade de Movimento</stats><br><br><passive>Barricada</passive><br>Reduz o dano sofrido de Ataques em 10%.</mainText>",
+      "colloq": ";plated steelcaps;",
+      "plaintext": "Aprimora a Velocidade de Movimento e reduz o dano de ataques básicos recebidos",
+      "from": [
+        "1001",
+        "1029"
+      ],
+      "into": [
+        "3174"
+      ],
+      "image": {
+        "full": "3047.png",
+        "sprite": "item3.png",
+        "group": "item",
+        "x": 96,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 600,
+        "purchasable": true,
+        "total": 1200,
+        "sell": 840
+      },
+      "tags": [
+        "Armor",
+        "Boots"
+      ],
+      "maps": {
+        "11": true,
+        "12": true,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {
+        "FlatMovementSpeedMod": 45,
+        "FlatArmorMod": 25
+      },
+      "effect": {
+        "Effect1Amount": "0.1"
+      },
+      "depth": 2
+    },
+    "3165": {
+      "name": "Morellonomicon",
+      "description": "<mainText><stats><attention>75</attention> de Poder de Habilidade<br><attention>350</attention> de Vida<br><attention>15</attention> de Aceleração de Habilidade</stats><br><br><passive>Feridas Dolorosas</passive><br>Causar <magicDamage>Dano Mágico</magicDamage> a Campeões aplica <keyword>40% de Ferimento</keyword> por 3s.</mainText>",
+      "colloq": ";nmst;grievous;morellonomicon;",
+      "plaintext": "Aumenta o Dano Mágico",
+      "from": [
+        "3916",
+        "1026",
+        "3067"
+      ],
+      "image": {
+        "full": "3165.png",
+        "sprite": "item4.png",
+        "group": "item",
+        "x": 0,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 400,
+        "purchasable": true,
+        "total": 2850,
+        "sell": 1995
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "maps": {
+        "11": true,
+        "12": true,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {
+        "FlatHPPoolMod": 350,
+        "FlatMagicDamageMod": 75
+      },
+      "depth": 3
+    },
+    "3340": {
+      "name": "Sentinela Invisível",
+      "description": "<mainText><stats></stats><br><br><active>Ativo</active> (<scaleLevel>210s - 90s</scaleLevel>, máximo de 2 cargas)<br>Posiciona uma <keyword>Sentinela Invisível</keyword> que concede visão por <scaleLevel>90s - 120s</scaleLevel>.</mainText>",
+      "colloq": "amarelo; totem; amuleto;warding totem",
+      "plaintext": "Periodicamente posiciona uma Sentinela Invisível",
+      "image": {
+        "full": "3340.png",
+        "sprite": "item4.png",
+        "group": "item",
+        "x": 240,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 0,
+        "purchasable": true,
+        "total": 0,
+        "sell": 0
+      },
+      "tags": [
+        "Active",
+        "Jungle",
+        "Lane",
+        "Trinket",
+        "Vision"
+      ],
+      "maps": {
+        "11": true,
+        "12": false,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {},
+      "effect": {
+        "Effect1Amount": "90",
+        "Effect2Amount": "0",
+        "Effect3Amount": "120",
+        "Effect4Amount": "0",
+        "Effect5Amount": "2",
+        "Effect6Amount": "9",
+        "Effect7Amount": "30",
+        "Effect8Amount": "120"
+      }
+    },
+    "3916": {
+      "name": "Orbe do Oblívio",
+      "description": "<mainText><stats><attention>25</attention> de Poder de Habilidade</stats><br><br><passive>Feridas Dolorosas</passive><br>Causar <magicDamage>Dano Mágico</magicDamage> a Campeões aplica <keyword>40% de Ferimento</keyword> por 3s.</mainText>",
+      "colloq": "",
+      "plaintext": "Aumenta o Dano Mágico",
+      "stacks": 0,
+      "from": [
+        "1052"
+      ],
+      "into": [
+        "223011",
+        "3165",
+        "3011"
+      ],
+      "image": {
+        "full": "3916.png",
+        "sprite": "item4.png",
+        "group": "item",
+        "x": 384,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 400,
+        "purchasable": true,
+        "total": 800,
+        "sell": 560
+      },
+      "tags": [
+        "SpellDamage"
+      ],
+      "maps": {
+        "11": true,
+        "12": true,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {
+        "FlatMagicDamageMod": 25
+      },
+      "depth": 2
+    },
+    "6653": {
+      "name": "Tormento de Liandry",
+      "description": "<mainText><stats><attention>60</attention> de Poder de Habilidade<br><attention>300</attention> de Vida</stats><br><br><passive>Tormento</passive><br>Habilidades de dano queimam inimigos em <magicDamage>2% da Vida máxima como Dano Mágico</magicDamage> por segundo durante 3s.<br><br><passive>Sofrimento</passive><br>Para cada segundo em combate com Campeões inimigos, causa 2% de dano adicional, até um máximo de 6%.</mainText>",
+      "colloq": "",
+      "plaintext": "Carregue em combate para causar muito dano ao longo do tempo, especialmente a inimigos resistentes.",
+      "from": [
+        "3147",
+        "2508"
+      ],
+      "image": {
+        "full": "6653.png",
+        "sprite": "item6.png",
+        "group": "item",
+        "x": 96,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "gold": {
+        "base": 800,
+        "purchasable": true,
+        "total": 3000,
+        "sell": 2100
+      },
+      "tags": [
+        "Health",
+        "SpellDamage"
+      ],
+      "maps": {
+        "11": true,
+        "12": true,
+        "22": false,
+        "30": false,
+        "453": true
+      },
+      "stats": {
+        "FlatHPPoolMod": 300,
+        "FlatMagicDamageMod": 60
+      },
+      "depth": 3
+    }
+  }
+}

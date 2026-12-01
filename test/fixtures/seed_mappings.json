@@ -1,0 +1,41 @@
+[
+  {
+    "deadlock_item_id": 2121044373,
+    "deadlock_name": "Tankbuster",
+    "slot": "spirit",
+    "tier": 3,
+    "lol_item_id": 6653,
+    "lol_name": "Liandry's Torment",
+    "tags": ["antitank", "ap", "burn"],
+    "confidence": 0.85,
+    "reason": "Dano mágico baseado em % da vida máxima, forte contra tanques.",
+    "deadlock_patch": "6891",
+    "lol_version": "16.23.1"
+  },
+  {
+    "deadlock_item_id": 1548066885,
+    "deadlock_name": "Extended Magazine",
+    "slot": "weapon",
+    "tier": 1,
+    "lol_item_id": null,
+    "lol_name": null,
+    "tags": ["utility"],
+    "confidence": 0.3,
+    "reason": "Munição extra; o LoL não tem conceito de pente.",
+    "deadlock_patch": "6891",
+    "lol_version": "16.23.1"
+  },
+  {
+    "deadlock_item_id": 2829638276,
+    "deadlock_name": "Extra Regen",
+    "slot": "vitality",
+    "tier": 1,
+    "lol_item_id": 3065,
+    "lol_name": "Spirit Visage",
+    "tags": ["hp"],
+    "confidence": 1,
+    "reason": "Regeneração de vida.",
+    "deadlock_patch": "6891",
+    "lol_version": "16.23.1"
+  }
+]

@@ -1,0 +1,19 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# The Docker build syncs both catalogs and seeds mappings into a SQLite file baked into
+# the image, so the free plan's ephemeral disk is fine. Redeploy to pick up a new patch.
+services:
+  - type: web
+    name: deadlol
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      # Render's generateValue is too short for Phoenix (needs >= 64 bytes). Render asks for
+      # this value when the Blueprint is created: paste the output of `mix phx.gen.secret`.
+      - key: SECRET_KEY_BASE
+        sync: false
+      - key: PHX_SERVER
+        value: "true"
+      # Optional: set PHX_HOST to a custom domain; otherwise RENDER_EXTERNAL_HOSTNAME is used.
