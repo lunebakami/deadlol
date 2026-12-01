@@ -499,14 +499,15 @@
     "deadlock_name": "Heroic Aura",
     "slot": "weapon",
     "tier": 3,
-    "lol_item_id": 3504,
-    "lol_name": "Turíbulo Ardente",
+    "lol_item_id": 2065,
+    "lol_name": "Hino Bélico de Shurelya",
     "tags": [
       "attack_speed",
+      "mobility",
       "utility"
     ],
-    "confidence": 0.5,
-    "reason": "Aura de cadência para aliados; o Turíbulo Ardente dá velocidade de ataque, mas só ao curar.",
+    "confidence": 0.55,
+    "reason": "Ativo que dá velocidade e cadência aos aliados próximos, parecido com o Hino Bélico de Shurelya.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -722,14 +723,15 @@
     "deadlock_name": "Frenzy",
     "slot": "weapon",
     "tier": 4,
-    "lol_item_id": null,
-    "lol_name": null,
+    "lol_item_id": 3053,
+    "lol_name": "Sinal de Sterak",
     "tags": [
       "attack_speed",
-      "mobility"
+      "mobility",
+      "anti_cc"
     ],
-    "confidence": 0.4,
-    "reason": "Cadência e velocidade quando está com pouca vida; nenhum item atual faz exatamente isso.",
+    "confidence": 0.5,
+    "reason": "Abaixo de 50% de vida ganha atributos e reduz efeitos negativos; o gatilho de vida baixa lembra o Sinal de Sterak.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1530,15 +1532,15 @@
     "deadlock_name": "Indomitable",
     "slot": "vitality",
     "tier": 4,
-    "lol_item_id": 6665,
-    "lol_name": "Jak'Sho, o Inconstante",
+    "lol_item_id": 3102,
+    "lol_name": "Véu da Banshee",
     "tags": [
-      "armor",
-      "magic_resist",
-      "shield"
+      "anti_cc",
+      "shield",
+      "cdr"
     ],
-    "confidence": 0.6,
-    "reason": "Resistência a balas e espiritual mais barreira; tanque misto como Jak'Sho.",
+    "confidence": 0.65,
+    "reason": "Remove sozinho o próximo controle e dá uma barreira, como o escudo passivo do Véu da Banshee.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },
@@ -1585,8 +1587,8 @@
       "armor",
       "utility"
     ],
-    "confidence": 0.65,
-    "reason": "Reduz a cadência de quem te ataca, como o Coração Congelado.",
+    "confidence": 0.75,
+    "reason": "Quem atira em você perde cadência, como os atacantes do Coração Congelado.",
     "deadlock_patch": "6891",
     "lol_version": "16.23.1"
   },

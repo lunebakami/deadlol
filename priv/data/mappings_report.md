@@ -4,8 +4,8 @@ Patch Deadlock: `6891` · Data Dragon: `16.23.1` · limiar de exibição: 0.6
 
 - Total: **173** itens de loja
 - Exibidos (equivalente com confiança ≥ 0.6): **49**
-- Com candidato abaixo do limiar (aparecem como "Sem equivalente"): **37**
-- Sem equivalente (`lol_item_id: null`): **87**
+- Com candidato abaixo do limiar (aparecem como "Sem equivalente"): **38**
+- Sem equivalente (`lol_item_id: null`): **86**
 
 ## Para revisar: baixa confiança (candidato existe, mas fica oculto)
 
@@ -13,6 +13,7 @@ Patch Deadlock: `6891` · Data Dragon: `16.23.1` · limiar de exibição: 0.6
 |---|---|---|---|---|
 | Fleetfoot | weapon T2 | Lâmina Fantasma de Youmuu | 0.55 | Ativo de velocidade de movimento, como o de Youmuu, mas sem letalidade. |
 | Swift Striker | weapon T2 | Dançarina Fantasma | 0.55 | Cadência com velocidade extra, como a Dançarina Fantasma, só que sem crítico. |
+| Heroic Aura | weapon T3 | Hino Bélico de Shurelya | 0.55 | Ativo que dá velocidade e cadência aos aliados próximos, parecido com o Hino Bélico de Shurelya. |
 | Bullet Resilience | vitality T3 | Botas Galvanizadas de Aço | 0.55 | Resistência contra dano de arma, como as Botas Galvanizadas de Aço. |
 | Spirit Resilience | vitality T3 | Força da Natureza | 0.55 | Mais resistência espiritual sob pressão, como a Força da Natureza. |
 | Warp Stone | vitality T3 | Explocinturão Hextec | 0.55 | Teleporte curto para frente, como o avanço do Explocinturão Hextec. |
@@ -22,8 +23,8 @@ Patch Deadlock: `6891` · Data Dragon: `16.23.1` · limiar de exibição: 0.6
 | Surge of Power | spirit T3 | Ímpeto Cósmico | 0.55 | Poder espiritual e velocidade de movimento, como o Ímpeto Cósmico. |
 | Berserker | weapon T3 | Armadura Sangrenta do Suserano | 0.50 | Ganha dano conforme sofre dano; lembra a Armadura Sangrenta do Suserano. |
 | Escalating Resilience | weapon T3 | Jak'Sho, o Inconstante | 0.50 | Resistência que acumula em combate, como Jak'Sho, mas só contra balas. |
-| Heroic Aura | weapon T3 | Turíbulo Ardente | 0.50 | Aura de cadência para aliados; o Turíbulo Ardente dá velocidade de ataque, mas só ao curar. |
 | Hollow Point | weapon T3 | Cutelo Negro | 0.50 | Dano de arma e redução de resistência do alvo, como o Cutelo Negro. |
+| Frenzy | weapon T4 | Sinal de Sterak | 0.50 | Abaixo de 50% de vida ganha atributos e reduz efeitos negativos; o gatilho de vida baixa lembra o Sinal de Sterak. |
 | Haunting Shot | weapon T5 | Espada do Rei Destruído | 0.50 | Dano por % da vida atual mais redução de cura; lembra a Espada do Rei Destruído. |
 | Metal Skin | vitality T3 | Ampulheta de Zhonya | 0.50 | Imunidade ativa a balas; lembra a Ampulheta de Zhonya, mas é parcial. |
 | Rescue Beam | vitality T3 | Redenção | 0.50 | Cura um aliado por % de vida e o puxa; a cura de suporte lembra a Redenção. |
@@ -87,7 +88,7 @@ Patch Deadlock: `6891` · Data Dragon: `16.23.1` · limiar de exibição: 0.6
 | Escalating Resilience | T3 | Jak'Sho, o Inconstante | 0.50 | armor | Resistência que acumula em combate, como Jak'Sho, mas só contra balas. |
 | Express Shot | T3 | Força da Trindade | 0.60 | ad | Próximo ataque mais forte, como o Lâmina Encantada da Força da Trindade. |
 | Headhunter | T3 | — | 0.30 | ad, lifesteal | Headshot que cura; sem análogo. |
-| Heroic Aura | T3 | Turíbulo Ardente | 0.50 | attack_speed, utility | Aura de cadência para aliados; o Turíbulo Ardente dá velocidade de ataque, mas só ao curar. |
+| Heroic Aura | T3 | Hino Bélico de Shurelya | 0.55 | attack_speed, mobility, utility | Ativo que dá velocidade e cadência aos aliados próximos, parecido com o Hino Bélico de Shurelya. |
 | Hollow Point | T3 | Cutelo Negro | 0.50 | ad, antitank | Dano de arma e redução de resistência do alvo, como o Cutelo Negro. |
 | Hunter's Aura | T3 | Coração Congelado | 0.60 | utility, armor | Aura que reduz a cadência e a resistência dos inimigos, como o Coração Congelado. |
 | Point Blank | T3 | — | 0.30 | ad, cc | Dano e lentidão a curta distância; sem análogo. |
@@ -101,7 +102,7 @@ Patch Deadlock: `6891` · Data Dragon: `16.23.1` · limiar de exibição: 0.6
 | Capacitor | T4 | — | 0.30 | cc | Projétil que causa lentidão e silencia a mobilidade; sem análogo. |
 | Crippling Headshot | T4 | Lembrete Mortal | 0.60 | antiheal, antitank, ad | Reduz as resistências e a cura recebida do alvo, como o Lembrete Mortal. |
 | Crushing Fists | T4 | — | 0.25 | ad, cc | Mecânica de soco corpo a corpo; sem análogo. |
-| Frenzy | T4 | — | 0.40 | attack_speed, mobility | Cadência e velocidade quando está com pouca vida; nenhum item atual faz exatamente isso. |
+| Frenzy | T4 | Sinal de Sterak | 0.50 | attack_speed, mobility, anti_cc | Abaixo de 50% de vida ganha atributos e reduz efeitos negativos; o gatilho de vida baixa lembra o Sinal de Sterak. |
 | Glass Cannon | T4 | Ladrão de Almas de Mejai | 0.45 | ad | Acumula por abate e perde ao morrer, como Mejai, mas o Glass Cannon é de dano físico. |
 | Lucky Shot | T4 | Gume do Infinito | 0.70 | crit, ad | Chance de tiros com dano extra, o papel do crítico do Gume do Infinito. |
 | Ricochet | T4 | Furacão de Runaan | 0.75 | attack_speed, ad | Os tiros acertam inimigos próximos e aplicam efeitos ao contato, como o Furacão de Runaan. |
@@ -158,10 +159,10 @@ Patch Deadlock: `6891` · Data Dragon: `16.23.1` · limiar de exibição: 0.6
 | Divine Barrier | T4 | Bênção de Mikael | 0.65 | anti_cc, shield, utility | Remove efeitos negativos de um aliado e o protege, como a Bênção de Mikael. |
 | Diviner's Kevlar | T4 | — | 0.35 | ap, shield | Barreira e poder ao usar o ultimate; sem análogo. |
 | Healing Tempo | T4 | Turíbulo Ardente | 0.70 | attack_speed, utility | Curar um aliado dá cadência e velocidade, como o Turíbulo Ardente. |
-| Indomitable | T4 | Jak'Sho, o Inconstante | 0.60 | armor, magic_resist, shield | Resistência a balas e espiritual mais barreira; tanque misto como Jak'Sho. |
+| Indomitable | T4 | Véu da Banshee | 0.65 | anti_cc, shield, cdr | Remove sozinho o próximo controle e dá uma barreira, como o escudo passivo do Véu da Banshee. |
 | Infuser | T4 | Criafendas | 0.45 | spellvamp, ap | Ativo de roubo espiritual e poder; lembra o Criafendas. |
 | Inhibitor | T4 | Serrespada Quimiopunk | 0.60 | antiheal, ad | Os tiros reduzem a cura recebida e o dano causado pelo alvo; é o anticura físico da Serrespada Quimiopunk. |
-| Juggernaut | T4 | Coração Congelado | 0.65 | armor, utility | Reduz a cadência de quem te ataca, como o Coração Congelado. |
+| Juggernaut | T4 | Coração Congelado | 0.75 | armor, utility | Quem atira em você perde cadência, como os atacantes do Coração Congelado. |
 | Leech | T4 | Pistola Laminar Hextec | 0.65 | lifesteal, spellvamp | Roubo de vida com arma e com habilidades, como a Pistola Laminar Hextec. |
 | Phantom Strike | T4 | — | 0.30 | mobility, cc | Teleporte até o alvo com desarme; sem análogo. |
 | Plated Armor | T4 | Botas Galvanizadas de Aço | 0.55 | armor | Chance de anular tiros; lembra as Botas Galvanizadas de Aço. |
